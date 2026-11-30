@@ -9,11 +9,13 @@
 // provenance, deprecation, a change of publisher, install scripts, whether the target's
 // `engines.node` still accepts the Node major the site builds on (--node, default: the
 // local Node major; nothing in the repo pins it, Vercel's is a dashboard setting), and
-// peer-range conflicts with the other direct dependencies (astro pins
-// @astrojs/markdown-remark to an exact version, so those two must move together). When
-// the latest release is younger than
-// --min-age-days it falls back to the newest release on the same major that is old
-// enough (the "safe target").
+// peer-range conflicts with the other direct dependencies (astro declares
+// @astrojs/markdown-remark as a peer, so those two move together). When the latest
+// release is younger than --min-age-days it falls back to the newest release on the
+// same major that is old enough (the "safe target").
+//
+// Needs node_modules: `pnpm outdated` has nothing to compare against without it, so
+// the script exits with an error rather than claim everything is up to date.
 
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
@@ -128,6 +130,15 @@ const installed = Object.fromEntries(
     }
   })
 );
+
+const missing = direct.filter((name) => !installed[name]);
+if (missing.length) {
+  console.error(
+    `Not installed: ${missing.join(", ")}.\n` +
+      "Run `pnpm install --frozen-lockfile` first; without node_modules `pnpm outdated` reports nothing."
+  );
+  process.exit(2);
+}
 
 const outdated = JSON.parse(run("pnpm", "outdated", "--format", "json") || "{}");
 const rows = [];
