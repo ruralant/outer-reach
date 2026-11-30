@@ -29,10 +29,12 @@ scope here.
 
 ## Project rules that override "latest"
 
-- **`astro` pins `@astrojs/markdown-remark` to an exact version** in its
-  `peerDependencies`, so the two always move together, and `@astrojs/mdx` /
-  `@astrojs/rss` / `@astrojs/sitemap` / `@astrojs/check` declare ranges on
-  `astro`. Treat the whole Astro set as one decision. The vetting script checks
+- **`astro` and `@astrojs/markdown-remark` move together.** astro declares it
+  as a peer (`^7.3.0` today; it has been an exact pin before, so read the
+  target's `peerDependencies` rather than assume) and `@astrojs/mdx` depends on
+  it too, so bumping them in one command keeps a single copy in the tree.
+  `@astrojs/mdx` / `@astrojs/rss` / `@astrojs/sitemap` / `@astrojs/check`
+  declare ranges on `astro`. Treat the whole Astro set as one decision. The vetting script checks
   peer ranges both ways and says when a coupled bump resolves a conflict.
   "Blocked until it widens" means: don't offer it, report it. pnpm only *warns*
   on peer mismatches here (no `strictPeerDependencies`), so don't rely on the
@@ -56,8 +58,9 @@ scope here.
   present in `package.json`, a no-op here) and `sharp` (prebuilt
   `@img/sharp-*` binaries, no script today) are allowed. A package whose new
   version *gains* an install script is new surface (step 5).
-- **`minimumReleaseAgeExclude`** in `pnpm-workspace.yaml` lists exact versions
-  that were let in under the age floor. Never add to it on your own. An entry
+- **`minimumReleaseAgeExclude`** in `pnpm-workspace.yaml` (absent today) lists
+  exact versions that were let in under the age floor. Never add to it on your
+  own. An entry
   whose version is no longer in `pnpm-lock.yaml` does nothing; mention it in the
   report so the user can drop it.
 - **`dependencies` vs `devDependencies` both exist.** `pnpm add` without `-D`
@@ -84,6 +87,16 @@ snapshot:
 
 ```bash
 mkdir -p /tmp/outer-reach-pkg-backup && cp package.json pnpm-lock.yaml pnpm-workspace.yaml /tmp/outer-reach-pkg-backup/
+```
+
+The vetting script compares against what's in `node_modules`, which a fresh
+clone or worktree doesn't have. Without it `pnpm outdated` reports nothing (the
+script now refuses to run instead of printing "Everything is up to date"), so
+install the committed lockfile first. `--frozen-lockfile` writes neither
+`package.json` nor the lockfile:
+
+```bash
+pnpm install --frozen-lockfile
 ```
 
 ### 2. Vet every outdated package (read-only)
@@ -247,12 +260,14 @@ carries an uncommitted bump (`git diff HEAD -- package.json | grep '"version"'`)
 don't stack another on it — raise it only if this run needs a higher level.
 
 ```bash
-pnpm version minor --no-git-tag-version   # or: major
+pnpm version minor --no-git-tag-version --no-git-checks   # or: major
 ```
 
 That rewrites `"version"` in `package.json` only (`pnpm-lock.yaml` doesn't
 record the root package's version), and with `--no-git-tag-version` makes no
-commit and no tag. Add `--dry-run` first if you want to see the plan.
+commit and no tag. `--no-git-checks` is required: pnpm 11 otherwise refuses
+with `ERR_PNPM_UNCLEAN_WORKING_TREE`, and at this point the tree always holds
+the dependency changes. Add `--dry-run` first if you want to see the plan.
 
 ### 9. Report
 
