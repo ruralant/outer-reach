@@ -1,6 +1,8 @@
 /*
   Design tokens and shared classes. The look follows antoniorossi.net: warm paper, ink text,
-  a single terracotta accent, hairlines instead of shadows, serif titles over sans text.
+  a single blue-black accent, hairlines instead of shadows, serif titles over sans text.
+  The accent was terracotta until December 2026, a common AI-generated look, so avoid
+  cream-and-clay palettes.
   Components read these tokens, so the dark block below re-themes everything at once.
 */
 
@@ -14,14 +16,14 @@
   --color-muted: #6d6a62;
   --color-line: #e3e0d8;
   --color-line-strong: #cfcbc1;
-  /* Taken from the lit windows of the solarpunk house */
-  --color-accent: #a24f27;
+  /* Blue-black fountain-pen ink, so the accents read as if written by hand */
+  --color-accent: #34507f;
 
-  /* Garden status dots, from the house's greens */
+  /* Garden status dots: the house's greens for growth, the accent ink for experiments */
   --color-seed: #a7b48a;
   --color-growing: #7d9160;
   --color-evergreen: #4f6b44;
-  --color-experimental: #c98a5e;
+  --color-experimental: var(--color-accent);
 
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
@@ -46,12 +48,12 @@
   --color-muted: #8f8c84;
   --color-line: #282825;
   --color-line-strong: #3a3935;
-  --color-accent: #eba27a;
+  /* The light ink's hue, lightened only as far as AA needs: 5.0:1 on paper, 4.6:1 on surface */
+  --color-accent: #6685b8;
 
   --color-seed: #9aa77f;
   --color-growing: #8fa673;
   --color-evergreen: #6f9163;
-  --color-experimental: #e0a47a;
 }
 
 @media (min-width: 600px) {
