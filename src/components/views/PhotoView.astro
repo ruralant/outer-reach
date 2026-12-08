@@ -42,7 +42,7 @@ const rows = [
 			)}
 		</aside>
 
-		<div class="frame">
+		<div class="frame img-placeholder">
 			<h1 class="sr-only">{t("photos.title")}: {date ?? photo.slug}</h1>
 			<Picture
 				src={photo.image}
@@ -100,10 +100,10 @@ const rows = [
 		min-width: 0;
 	}
 
+	/* .img-placeholder (global.css) draws the pulsing box behind the photo while it loads */
 	.frame :global(img) {
 		width: 100%;
 		border-radius: 0.75rem;
-		background-color: var(--color-surface);
 	}
 
 	@media (min-width: 800px) {

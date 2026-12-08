@@ -398,6 +398,11 @@ h4 {
   margin-block: 1.8em;
 }
 
+/* Shrink the box to the image, so a small one doesn't sit on a full-width placeholder */
+.prose .img-placeholder {
+  width: fit-content;
+}
+
 .prose figcaption {
   margin-top: -1em;
   font-size: 0.875em;
@@ -448,6 +453,39 @@ h4 {
 .prose td {
   padding: 0.5em 0.75em;
   border-bottom: 1px solid var(--color-line);
+}
+
+/*
+  Box behind a loading image, so the space its width and height reserve reads as loading.
+  It is a layer under the image rather than the image's own background, so it animates only
+  opacity and the picture covers it once loaded. CSS can't tell when the image arrives, so it
+  pulses five times (about 8 s), starting after 0.3 s so fast loads never flash, then rests.
+  Reduced motion (above) keeps the still box. Used by PhotoGrid, PhotoView and, through
+  plugins/rehypeImagePlaceholders.ts, every markdown image.
+*/
+.img-placeholder {
+  position: relative;
+  display: block;
+}
+
+.img-placeholder::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 0.75rem;
+  background-color: var(--color-surface);
+  animation: placeholder 1.6s ease-in-out 0.3s 5;
+}
+
+/* Positioned after the box, so it paints over it */
+.img-placeholder img {
+  position: relative;
+}
+
+@keyframes placeholder {
+  50% {
+    opacity: 0.35;
+  }
 }
 
 /* Lists of rows: hairline on top of every row, and one closing the list */

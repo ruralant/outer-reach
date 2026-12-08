@@ -18,7 +18,7 @@ const cell = 310;
 <ul class="grid" style={`--mobile-cols: ${mobileColumns}`}>
 	{photos.map((photo, i) => (
 		<li>
-			<a href={localePath(lang, `/photos/${photo.slug}`)}>
+			<a class="img-placeholder" href={localePath(lang, `/photos/${photo.slug}`)}>
 				<Picture
 					src={photo.image}
 					alt={photo.slug}
@@ -51,12 +51,11 @@ const cell = 310;
 		}
 	}
 
+	/* .img-placeholder (global.css) draws the pulsing box behind the photo while it loads */
 	a {
-		display: block;
 		aspect-ratio: 1;
 		overflow: hidden;
 		border-radius: 0.75rem;
-		background-color: var(--color-surface);
 	}
 
 	a :global(img) {
