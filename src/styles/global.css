@@ -1,6 +1,8 @@
 /*
   Design tokens and shared classes. The look follows antoniorossi.net: warm paper, ink text,
-  a single terracotta accent, hairlines instead of shadows, serif titles over sans text.
+  a single blue-black accent, hairlines instead of shadows, serif titles over sans text.
+  The accent was terracotta until December 2026, a common AI-generated look, so avoid
+  cream-and-clay palettes.
   Components read these tokens, so the dark block below re-themes everything at once.
 */
 
@@ -14,14 +16,14 @@
   --color-muted: #6d6a62;
   --color-line: #e3e0d8;
   --color-line-strong: #cfcbc1;
-  /* Taken from the lit windows of the solarpunk house */
-  --color-accent: #a24f27;
+  /* Blue-black fountain-pen ink, so the accents read as if written by hand */
+  --color-accent: #34507f;
 
-  /* Garden status dots, from the house's greens */
+  /* Garden status dots: the house's greens for growth, the accent ink for experiments */
   --color-seed: #a7b48a;
   --color-growing: #7d9160;
   --color-evergreen: #4f6b44;
-  --color-experimental: #c98a5e;
+  --color-experimental: var(--color-accent);
 
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
@@ -46,12 +48,12 @@
   --color-muted: #8f8c84;
   --color-line: #282825;
   --color-line-strong: #3a3935;
-  --color-accent: #eba27a;
+  /* The light ink's hue, lightened only as far as AA needs: 5.0:1 on paper, 4.6:1 on surface */
+  --color-accent: #6685b8;
 
   --color-seed: #9aa77f;
   --color-growing: #8fa673;
   --color-evergreen: #6f9163;
-  --color-experimental: #e0a47a;
 }
 
 @media (min-width: 600px) {
@@ -396,6 +398,11 @@ h4 {
   margin-block: 1.8em;
 }
 
+/* Shrink the box to the image, so a small one doesn't sit on a full-width placeholder */
+.prose .img-placeholder {
+  width: fit-content;
+}
+
 .prose figcaption {
   margin-top: -1em;
   font-size: 0.875em;
@@ -446,6 +453,39 @@ h4 {
 .prose td {
   padding: 0.5em 0.75em;
   border-bottom: 1px solid var(--color-line);
+}
+
+/*
+  Box behind a loading image, so the space its width and height reserve reads as loading.
+  It is a layer under the image rather than the image's own background, so it animates only
+  opacity and the picture covers it once loaded. CSS can't tell when the image arrives, so it
+  pulses five times (about 8 s), starting after 0.3 s so fast loads never flash, then rests.
+  Reduced motion (above) keeps the still box. Used by PhotoGrid, PhotoView and, through
+  plugins/rehypeImagePlaceholders.ts, every markdown image.
+*/
+.img-placeholder {
+  position: relative;
+  display: block;
+}
+
+.img-placeholder::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 0.75rem;
+  background-color: var(--color-surface);
+  animation: placeholder 1.6s ease-in-out 0.3s 5;
+}
+
+/* Positioned after the box, so it paints over it */
+.img-placeholder img {
+  position: relative;
+}
+
+@keyframes placeholder {
+  50% {
+    opacity: 0.35;
+  }
 }
 
 /* Lists of rows: hairline on top of every row, and one closing the list */

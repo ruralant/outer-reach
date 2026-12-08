@@ -43,6 +43,7 @@ src/
     rows.ts                 postRow / noteRow → props for a ListRow
   plugins/
     remarkWikiLinks.ts      renders [[ ]] → <a class="wiki-link"> (wired in astro.config)
+    rehypeImagePlaceholders.ts  wraps each markdown <img> in .img-placeholder (wired in astro.config)
     noGpsInImages.ts        integration: `build` fails (dev warns) if an image in src/photos or
                             src/assets/images carries a GPS location — the repo is public
   layouts/                  BaseLayout (head, theme, Header + <main> + Footer), Longform (article grid:
@@ -84,15 +85,15 @@ Changing the link format means editing both.
 - **Garden note / blog post:** create the `.md` under **both** `content/<coll>/en/` and `.../it/` (content is per-locale, no auto-fallback for files). Match the schema for that collection.
 - **New page/route:** write a view in `components/views/` that takes `lang`, wraps itself in `BaseLayout` (which already renders the header and footer) and keeps its CSS in a scoped `<style>`; then add a wrapper under `pages/` **and** `pages/it/`.
 - **New UI text:** rule 2.
-- **Photo:** drop a `.jpg`/`.jpeg` into `src/photos/` — EXIF + sort + image optimization (WebP/responsive via `<Image>`) are automatic; slug = filename. Grids go through `PhotoGrid`; anything else uses `photo.image` with `astro:assets` `<Picture>` (AVIF + WebP fallback), never a raw `<img src>`. The original file, with all its EXIF, is committed to a public repo, so strip any GPS location first; `pnpm build` refuses a photo that has one (`plugins/noGpsInImages.ts`).
+- **Photo:** drop a `.jpg`/`.jpeg` into `src/photos/` — EXIF + sort + image optimization (WebP/responsive via `<Image>`) are automatic; slug = filename. Grids go through `PhotoGrid`; anything else uses `photo.image` with `astro:assets` `<Picture>` (AVIF + WebP fallback), never a raw `<img src>`; put `.img-placeholder` on the element wrapping it so a box pulses while it loads. The original file, with all its EXIF, is committed to a public repo, so strip any GPS location first; `pnpm build` refuses a photo that has one (`plugins/noGpsInImages.ts`).
 
 ## Design
 
 Same visual system as antoniorossi.net (`../portfolio`, Tailwind there, plain CSS here — no CSS framework, no new deps). Read before styling:
 
-- **Tokens** live on `:root` in `styles/global.css` and are redefined under `:root[data-theme="dark"]`, so write `var(--color-muted)`, never a dark-mode override: `paper` (bg), `surface`, `ink`, `ink-soft` (body copy), `muted` (meta), `line` / `line-strong` (hairlines), one terracotta `accent`, and `seed|growing|evergreen|experimental` for status dots. Hairlines, not shadows. The reset gives every element `border: 0 solid var(--color-line)`, so `border-top-width: 1px` alone draws a hairline.
+- **Tokens** live on `:root` in `styles/global.css` and are redefined under `:root[data-theme="dark"]`, so write `var(--color-muted)`, never a dark-mode override: `paper` (bg), `surface`, `ink`, `ink-soft` (body copy), `muted` (meta), `line` / `line-strong` (hairlines), one blue-black ink `accent` (`#34507f`, `#6685b8` dark; it was terracotta until December 2026, a common AI-generated look, so avoid cream-and-clay palettes), and `seed|growing|evergreen|experimental` for status dots (`experimental` is the accent). Hairlines, not shadows. The reset gives every element `border: 0 solid var(--color-line)`, so `border-top-width: 1px` alone draws a hairline.
 - **Type:** `var(--font-serif)` (Instrument Serif, single weight — never bold it) for titles; `var(--font-sans)` (Geist 400–600) for everything else. Both are vendored latin subsets loaded through Astro's `fonts` config. The serif has no arrow glyphs, so put `→ ←` in sans text; the serif **italic** is Basic Latin only (no à/è/ì/ò/ù), so keep it to fixed English words such as "Outer *Reach*".
-- **Shared classes:** `.container` (64rem page width, shared by header/main/footer), `.eyebrow`, `.link`, `.btn` (+ `.btn-outline`), `.section-title`, `.rows`, `.prose` (all rendered markdown; `a.wiki-link` gets a dotted underline).
+- **Shared classes:** `.container` (64rem page width, shared by header/main/footer), `.eyebrow`, `.link`, `.btn` (+ `.btn-outline`), `.section-title`, `.rows`, `.prose` (all rendered markdown; `a.wiki-link` gets a dotted underline), `.img-placeholder` (pulsing surface box behind a loading image; a `::before` layer, so the wrapper must not set its own background, nor the image).
 - **Breakpoints** (min-width): 600px (inline nav replaces the menu button), 800px (side columns, list grids), 1000px, 1385px.
 - **Patterns:** `PageHeader` (eyebrow + serif h1 + lede slot) opens every non-article page. Lists are `<ul class="rows">` of `ListRow`, whose title link is stretched over the row while tag pills sit above it — never nest links. Articles go through `Longform`; its `meta` slot is rendered twice (side column on wide screens, after the body on narrow), so keep it to `<div><dt class="eyebrow">…</dt><dd>…</dd></div>` rows.
 - **Whitespace gotcha:** Astro drops the space between back-to-back expressions in slotted text (`{n} {unit}` → "3notes"). Build such sentences as one template string.
