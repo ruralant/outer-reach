@@ -42,7 +42,7 @@ const t = useTranslations(lang);
 		</script>
 	</head>
 	<body>
-		<a href="#main-content" class="btn skip-link">{t("nav.skip")}</a>
+		<a href="#main-content" class="skip-link">{t("nav.skip")}</a>
 		<Header />
 		{/* tabindex lets the skip link move focus here, not only the scroll position */}
 		<main id="main-content" class="container" tabindex="-1">
@@ -56,8 +56,13 @@ const t = useTranslations(lang);
 	.skip-link {
 		position: fixed;
 		top: 1rem;
-		left: var(--gutter);
+		left: 1rem;
 		z-index: 10;
+		padding: 0.5rem 1rem;
+		border-radius: 0.25rem;
+		background-color: var(--color-ink);
+		color: var(--color-paper);
+		font-size: 0.875rem;
 	}
 
 	/* Off screen rather than display: none, which would take it out of the tab order */
