@@ -3,6 +3,8 @@ import type { CollectionEntry } from "astro:content";
 import type { MarkdownHeading } from "astro";
 import Longform from "./Longform.astro";
 import Tag from "../components/Tag.astro";
+import BlueskyReplies from "../components/BlueskyReplies.astro";
+import { ATPROTO_ON, blueskyPostUri, documentUri } from "../lib/atproto";
 import { useTranslations, localePath, localeDateString } from "../i18n/utils";
 import type { Lang } from "../i18n/ui";
 
@@ -12,7 +14,7 @@ interface Props {
 }
 
 const { post, headings } = Astro.props;
-const { title, description, published, updated, author, tags } = post.data;
+const { title, description, published, updated, author, tags, blueskyPost } = post.data;
 const lang = (Astro.currentLocale || "en") as Lang;
 const t = useTranslations(lang);
 
@@ -25,6 +27,7 @@ const iso = (date: Date) => date.toISOString().slice(0, 10);
 	back={{ href: localePath(lang, "/blog/"), text: t("blog.all") as string }}
 	eyebrow={`${t("blog.title")} · ${localeDateString(published, lang)}`}
 	headings={headings}
+	recordUri={ATPROTO_ON ? documentUri(post) : undefined}
 >
 	<Fragment slot="meta">
 		<div>
@@ -54,4 +57,10 @@ const iso = (date: Date) => date.toISOString().slice(0, 10);
 	</Fragment>
 
 	<slot />
+
+	<Fragment slot="appendix">
+		{ATPROTO_ON && blueskyPost && (
+			<BlueskyReplies url={blueskyPost} uri={blueskyPostUri(blueskyPost)} />
+		)}
+	</Fragment>
 </Longform>

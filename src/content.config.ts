@@ -2,6 +2,12 @@ import { defineCollection } from "astro:content";
 import { z } from "astro/zod";
 import { glob } from "astro/loaders";
 
+/** Web address of the site's own Bluesky post about an entry, whose replies are shown under it */
+const blueskyPost = z
+  .string()
+  .regex(/^https:\/\/bsky\.app\/profile\/[^/]+\/post\/[a-z2-7]{13}$/, "Not a Bluesky post address")
+  .optional();
+
 const garden = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/garden" }),
   schema: z.object({
@@ -15,6 +21,7 @@ const garden = defineCollection({
     updated: z.coerce.date().optional(),
     author: z.string().optional(),
     draft: z.boolean().optional().default(false),
+    blueskyPost,
   }),
 });
 
@@ -28,6 +35,7 @@ const blog = defineCollection({
     updated: z.coerce.date().optional(),
     author: z.string().optional(),
     draft: z.boolean().optional().default(false),
+    blueskyPost,
   }),
 });
 

@@ -11,9 +11,11 @@ interface Props {
 	/** Short line above the title on small screens, where the side column is hidden */
 	eyebrow: string;
 	headings?: MarkdownHeading[];
+	/** AT URI of the page's own standard.site record */
+	recordUri?: string;
 }
 
-const { title, description, back, eyebrow, headings = [] } = Astro.props;
+const { title, description, back, eyebrow, headings = [], recordUri } = Astro.props;
 const lang = (Astro.currentLocale || "en") as Lang;
 const t = useTranslations(lang);
 
@@ -25,7 +27,7 @@ const showToc = toc.length > 2;
 const meta = await Astro.slots.render("meta");
 ---
 
-<BaseLayout title={`${title} — ${t("site.title")}`} description={description}>
+<BaseLayout title={`${title} — ${t("site.title")}`} description={description} recordUri={recordUri}>
 	<article class="longform">
 		<aside>
 			<div class="aside-inner">

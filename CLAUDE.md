@@ -39,6 +39,8 @@ src/
     garden.ts               backlinks, related-notes, note-graph (re-parses [[ ]] at build)
     blog.ts                 per-locale fetch + sort
     photos.ts               reads src/photos/*.jpg EXIF + attaches ImageMetadata (via import.meta.glob) at build
+    atproto.ts              AT Protocol account, record keys, one publication per language (see AT Protocol)
+    bluesky.ts              fetches and filters a Bluesky thread, in the browser, on request
     navigation.ts           header / mobile menu / footer links, one list
     rows.ts                 postRow / noteRow → props for a ListRow
   plugins/
@@ -51,13 +53,17 @@ src/
   components/views/         ONE view per page (HomeView, BlogIndexView, GardenIndexView, TagsView, TaggedView,
                             GardenStatusView, PhotosView, PhotoView, NowView, ManifestoView) — markup + styles
   components/               Header, Footer, PageHeader, SectionHead, ListRow, Tag, StatusBadge, NoteLinks,
-                            PhotoGrid, SolarpunkHouse, LanguageSwitcher, ThemeToggle
+                            PhotoGrid, SolarpunkHouse, LanguageSwitcher, ThemeToggle, BlueskyReplies
   pages/                    thin route wrappers: EN at root, IT mirror under pages/it/ (see i18n rule)
+    .well-known/[file].ts   did.json + the files that tie the domain to its AT Protocol account
+    api/[file].ts           atproto.json, the records to publish
   styles/global.css         design tokens, reset, .container/.eyebrow/.link/.btn/.section-title/.prose
   assets/solarpunk.svg      homepage illustration, copied from the portfolio (see Design)
   photos/*.jpg              photo gallery source (filename = slug); optimized via astro:assets <Image>
   assets/images/            CMS media uploads (relative public_folder; see Content editing)
 astro.config.mjs            site URL, i18n, local fonts, remark plugin, GPS check, __APP_VERSION__
+scripts/publish-atproto.js  writes the AT Protocol records; run by .github/workflows/atproto.yml
+vercel.json                 headers + one rewrite for /.well-known (nothing else is configured here)
 public/admin/               Sveltia CMS: index.html + config.yml + vendored bundle
 ```
 
@@ -78,7 +84,7 @@ Changing the link format means editing both.
 **4. Schema field names differ — `content.config.ts` is the source of truth (README is informational only).**
 - `garden`: `created`, plus `status` ∈ `seed|growing|evergreen|experimental` (default `seed`).
 - `blog`: uses **`published`** (not `created`).
-- Both: `title`, `description`, `tags[]`, `updated?`, `author?`, `draft?`. `draft:true` hides from listings.
+- Both: `title`, `description`, `tags[]`, `updated?`, `author?`, `draft?`, `blueskyPost?` (see AT Protocol). `draft:true` hides from listings.
 
 ## Adding things (checklists)
 
@@ -109,7 +115,7 @@ Non-code content is edited through **Sveltia CMS** at `/admin/`, which commits m
 
 **`config.yml` mirrors `content.config.ts`, which stays the source of truth (rule 4)** — change the Zod schema first, then the CMS fields; a field in one but not the other is a bug. Also:
 
-- `i18n: { structure: multiple_folders, locales: [en, it], default_locale: en }` matches the on-disk layout (rule 1). Per field: `i18n: true` = translated (title/description/body, garden `tags`), `i18n: duplicate` = copied across locales (dates, `status`, `author`, `draft`).
+- `i18n: { structure: multiple_folders, locales: [en, it], default_locale: en }` matches the on-disk layout (rule 1). Per field: `i18n: true` = translated (title/description/body, `tags`, `blueskyPost`), `i18n: duplicate` = copied across locales (dates, `status`, `author`, `draft`).
 - Uploads go to `src/assets/images`, **not** `public/` — and `public_folder` is deliberately *relative* (`../../../assets/images`), because only relative paths trigger Astro's build-time markdown image optimization.
 - `media_libraries.default.config.transformations.raster_image` re-encodes every JPEG/PNG/WebP/AVIF/GIF upload to WebP (max 2400px) in the browser before commit. Redrawing on a canvas drops all metadata, so phone GPS never reaches the repo. HEIC passes through untouched; the build's GPS check catches it.
 - `now` / `manifesto` are body-only entries in the `pages` file collection: those files have no frontmatter and must stay plain markdown on save.
@@ -117,6 +123,19 @@ Non-code content is edited through **Sveltia CMS** at `/admin/`, which commits m
 - No editorial workflow (Sveltia has no draft-as-PR before v1.0) — saves land on `main`; `draft: true` is the stand-in, and the opt-in line sits commented at the bottom of `config.yml`.
 - Wiki-links are plain text to the CMS. Backlinks and the graph resolve at build, so a `[[slug]]` typed in the CMS only materializes on the next deploy.
 - Local editing needs none of the auth stack: `pnpm dev`, open `/admin/`, choose **Work with Local Repository** (Chrome/Edge, File System Access API).
+
+## AT Protocol
+
+Same integration as antoniorossi.net, with its own account. The blog and garden are published to it as [standard.site](https://standard.site) records: metadata and a link, never the text.
+
+- **One account, two publications.** The records have no language field, so `en` and `it` are separate publications (`https://www.outerreach.life` and `…/it`), each with that locale's posts and notes. Never change the keys in `PUBLICATION_URIS`.
+- **The account is `did:web:www.outerreach.life`**, so `/.well-known/did.json` on this site **is** its identity: if that file goes missing, redirects or names the wrong key, the account stops working. The ID can never change, `www` must never become a redirect (did:web resolvers reject those), and the account must never be deleted: Bluesky then blocks its ID for good ([bluesky-social/atproto#3455](https://github.com/bluesky-social/atproto/issues/3455)).
+- **Switch:** `PUBLIC_ATPROTO_SIGNING_KEY` + `PUBLIC_ATPROTO_HOST`, set in Vercel (see `.env.example`). While unset, no page mentions the account and none of its files are built. Set them for a local build to see the "on" output.
+- **Record keys** come from the entry's date, collection, locale and file name; changing any of them deletes the record and creates a new one on the next publish.
+- **Readers trust a record only if its page names it back**, hence `<link rel="site.standard.document">` in `BaseLayout` (`recordUri`, passed down through `Longform`).
+- **Publishing:** Vercel has no after-deploy hook, so the `Publish to AT Protocol` workflow runs on each push to `main`, waits until the live `/api/atproto.json` names that commit (`VERCEL_GIT_COMMIT_SHA`), then writes only the differences, with the `ATPROTO_APP_PASSWORD` Actions secret. Without the secret it skips. A failure never affects the site, and the next push retries.
+- **`/.well-known/site.standard.publication/it`** can't be a file beside one named `site.standard.publication`, so it is built as `….it` and `vercel.json` rewrites it. `astro preview` doesn't apply `vercel.json`.
+- **`blueskyPost`** (optional, blog and garden, per locale): address of the account's own Bluesky post about the page. `BlueskyReplies` then shows its replies, contacting Bluesky only when the reader presses the button. Keep it that way: no avatars, no count fetched up front, and replies only ever inserted as text.
 
 ## Notable details
 

@@ -117,6 +117,25 @@ export const ui = {
     "rss.description":
       "A journey towards a rural and sufficient life at the far edge of society.",
 
+    // AT Protocol: how each language's publication is listed in readers
+    "atproto.name": "Outer Reach",
+    "atproto.description":
+      "A journey towards a rural and sufficient life at the far edge of society.",
+
+    // Replies from Bluesky
+    "bluesky.title": "Replies on Bluesky",
+    "bluesky.reply": "Reply on Bluesky",
+    "bluesky.newTab": "(opens in a new tab)",
+    "bluesky.openReply": "(opens on Bluesky in a new tab)",
+    "bluesky.intro":
+      "Showing them fetches the thread from Bluesky, only when you ask.",
+    "bluesky.show": "Show replies",
+    "bluesky.loading": "Loading…",
+    "bluesky.none": "No replies to show yet.",
+    "bluesky.noText": "This reply has no text. Open it on Bluesky to see it.",
+    "bluesky.failed":
+      "Bluesky didn’t send the replies. Try again, or read them on Bluesky.",
+
     // Accessibility
     "a11y.toggleTheme": "Toggle theme",
     "a11y.switchLang": "Switch language",
@@ -237,6 +256,26 @@ export const ui = {
     "rss.title": "Note del giardino e articoli del blog",
     "rss.description":
       "Feed RSS con le note del giardino e gli articoli del blog in italiano.",
+
+    // AT Protocol: how each language's publication is listed in readers
+    "atproto.name": "Outer Reach (italiano)",
+    "atproto.description":
+      "Un viaggio verso una vita rurale e sufficiente, ai margini estremi della società.",
+
+    // Replies from Bluesky
+    "bluesky.title": "Risposte su Bluesky",
+    "bluesky.reply": "Rispondi su Bluesky",
+    "bluesky.newTab": "(si apre in una nuova scheda)",
+    "bluesky.openReply": "(si apre su Bluesky in una nuova scheda)",
+    "bluesky.intro":
+      "Per mostrarle, la conversazione viene richiesta a Bluesky, solo quando lo chiedi tu.",
+    "bluesky.show": "Mostra le risposte",
+    "bluesky.loading": "Caricamento…",
+    "bluesky.none": "Ancora nessuna risposta da mostrare.",
+    "bluesky.noText":
+      "Questa risposta non contiene testo. Aprila su Bluesky per vederla.",
+    "bluesky.failed":
+      "Bluesky non ha inviato le risposte. Riprova, o leggile su Bluesky.",
 
     // Accessibility
     "a11y.toggleTheme": "Cambia tema",

@@ -1,0 +1,204 @@
+---
+import { useTranslations } from "../i18n/utils";
+import type { Lang } from "../i18n/ui";
+
+interface Props {
+	/** The Bluesky post's web address */
+	url: string;
+	/** The same post's AT URI */
+	uri: string;
+}
+
+const { url, uri } = Astro.props;
+const lang = (Astro.currentLocale || "en") as Lang;
+const t = useTranslations(lang);
+---
+
+<section
+	class="replies"
+	aria-labelledby="bluesky-replies"
+	data-bluesky-replies={uri}
+	data-loading={t("bluesky.loading")}
+	data-none={t("bluesky.none")}
+	data-no-text={t("bluesky.noText")}
+	data-failed={t("bluesky.failed")}
+>
+	<div class="head">
+		<h2 id="bluesky-replies" tabindex="-1">{t("bluesky.title")}</h2>
+		<a class="link" href={url} target="_blank" rel="external noopener noreferrer">
+			{t("bluesky.reply")}<span class="arrow" aria-hidden="true">&nbsp;↗</span><span class="sr-only">&nbsp;{t("bluesky.newTab")}</span>
+		</a>
+	</div>
+
+	<p class="status" role="status">{t("bluesky.intro")}</p>
+	<button class="btn" type="button">{t("bluesky.show")}</button>
+
+	<template>
+		<li>
+			<div class="reply">
+				<p class="by">
+					<span data-name></span>
+					<a target="_blank" rel="external noopener noreferrer"><time></time><span class="sr-only">&nbsp;{t("bluesky.openReply")}</span></a>
+				</p>
+				<p class="text"></p>
+			</div>
+			<ol></ol>
+		</li>
+	</template>
+	<ol class="thread" hidden></ol>
+</section>
+
+<script>
+	import type { Reply } from "../lib/bluesky";
+
+	const locale = document.documentElement.lang === "it" ? "it-IT" : "en-GB";
+	const dateFormat = new Intl.DateTimeFormat(locale, { dateStyle: "long" });
+
+	for (const section of document.querySelectorAll<HTMLElement>("[data-bluesky-replies]")) {
+		const { blueskyReplies: uri, loading, none, noText, failed } = section.dataset;
+		const heading = section.querySelector("h2")!;
+		const status = section.querySelector<HTMLElement>(".status")!;
+		const button = section.querySelector("button")!;
+		const template = section.querySelector("template")!;
+		const thread = section.querySelector<HTMLElement>(".thread")!;
+		const label = button.textContent;
+
+		// Replies are strangers' text, so they are only ever set as text, never as HTML
+		const show = (list: Element, replies: Reply[]) => {
+			for (const reply of replies) {
+				const item = template.content.cloneNode(true) as DocumentFragment;
+				const time = item.querySelector("time")!;
+				item.querySelector("[data-name]")!.textContent = reply.name;
+				item.querySelector("a")!.href = reply.url;
+				time.dateTime = reply.date;
+				time.textContent = dateFormat.format(new Date(reply.date));
+				item.querySelector(".text")!.textContent = reply.text || noText!;
+				const answers = item.querySelector("ol")!;
+				if (reply.replies.length > 0) show(answers, reply.replies);
+				else answers.remove();
+				list.append(item);
+			}
+		};
+
+		button.addEventListener("click", async () => {
+			button.disabled = true;
+			button.textContent = loading!;
+			try {
+				const { fetchReplies } = await import("../lib/bluesky");
+				const replies = await fetchReplies(uri!);
+				show(thread, replies);
+				thread.hidden = replies.length === 0;
+				status.hidden = replies.length > 0;
+				status.textContent = none!;
+				// The button that had focus is gone
+				button.remove();
+				heading.focus();
+			} catch {
+				status.textContent = failed!;
+				button.disabled = false;
+				button.textContent = label;
+			}
+		});
+	}
+</script>
+
+<style>
+	.replies {
+		margin-top: 4rem;
+		padding-top: 2rem;
+		border-top: 1px solid var(--color-line);
+	}
+
+	.head {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 0.75rem 1.5rem;
+	}
+
+	h2 {
+		font-family: var(--font-serif);
+		font-size: 2rem;
+		line-height: 1;
+		letter-spacing: var(--tracking-title);
+		color: var(--color-ink);
+		outline: none;
+	}
+
+	.link {
+		font-size: 0.9375rem;
+		color: var(--color-ink);
+	}
+
+	.arrow {
+		color: var(--color-accent);
+	}
+
+	.status {
+		margin-top: 1.25rem;
+		line-height: 1.625;
+		color: var(--color-ink-soft);
+	}
+
+	.btn {
+		margin-top: 1.25rem;
+	}
+
+	.btn:disabled {
+		cursor: default;
+		opacity: 0.6;
+	}
+
+	.thread {
+		margin-top: 1.5rem;
+	}
+
+	/* Answers step in, up to three levels: deeper ones would run out of room on a phone */
+	.thread ol {
+		margin-left: 1rem;
+	}
+
+	.thread ol ol ol ol {
+		margin-left: 0;
+	}
+
+	.reply {
+		padding-block: 1.25rem;
+		border-top: 1px solid var(--color-line);
+	}
+
+	.by {
+		font-weight: 500;
+		overflow-wrap: anywhere;
+		color: var(--color-ink);
+	}
+
+	.by a {
+		margin-left: 0.5rem;
+		font-size: 0.875rem;
+		font-weight: 400;
+		white-space: nowrap;
+		font-variant-numeric: tabular-nums;
+		color: var(--color-muted);
+		transition: color 150ms;
+	}
+
+	.by a:hover {
+		color: var(--color-accent);
+	}
+
+	.text {
+		margin-top: 0.375rem;
+		line-height: 1.625;
+		overflow-wrap: anywhere;
+		white-space: pre-line;
+		color: var(--color-ink-soft);
+	}
+
+	@media (min-width: 800px) {
+		.thread ol {
+			margin-left: 2rem;
+		}
+	}
+</style>

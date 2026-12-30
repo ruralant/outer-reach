@@ -1,0 +1,27 @@
+# Publishes the blog and garden to the site's AT Protocol account once Vercel has deployed them.
+# A failure leaves the site as it is, and the next push retries.
+name: Publish to AT Protocol
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+# Only the newest commit matters. A run cut short is completed by the one that replaced it
+concurrency:
+  group: atproto
+  cancel-in-progress: true
+jobs:
+  publish:
+    # Manual runs could otherwise pick another branch, which is never the live site
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node scripts/publish-atproto.js
+        env:
+          SITE_URL: https://www.outerreach.life
+          ATPROTO_APP_PASSWORD: ${{ secrets.ATPROTO_APP_PASSWORD }}

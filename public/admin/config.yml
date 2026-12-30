@@ -114,6 +114,19 @@ collections:
           required: false,
           i18n: duplicate,
         }
+      - {
+          name: blueskyPost,
+          label: Bluesky post,
+          widget: string,
+          required: false,
+          pattern:
+            [
+              "^https://bsky\\.app/profile/[^/]+/post/[a-z2-7]{13}$",
+              "a link such as https://bsky.app/profile/outerreach.life/post/…",
+            ],
+          hint: Link to your own Bluesky post about this page; its replies are shown under it,
+          i18n: true,
+        }
       - { name: body, label: Body, widget: markdown, i18n: true }
 
   - name: garden
@@ -180,6 +193,19 @@ collections:
           default: false,
           required: false,
           i18n: duplicate,
+        }
+      - {
+          name: blueskyPost,
+          label: Bluesky post,
+          widget: string,
+          required: false,
+          pattern:
+            [
+              "^https://bsky\\.app/profile/[^/]+/post/[a-z2-7]{13}$",
+              "a link such as https://bsky.app/profile/outerreach.life/post/…",
+            ],
+          hint: Link to your own Bluesky post about this page; its replies are shown under it,
+          i18n: true,
         }
       - { name: body, label: Body, widget: markdown, i18n: true }
 
