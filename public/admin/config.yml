@@ -20,13 +20,15 @@ backend:
 media_folder: src/assets/images
 public_folder: /src/assets/images
 
-# Re-encode every raster upload (JPEG, PNG, WebP, AVIF, GIF) to WebP in the
-# browser before it is committed. Redrawing the image on a canvas drops all its
-# metadata, so a phone photo's GPS location never reaches the public repo.
+# Re-encode every raster upload (JPEG, PNG, WebP, AVIF, GIF, HEIC) to WebP in
+# the browser before it is committed. Redrawing the image on a canvas drops all
+# its metadata, so a phone photo's GPS location never reaches the public repo.
 # Larger images are scaled down to fit 2400px; Astro re-optimises for display
-# anyway. Side effect: an animated GIF becomes a still image. HEIC files pass
-# through untouched, so the build's location check (src/plugins/noGpsInImages.ts)
-# is the backstop for those.
+# anyway. HEIC is decoded by a library the CMS fetches from UNPKG on first use;
+# if that fails, the upload fails rather than passing the original through.
+# Animated GIF, WebP and PNG files are NOT re-encoded (that would flatten
+# them), so an animated WebP/PNG keeps its metadata and the build's location
+# check (src/plugins/noGpsInImages.ts) is the backstop (GIF has no EXIF block).
 media_libraries:
   default:
     config:
@@ -218,11 +220,11 @@ collections:
           - { name: body, label: Body, widget: markdown }
 
 # ---------------------------------------------------------------------------
-# Editorial workflow (draft-as-PR) is NOT yet supported by Sveltia CMS — it is
-# on their roadmap for v1.0 (expected mid-2026). Until then, the equivalent
-# keyed to this site's existing markers is the `draft` toggle above:
-# draft: true commits to main but hides the entry from all listings/RSS.
-# When Sveltia 1.0 ships, draft-as-PR becomes a one-line opt-in here:
+# Editorial workflow (draft-as-PR) is supported by Sveltia CMS but deliberately
+# OFF here: saves commit straight to main (= a deploy). The stand-in, keyed to
+# this site's existing markers, is the `draft` toggle above: draft: true
+# commits to main but hides the entry from all listings/RSS. To have every
+# save open a pull request instead, uncomment:
 #
 # publish_mode: editorial_workflow
 # ---------------------------------------------------------------------------

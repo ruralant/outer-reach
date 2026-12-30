@@ -7,10 +7,22 @@
     <title>Content Manager · Outer Reach</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <!--
-      Sveltia CMS v0.203.2, vendored (no CDN dependency at runtime).
-      To upgrade: download the new bundle and replace sveltia-cms.js, e.g.
-        curl -sL -o public/admin/sveltia-cms.js https://unpkg.com/@sveltia/cms@<version>/dist/sveltia-cms.js
+      Sveltia CMS v5.1.0, vendored: the CMS code itself never comes from a CDN.
+      (This upstream build still fetches its fonts from jsDelivr, non-English
+      UI strings and on-demand helper libraries from UNPKG, and checks UNPKG
+      for new versions.)
+      To upgrade: unpack the release tarball (npm checks its integrity) in a
+      scratch directory and replace sveltia-cms.js AND chunks/, e.g.
+        cd "$(mktemp -d)" && npm pack @sveltia/cms@<version> && tar -xzf sveltia-cms-*.tgz
+        cp package/dist/sveltia-cms.js <repo>/public/admin/
+        rm -rf <repo>/public/admin/chunks && rsync -a --exclude='*.map' package/dist/chunks/ <repo>/public/admin/chunks/
       then update the version in this comment.
+
+      chunks/ holds code split out of the main script since v0.262 (local
+      repository mode, GitLab/Gitea backends, map field, React previews, mobile
+      sign-in QR code). The script loads each chunk from ./chunks/ next to
+      itself and only falls back to UNPKG when it is missing, so always copy
+      the folder along with the script.
 
       Keep taking dist/sveltia-cms.js (classic build) and loading it WITHOUT
       type="module" — the package also ships dist/sveltia-cms.mjs (ESM), and
