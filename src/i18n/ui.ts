@@ -29,6 +29,7 @@ export const ui = {
     "nav.exploreGarden": "Explore the garden",
     "nav.manifesto": "Read the manifesto",
     "nav.main": "Main",
+    "nav.skip": "Skip to content",
     "menu.open": "Menu",
     "menu.close": "Close",
 
@@ -168,6 +169,7 @@ export const ui = {
     "nav.exploreGarden": "Esplora il giardino",
     "nav.manifesto": "Leggi il manifesto",
     "nav.main": "Principale",
+    "nav.skip": "Vai al contenuto",
     "menu.open": "Menu",
     "menu.close": "Chiudi",
 

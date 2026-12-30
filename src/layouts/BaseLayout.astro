@@ -3,6 +3,8 @@ import { Font } from "astro:assets";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { CONTRACT_URL } from "../lib/terms";
+import { useTranslations } from "../i18n/utils";
+import type { Lang } from "../i18n/ui";
 import "../styles/global.css";
 
 interface Props {
@@ -13,10 +15,12 @@ interface Props {
 }
 
 const { title, description, recordUri } = Astro.props;
+const lang = (Astro.currentLocale || "en") as Lang;
+const t = useTranslations(lang);
 ---
 
 <!DOCTYPE html>
-<html lang={Astro.currentLocale || "en"}>
+<html lang={lang}>
 	<head>
 		<meta charset="utf-8" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -38,8 +42,10 @@ const { title, description, recordUri } = Astro.props;
 		</script>
 	</head>
 	<body>
+		<a href="#main-content" class="skip-link">{t("nav.skip")}</a>
 		<Header />
-		<main class="container">
+		{/* tabindex lets the skip link move focus here, not only the scroll position */}
+		<main id="main-content" class="container" tabindex="-1">
 			<slot />
 		</main>
 		<Footer />
@@ -47,6 +53,28 @@ const { title, description, recordUri } = Astro.props;
 </html>
 
 <style>
+	.skip-link {
+		position: fixed;
+		top: 1rem;
+		left: 1rem;
+		z-index: 10;
+		padding: 0.5rem 1rem;
+		border-radius: 0.25rem;
+		background-color: var(--color-ink);
+		color: var(--color-paper);
+		font-size: 0.875rem;
+	}
+
+	/* Off screen rather than display: none, which would take it out of the tab order */
+	.skip-link:not(:focus) {
+		translate: 0 -5rem;
+	}
+
+	/* Focus only passes through on the way to the content, so don't outline the whole page */
+	main:focus {
+		outline: none;
+	}
+
 	main {
 		padding-top: 2rem;
 		padding-bottom: 5rem;
