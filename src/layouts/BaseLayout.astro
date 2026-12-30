@@ -8,9 +8,11 @@ import "../styles/global.css";
 interface Props {
 	title: string;
 	description?: string;
+	/** AT URI of the page's own standard.site record. Readers trust a record only if its page names it */
+	recordUri?: string;
 }
 
-const { title, description } = Astro.props;
+const { title, description, recordUri } = Astro.props;
 ---
 
 <!DOCTYPE html>
@@ -22,6 +24,7 @@ const { title, description } = Astro.props;
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 		{description && <meta name="description" content={description} />}
+		{recordUri && <link rel="site.standard.document" href={recordUri} />}
 		<link rel="terms-of-service" href={CONTRACT_URL} />
 		<Font cssVariable="--font-serif" />
 		<Font cssVariable="--font-sans" />

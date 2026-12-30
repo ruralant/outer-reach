@@ -6,6 +6,8 @@ import Tag from "../components/Tag.astro";
 import StatusBadge from "../components/StatusBadge.astro";
 import NoteLinks from "../components/NoteLinks.astro";
 import type { GardenNote } from "../lib/garden";
+import BlueskyReplies from "../components/BlueskyReplies.astro";
+import { ATPROTO_ON, blueskyPostUri, documentUri } from "../lib/atproto";
 import { useTranslations, localePath, localeDateString } from "../i18n/utils";
 import type { Lang } from "../i18n/ui";
 
@@ -17,7 +19,7 @@ interface Props {
 }
 
 const { note, backlinks, relatedNotes, headings } = Astro.props;
-const { title, description, created, updated, author, tags, status } = note.data;
+const { title, description, created, updated, author, tags, status, blueskyPost } = note.data;
 const lang = (Astro.currentLocale || "en") as Lang;
 const t = useTranslations(lang);
 
@@ -30,6 +32,7 @@ const iso = (date: Date) => date.toISOString().slice(0, 10);
 	back={{ href: localePath(lang, "/garden/"), text: t("garden.all") as string }}
 	eyebrow={`${t(`status.${status}`)} · ${t("note.planted")} ${localeDateString(created, lang)}`}
 	headings={headings}
+	recordUri={ATPROTO_ON ? documentUri(note) : undefined}
 >
 	<Fragment slot="meta">
 		<div>
@@ -67,5 +70,8 @@ const iso = (date: Date) => date.toISOString().slice(0, 10);
 	<Fragment slot="appendix">
 		<NoteLinks title={t("note.relatedNotes") as string} notes={relatedNotes} />
 		<NoteLinks title={t("note.linkedFrom") as string} notes={backlinks} />
+		{ATPROTO_ON && blueskyPost && (
+			<BlueskyReplies url={blueskyPost} uri={blueskyPostUri(blueskyPost)} />
+		)}
 	</Fragment>
 </Longform>
