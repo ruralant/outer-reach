@@ -28,23 +28,23 @@ if (collection === "blog") {
 
 const section = collection === "blog" ? (t("blog.title") as string) : (t("garden.title") as string);
 const lede = collection === "blog" ? t("blog.tagsSubtitle") : t("tags.subtitle");
-const allHref = localePath(lang, `/${collection}/`);
-const allText = collection === "blog" ? t("blog.all") : t("garden.all");
+const all = {
+	href: localePath(lang, `/${collection}/`),
+	text: (collection === "blog" ? t("blog.all") : t("garden.all")) as string,
+};
 const unit = (n: number) =>
 	collection === "blog" ? (n === 1 ? t("blog.post") : t("blog.posts")) : n === 1 ? t("note.note") : t("note.notes");
 ---
 
 <BaseLayout title={`${t("tags.title")} — ${section} — ${t("site.title")}`} description={lede as string}>
-	<PageHeader eyebrow={section} title={t("tags.title") as string}>
-		{`${lede}.`}{" "}<a class="link" href={allHref}>{allText}</a>
-	</PageHeader>
+	<PageHeader title={t("tags.title") as string} back={all}>{`${lede}.`}</PageHeader>
 
 	<ul class="tags">
 		{tags.map(({ tag, count }) => (
 			<li>
 				<a href={localePath(lang, `/${collection}/tags/${tag}`)}>
-					<span class="name">{tag}</span>
-					<span class="count">{count} {unit(count)}</span>
+					<span class="title-md">{tag}</span>
+					<span class="count">{`${count} ${unit(count)}`}</span>
 				</a>
 			</li>
 		))}
@@ -54,61 +54,28 @@ const unit = (n: number) =>
 <style>
 	.tags {
 		display: grid;
-		column-gap: 2.5rem;
-		border-bottom: 1px solid var(--color-line);
-	}
-
-	@media (min-width: 600px) {
-		.tags {
-			grid-template-columns: repeat(2, minmax(0, 1fr));
-			border-bottom: 0;
-		}
-	}
-
-	@media (min-width: 1000px) {
-		.tags {
-			grid-template-columns: repeat(3, minmax(0, 1fr));
-		}
-	}
-
-	.tags li {
-		border-top: 1px solid var(--color-line);
-	}
-
-	@media (min-width: 600px) {
-		.tags li {
-			border-bottom: 1px solid var(--color-line);
-			margin-bottom: -1px;
-		}
+		grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+		gap: 1.5rem 2rem;
 	}
 
 	.tags a {
-		display: flex;
+		display: inline-flex;
+		flex-wrap: wrap;
 		align-items: baseline;
-		justify-content: space-between;
-		gap: 1rem;
-		padding-block: 1.25rem;
+		gap: 0 0.75rem;
 	}
 
-	.name {
-		font-family: var(--font-serif);
-		font-size: 1.65rem;
-		line-height: 1.15;
-		letter-spacing: var(--tracking-title);
-		color: var(--color-ink);
-		text-decoration-color: color-mix(in oklab, var(--color-accent) 60%, transparent);
-		text-decoration-thickness: 1px;
-		text-underline-offset: 0.18em;
+	.title-md {
+		text-decoration: underline 2px color-mix(in oklab, var(--color-accent) 45%, transparent);
+		text-underline-offset: 0.15em;
+		transition: text-decoration-color 150ms;
 	}
 
-	.tags a:hover .name {
-		text-decoration-line: underline;
+	.tags a:hover .title-md {
+		text-decoration-color: var(--color-accent);
 	}
 
 	.count {
-		font-size: 0.875rem;
-		font-variant-numeric: tabular-nums;
 		color: var(--color-muted);
-		white-space: nowrap;
 	}
 </style>

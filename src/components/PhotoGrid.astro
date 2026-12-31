@@ -7,28 +7,28 @@ import type { Lang } from "../i18n/ui";
 interface Props {
 	photos: Photo[];
 	lang: Lang;
-	/** Columns below 600px; the homepage strip of three keeps 3 so no photo is left alone */
-	mobileColumns?: 2 | 3;
 }
 
-const { photos, lang, mobileColumns = 2 } = Astro.props;
-// Cell width in a 64rem container with three columns: (1024 - 2 * 32 - 2 * 16) / 3
-const cell = 310;
+const { photos, lang } = Astro.props;
+const ratio = ({ image }: Photo) => Math.round((image.width / image.height) * 1000) / 1000;
 ---
 
-<ul class="grid" style={`--mobile-cols: ${mobileColumns}`}>
+{/*
+	Rows of equal height, each photo as wide as its own shape asks: nothing is cropped. They are
+	compressed harder than the photo's own page, which each one links to.
+*/}
+<ul class="photos">
 	{photos.map((photo, i) => (
-		<li>
+		<li style={`--ratio: ${ratio(photo)}`}>
 			<a class="img-placeholder" href={localePath(lang, `/photos/${photo.slug}`)}>
 				<Picture
 					src={photo.image}
 					alt={photo.alt[lang]}
-					width={cell}
-					height={cell}
-					widths={[cell, cell * 2]}
-					sizes={`(max-width: 599px) ${mobileColumns === 3 ? 31 : 46}vw, ${cell}px`}
+					widths={[360, 540, 1080]}
+					sizes="(max-width: 599px) 92vw, 540px"
 					formats={["avif"]}
 					fallbackFormat="webp"
+					quality={40}
 					loading={i === 0 ? "eager" : "lazy"}
 					fetchpriority={i === 0 ? "high" : "auto"}
 					decoding="async"
@@ -39,24 +39,22 @@ const cell = 310;
 </ul>
 
 <style>
-	.grid {
-		display: grid;
-		grid-template-columns: repeat(var(--mobile-cols), minmax(0, 1fr));
-		gap: 0.75rem;
+	.photos {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1rem;
 	}
 
-	@media (min-width: 600px) {
-		.grid {
-			grid-template-columns: repeat(3, minmax(0, 1fr));
-			gap: 1rem;
-		}
+	li {
+		flex: var(--ratio) 1 calc(var(--ratio) * 13rem);
+		max-width: calc(var(--ratio) * 26rem);
 	}
 
 	/* .img-placeholder (global.css) draws the pulsing box behind the photo while it loads */
 	a {
-		aspect-ratio: 1;
+		aspect-ratio: var(--ratio);
 		overflow: hidden;
-		border-radius: 0.75rem;
+		border-radius: var(--radius);
 	}
 
 	a :global(img) {

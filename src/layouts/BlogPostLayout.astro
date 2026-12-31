@@ -2,9 +2,11 @@
 import type { CollectionEntry } from "astro:content";
 import type { MarkdownHeading } from "astro";
 import Longform from "./Longform.astro";
-import Tag from "../components/Tag.astro";
 import BlueskyReplies from "../components/BlueskyReplies.astro";
+import Daylight from "../components/Daylight.astro";
+import TagList from "../components/TagList.astro";
 import { ATPROTO_ON, blueskyPostUri, documentUri } from "../lib/atproto";
+import { daylightHours } from "../lib/daylight";
 import { useTranslations, localePath, localeDateString } from "../i18n/utils";
 import type { Lang } from "../i18n/ui";
 
@@ -19,40 +21,40 @@ const lang = (Astro.currentLocale || "en") as Lang;
 const t = useTranslations(lang);
 
 const iso = (date: Date) => date.toISOString().slice(0, 10);
+const hours = String(Math.round(daylightHours(published)));
 ---
 
 <Longform
 	title={title}
 	description={description}
 	back={{ href: localePath(lang, "/blog/"), text: t("blog.all") as string }}
-	eyebrow={`${t("blog.title")} · ${localeDateString(published, lang)}`}
 	headings={headings}
 	recordUri={ATPROTO_ON ? documentUri(post) : undefined}
 >
+	<div slot="figure" class="day"><Daylight date={published} /></div>
+
 	<Fragment slot="meta">
-		<div>
-			<dt class="eyebrow">{t("blog.published")}</dt>
-			<dd><time datetime={iso(published)}>{localeDateString(published, lang)}</time></dd>
-		</div>
+		<dt>{t("blog.published")}</dt>
+		<dd><time datetime={iso(published)}>{localeDateString(published, lang)}</time></dd>
 		{updated && (
-			<div>
-				<dt class="eyebrow">{t("blog.updated")}</dt>
+			<Fragment>
+				<dt>{t("blog.updated")}</dt>
 				<dd><time datetime={iso(updated)}>{localeDateString(updated, lang)}</time></dd>
-			</div>
+			</Fragment>
 		)}
+		<dt>{t("blog.sun")}</dt>
+		<dd>{String(t("blog.daylight")).replace("{hours}", hours)}</dd>
 		{author && (
-			<div>
-				<dt class="eyebrow">{t("note.author")}</dt>
+			<Fragment>
+				<dt>{t("note.author")}</dt>
 				<dd>{author}</dd>
-			</div>
+			</Fragment>
 		)}
 		{tags.length > 0 && (
-			<div>
-				<dt class="eyebrow">{t("garden.filterTags")}</dt>
-				<dd class="pills">
-					{tags.map((tag) => <Tag label={tag} href={localePath(lang, `/blog/tags/${tag}`)} />)}
-				</dd>
-			</div>
+			<Fragment>
+				<dt>{t("garden.filterTags")}</dt>
+				<dd><TagList tags={tags.map((tag) => ({ label: tag, href: localePath(lang, `/blog/tags/${tag}`) }))} /></dd>
+			</Fragment>
 		)}
 	</Fragment>
 
@@ -64,3 +66,15 @@ const iso = (date: Date) => date.toISOString().slice(0, 10);
 		)}
 	</Fragment>
 </Longform>
+
+<style>
+	.day {
+		width: 16rem;
+	}
+
+	@media (min-width: 1000px) {
+		.day {
+			width: 24rem;
+		}
+	}
+</style>

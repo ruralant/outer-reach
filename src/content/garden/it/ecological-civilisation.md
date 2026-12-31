@@ -3,6 +3,7 @@ title: "Civiltà Ecologica"
 description: "Cosa significherebbe davvero vivere in modo diverso? Esplorare la sufficienza, l'ecosocialismo e il rifiuto della crescita infinita su un pianeta finito."
 tags: ["filosofia", "sostenibilità", "economia"]
 status: "seed"
+plant: "oak"
 created: 2026-04-08
 author: "Outer Reach"
 draft: false

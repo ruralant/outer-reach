@@ -2,8 +2,10 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHeader from "../PageHeader.astro";
 import { navigation } from "../../lib/navigation";
+import { drawPlant } from "../../lib/plants";
 import { useTranslations, localePath } from "../../i18n/utils";
 import type { Lang } from "../../i18n/ui";
+import "../../styles/plants.css";
 
 // The host serves this one file for every unknown address, in either language
 const t = useTranslations("en");
@@ -19,29 +21,44 @@ const links = (lang: Lang) => {
 ---
 
 <BaseLayout title={`${t("notFound.title")} — ${t("site.title")}`} description={t("notFound.text") as string}>
-	<PageHeader eyebrow={t("notFound.eyebrow") as string} title={t("notFound.title") as string}>
+	<PageHeader title={t("notFound.title") as string}>
 		{t("notFound.text")}
+		<svg slot="figure" class="plant astray" viewBox="-60 -192 120 192" aria-hidden="true" set:html={drawPlant("dandelion", "evergreen", "404")} />
 	</PageHeader>
-	<nav aria-label={t("notFound.links") as string}>
-		<p class="eyebrow">{t("notFound.links")}</p>
-		<ul>
-			{links("en").map((link) => <li><a class="link" href={link.href}>{link.text}</a></li>)}
-		</ul>
-	</nav>
 
-	<section lang="it" aria-labelledby="not-found-it">
-		<h2 id="not-found-it" class="section-title">{it("notFound.title")}</h2>
-		<p class="text">{it("notFound.text")}</p>
-		<nav aria-label={it("notFound.links") as string}>
-			<p class="eyebrow">{it("notFound.links")}</p>
+	<div class="ways">
+		<nav aria-label={t("notFound.links") as string}>
+			<p>{t("notFound.links")}</p>
 			<ul>
-				{links("it").map((link) => <li><a class="link" href={link.href}>{link.text}</a></li>)}
+				{links("en").map((link) => <li><a class="link" href={link.href}>{link.text}</a></li>)}
 			</ul>
 		</nav>
-	</section>
+
+		<section lang="it" aria-labelledby="not-found-it">
+			<h2 id="not-found-it" class="title-lg">{it("notFound.title")}</h2>
+			<p>{it("notFound.text")}</p>
+			<nav aria-label={it("notFound.links") as string}>
+				<p>{it("notFound.links")}</p>
+				<ul>
+					{links("it").map((link) => <li><a class="link" href={link.href}>{link.text}</a></li>)}
+				</ul>
+			</nav>
+		</section>
+	</div>
 </BaseLayout>
 
 <style>
+	.astray {
+		width: 9rem;
+		margin-right: 2rem;
+	}
+
+	.ways {
+		display: grid;
+		gap: 4rem;
+		max-width: 40rem;
+	}
+
 	ul {
 		display: flex;
 		flex-wrap: wrap;
@@ -49,15 +66,18 @@ const links = (lang: Lang) => {
 		margin-top: 0.75rem;
 	}
 
-	section {
-		margin-top: 4rem;
-		padding-top: 3rem;
-		border-top-width: 1px;
+	section > :not(h2) {
+		margin-top: 1rem;
 	}
 
-	.text {
-		max-width: 42rem;
-		margin-block: 1rem 2rem;
+	p {
 		color: var(--color-ink-soft);
+	}
+
+	@media (min-width: 1000px) {
+		.astray {
+			width: 13rem;
+			margin-right: 5rem;
+		}
 	}
 </style>

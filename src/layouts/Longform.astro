@@ -1,6 +1,7 @@
 ---
 import type { MarkdownHeading } from "astro";
 import BaseLayout from "./BaseLayout.astro";
+import PageHeader from "../components/PageHeader.astro";
 import { useTranslations } from "../i18n/utils";
 import type { Lang } from "../i18n/ui";
 
@@ -8,257 +9,154 @@ interface Props {
 	title: string;
 	description: string;
 	back: { href: string; text: string };
-	/** Short line above the title on small screens, where the side column is hidden */
-	eyebrow: string;
 	headings?: MarkdownHeading[];
 	/** AT URI of the page's own standard.site record */
 	recordUri?: string;
 }
 
-const { title, description, back, eyebrow, headings = [], recordUri } = Astro.props;
+const { title, description, back, headings = [], recordUri } = Astro.props;
 const lang = (Astro.currentLocale || "en") as Lang;
 const t = useTranslations(lang);
 
 // Short pieces don't need a table of contents
 const toc = headings.filter((h) => h.depth <= 3);
 const showToc = toc.length > 2;
-
-// The meta rows show in the side column on wide screens and after the body on narrow ones
-const meta = await Astro.slots.render("meta");
 ---
 
 <BaseLayout title={`${title} — ${t("site.title")}`} description={description} type="article" recordUri={recordUri}>
-	<article class="longform">
-		<aside>
-			<div class="aside-inner">
-				<a class="back" href={back.href}><span aria-hidden="true">←</span> {back.text}</a>
-				<dl class="meta meta-side" set:html={meta} />
+	<article class="full">
+		<PageHeader title={title} back={back}>
+			{description}
+			<slot name="figure" slot="figure" />
+		</PageHeader>
+
+		<div class="container land">
+			{/* The outer margin. On narrow screens it comes before the text instead */}
+			<aside>
+				<dl class="meta"><slot name="meta" /></dl>
 				{showToc && (
-					<nav class="toc-side" aria-label={t("note.contents") as string}>
-						<p class="eyebrow">{t("note.contents")}</p>
-						<ul>
-							{toc.map((h) => (
-								<li class:list={{ sub: h.depth === 3 }}><a href={`#${h.slug}`}>{h.text}</a></li>
-							))}
-						</ul>
-					</nav>
+					<Fragment>
+						<nav class="toc" aria-label={t("note.contents") as string}>
+							<p class="toc-title">{t("note.contents")}</p>
+							<ul>
+								{toc.map((h) => <li class:list={{ sub: h.depth === 3 }}><a href={`#${h.slug}`}>{h.text}</a></li>)}
+							</ul>
+						</nav>
+						<details class="toc-inline">
+							<summary>{t("note.contents")}</summary>
+							<ul>
+								{toc.map((h) => <li class:list={{ sub: h.depth === 3 }}><a href={`#${h.slug}`}>{h.text}</a></li>)}
+							</ul>
+						</details>
+					</Fragment>
 				)}
+			</aside>
+
+			<div class="column">
+				<div class="prose">
+					<slot />
+				</div>
+				<slot name="appendix" />
+				{!Astro.slots.has("after") && <p class="end"><a class="link" href={back.href}>{back.text}</a></p>}
 			</div>
-		</aside>
-
-		<div class="column">
-			<header>
-				<p class="eyebrow mobile-only">{eyebrow}</p>
-				<h1>{title}</h1>
-				<p class="description">{description}</p>
-			</header>
-
-			{showToc && (
-				<details class="toc-inline">
-					<summary class="eyebrow">{t("note.contents")}</summary>
-					<ul>
-						{toc.map((h) => (
-							<li class:list={{ sub: h.depth === 3 }}><a href={`#${h.slug}`}>{h.text}</a></li>
-						))}
-					</ul>
-				</details>
-			)}
-
-			<div class="prose body">
-				<slot />
-			</div>
-
-			<dl class="meta meta-inline" set:html={meta} />
-
-			<slot name="appendix" />
-
-			<footer>
-				<a class="back" href={back.href}><span aria-hidden="true">←</span> {back.text}</a>
-			</footer>
 		</div>
 	</article>
+
+	<slot name="after" />
 </BaseLayout>
 
 <style>
-	aside {
-		margin-bottom: 2.5rem;
-	}
-
-	.back {
-		font-size: 0.875rem;
-		color: var(--color-muted);
-		transition: color 150ms;
-	}
-
-	.back:hover {
-		color: var(--color-ink);
+	.land {
+		display: grid;
+		gap: 2.5rem;
 	}
 
 	.column {
 		min-width: 0;
 	}
 
-	header {
-		padding-bottom: 2.5rem;
-		border-bottom: 1px solid var(--color-line);
-	}
-
-	h1 {
-		margin-top: 1rem;
-		font-family: var(--font-serif);
-		font-size: 3rem;
-		line-height: 1.05;
-		letter-spacing: -0.025em;
-		text-wrap: balance;
-		color: var(--color-ink);
-	}
-
-	.description {
-		margin-top: 1.5rem;
-		font-size: 1.125rem;
-		line-height: 1.625;
-		text-wrap: pretty;
-		color: var(--color-ink-soft);
-	}
-
-	.body {
-		margin-top: 2.5rem;
-	}
-
-	/* Meta rows: <div><dt class="eyebrow">…</dt><dd>…</dd></div>, written by the page */
+	/* Rows of <dt> and <dd>, written by the page */
 	.meta {
-		font-size: 0.875rem;
-	}
-
-	.meta :global(dd) {
-		margin-top: 0.5rem;
-		color: var(--color-ink);
-	}
-
-	.meta :global(dd.pills) {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.375rem;
-		margin-top: 0.75rem;
-	}
-
-	.meta-side {
-		display: none;
-	}
-
-	.meta-inline {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
-		gap: 1.5rem 2rem;
-		margin-top: 4rem;
-		padding-top: 2rem;
-		border-top: 1px solid var(--color-line);
+		grid-template-columns: auto minmax(0, 1fr);
+		gap: 0.375rem 1.25rem;
 	}
 
-	.toc-side {
-		display: none;
-	}
-
-	.toc-side ul,
-	.toc-inline ul {
-		display: grid;
-		gap: 0.5rem;
-		margin-top: 0.75rem;
-		font-size: 0.875rem;
-		line-height: 1.4;
-	}
-
-	.toc-side .sub,
-	.toc-inline .sub {
-		padding-left: 0.75rem;
-	}
-
-	.toc-side a,
-	.toc-inline a {
+	.meta :global(dt) {
 		color: var(--color-muted);
-		transition: color 150ms;
 	}
 
-	.toc-side a:hover,
-	.toc-inline a:hover {
-		color: var(--color-ink);
+	.toc {
+		display: none;
+	}
+
+	.toc-title,
+	.toc-inline summary {
+		font-weight: 700;
 	}
 
 	.toc-inline {
-		margin-top: 2rem;
-		padding-block: 1rem;
-		border-bottom: 1px solid var(--color-line);
+		margin-top: 1.5rem;
 	}
 
 	.toc-inline summary {
 		cursor: pointer;
 	}
 
-	footer {
+	aside ul {
+		display: grid;
+		gap: 0.5rem;
+		margin-top: 0.75rem;
+		line-height: 1.35;
+	}
+
+	aside .sub {
+		padding-left: 1rem;
+	}
+
+	aside li a {
+		color: var(--color-ink-soft);
+		text-decoration: underline 2px transparent;
+		text-underline-offset: 0.2em;
+		transition: text-decoration-color 150ms;
+	}
+
+	aside li a:hover {
+		text-decoration-color: var(--color-accent);
+	}
+
+	.end {
 		margin-top: 4rem;
-		padding-top: 2rem;
-		border-top: 1px solid var(--color-line);
 	}
 
-	@media (min-width: 600px) {
-		h1 {
-			font-size: 3.75rem;
-		}
-
-		.description {
-			font-size: 1.25rem;
-		}
-	}
-
-	@media (min-width: 800px) {
-		.longform {
-			display: grid;
-			grid-template-columns: 10rem minmax(0, 1fr);
-			column-gap: 3rem;
+	@media (min-width: 1000px) {
+		.land {
+			grid-template-columns: minmax(0, 41rem) minmax(0, 18rem);
+			justify-content: space-between;
 		}
 
 		aside {
-			margin-bottom: 0;
-		}
-
-		.aside-inner {
+			grid-column: 2;
+			grid-row: 1;
 			position: sticky;
 			top: 2rem;
+			align-self: start;
 			max-height: calc(100dvh - 4rem);
 			overflow-y: auto;
 		}
 
-		.mobile-only {
-			display: none;
+		.column {
+			grid-column: 1;
+			grid-row: 1;
 		}
 
-		h1 {
-			margin-top: 0;
-		}
-
-		.meta-side {
-			display: grid;
-			gap: 1.5rem;
-			margin-top: 2.5rem;
-		}
-
-		.meta-inline,
-		.toc-inline {
-			display: none;
-		}
-
-		.toc-side {
+		.toc {
 			display: block;
 			margin-top: 2.5rem;
-			padding-top: 1.5rem;
-			border-top: 1px solid var(--color-line);
 		}
-	}
 
-	@media (min-width: 1000px) {
-		.longform {
-			grid-template-columns: 12rem minmax(0, 42rem);
-			column-gap: 4rem;
+		.toc-inline {
+			display: none;
 		}
 	}
 </style>

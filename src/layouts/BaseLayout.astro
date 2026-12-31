@@ -66,8 +66,8 @@ const ogLocales: Record<Lang, string> = { en: "en_GB", it: "it_IT" };
 		<meta name="twitter:card" content="summary_large_image" />
 		{recordUri && <link rel="site.standard.document" href={recordUri} />}
 		<link rel="terms-of-service" href={CONTRACT_URL} />
-		<Font cssVariable="--font-serif" />
-		<Font cssVariable="--font-sans" />
+		<Font cssVariable="--font-title" />
+		<Font cssVariable="--font-text" />
 		<script is:inline>
 			// Runs before first paint so the page never flashes the wrong theme
 			(function () {
@@ -81,7 +81,7 @@ const ogLocales: Record<Lang, string> = { en: "en_GB", it: "it_IT" };
 		<a href="#main-content" class="skip-link">{t("nav.skip")}</a>
 		<Header />
 		{/* tabindex lets the skip link move focus here, not only the scroll position */}
-		<main id="main-content" class="container" tabindex="-1">
+		<main id="main-content" tabindex="-1">
 			<slot />
 		</main>
 		<Footer />
@@ -94,11 +94,10 @@ const ogLocales: Record<Lang, string> = { en: "en_GB", it: "it_IT" };
 		top: 1rem;
 		left: 1rem;
 		z-index: 10;
-		padding: 0.5rem 1rem;
-		border-radius: 0.25rem;
+		padding: 0.625rem 1rem;
+		border-radius: var(--radius);
 		background-color: var(--color-ink);
 		color: var(--color-paper);
-		font-size: 0.875rem;
 	}
 
 	/* Off screen rather than display: none, which would take it out of the tab order */
@@ -113,13 +112,18 @@ const ogLocales: Record<Lang, string> = { en: "en_GB", it: "it_IT" };
 
 	main {
 		padding-top: 2rem;
-		padding-bottom: 5rem;
+		padding-bottom: 6rem;
+	}
+
+	/* Where a page ends in soil, it runs on into the footer's */
+	main:has(> :global(:is(.bed, .soil):last-child)) {
+		padding-bottom: 0;
 	}
 
 	@media (min-width: 800px) {
 		main {
-			padding-top: 3rem;
-			padding-bottom: 6rem;
+			padding-top: 3.5rem;
+			padding-bottom: 9rem;
 		}
 	}
 </style>

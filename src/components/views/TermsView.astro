@@ -18,15 +18,15 @@ const contract = "Search Only Terms Contract: for Access and Use of Website";
 ---
 
 <BaseLayout title={`${t("terms.title")} — ${t("site.title")}`} description={t("terms.description") as string}>
-	<article class="terms">
-		<PageHeader eyebrow={t("terms.eyebrow") as string} title={t("terms.title") as string}>
+	<article class="full">
+		<PageHeader title={t("terms.title") as string}>
 			{lang === "it"
 				? "Questi Termini e Condizioni regolano l’accesso a www.outerreach.life (il “Sito”), gestito da Antonio Rossi, e il suo utilizzo da parte di persone e di sistemi automatizzati come crawler, scraper e strumenti di intelligenza artificiale."
 				: "These Terms and Conditions govern access to and use of www.outerreach.life (the “Website”), operated by Antonio Rossi, by people and by automated systems such as crawlers, scrapers and AI tools."}
 		</PageHeader>
 
-		<div class="prose">
-			<p class="eyebrow">{`${t("terms.lastUpdated")} ${localeDateString(updated, lang)}`}</p>
+		<div class="container"><div class="prose">
+			<p>{`${t("terms.lastUpdated")} ${localeDateString(updated, lang)}`}</p>
 
 			{lang === "it" ? (
 				<>
@@ -93,37 +93,6 @@ const contract = "Search Only Terms Contract: for Access and Use of Website";
 					</p>
 				</>
 			)}
-		</div>
-
-		<footer>
-			<a class="back" href={localePath(lang, "/")}><span aria-hidden="true">←</span> {t("nav.home")}</a>
-		</footer>
+		</div></div>
 	</article>
 </BaseLayout>
-
-<style>
-	.terms {
-		max-width: 42rem;
-	}
-
-	.prose {
-		padding-top: 2.5rem;
-		border-top: 1px solid var(--color-line);
-	}
-
-	footer {
-		margin-top: 4rem;
-		padding-top: 2rem;
-		border-top: 1px solid var(--color-line);
-	}
-
-	.back {
-		font-size: 0.875rem;
-		color: var(--color-muted);
-		transition: color 150ms;
-	}
-
-	.back:hover {
-		color: var(--color-ink);
-	}
-</style>

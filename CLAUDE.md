@@ -36,7 +36,9 @@ src/
     ui.ts                   ALL UI strings: ui.en + ui.it (en must be complete)
     utils.ts                useTranslations, localePath, slugFromNoteId, dates
   lib/
-    garden.ts               backlinks, related-notes, note-graph (re-parses [[ ]] at build)
+    garden.ts               note graph and the notes around a note (re-parses [[ ]] at build)
+    plants.ts               draws the garden's plants: one species per note, one stage per status
+    daylight.ts             the sun's height and the hours of daylight on a date, at 52° N
     blog.ts                 per-locale fetch + sort
     photos.ts               reads src/photos/*.jpg EXIF + attaches ImageMetadata (via import.meta.glob) at build
     atproto.ts              AT Protocol account, record keys, one publication per language (see AT Protocol)
@@ -44,7 +46,7 @@ src/
     alternates.ts           the current page in the other language, or the nearest list
     rss.ts                  builds one language's feed (see Design, RSS)
     navigation.ts           header / mobile menu / footer links, one list
-    rows.ts                 postRow / noteRow → props for a ListRow
+    rows.ts                 postRow / noteRow → props for a ListRow; the date lines under titles
   plugins/
     remarkWikiLinks.ts      renders [[ ]] → <a class="wiki-link"> (wired in astro.config)
     rehypeImagePlaceholders.ts  wraps each markdown <img> in .img-placeholder (wired in astro.config)
@@ -53,21 +55,25 @@ src/
     noBrokenLinks.ts        integration: `build` fails if a page links to an internal address that wasn't
                             built, so a `[[slug]]` must match a published note in that language, case included
   layouts/                  BaseLayout (head, theme, Header + <main> + Footer), Longform (article grid:
-                            side column + body), BlogPostLayout / GardenNoteLayout (fill Longform's meta)
+                            body + outer margin), BlogPostLayout / GardenNoteLayout (fill Longform's slots)
   components/views/         ONE view per page (HomeView, BlogIndexView, GardenIndexView, TagsView, TaggedView,
                             GardenStatusView, PhotosView, PhotoView, NowView, ManifestoView, TermsView,
                             NotFoundView) — markup + styles
-  components/               Header, Footer, PageHeader, SectionHead, ListRow, Tag, StatusBadge, NoteLinks,
-                            PhotoGrid, SolarpunkHouse, LanguageSwitcher, ThemeToggle, BlueskyReplies
+  components/               Header, Footer, PageHeader, SectionHead, ListRow, TagList, Plant, GardenBed,
+                            Daylight, PhotoGrid, SolarpunkHouse, LanguageSwitcher, ThemeToggle,
+                            BlueskyReplies
   pages/                    thin route wrappers: EN at root, IT mirror under pages/it/ (see i18n rule)
     .well-known/[file].ts   did.json + the files that tie the domain to its AT Protocol account
     api/[file].ts           atproto.json, the records to publish
-  styles/global.css         design tokens, reset, .container/.eyebrow/.link/.btn/.section-title/.prose
-  assets/solarpunk.svg      homepage illustration, copied from the portfolio (see Design)
+  styles/global.css         design rules and tokens, reset, page grid, .title-*/.link/.btn/.prose
+  styles/plants.css         colours of the plants, by day and by night
+  assets/solarpunk.{svg,json}  homepage illustration, generated (see Design)
+  assets/fonts/             four latin subsets; README.md says how to cut them
   photos/*.jpg              photo gallery source (filename = slug); optimized via astro:assets <Image>
   assets/images/            CMS media uploads (relative public_folder; see Content editing)
 astro.config.mjs            site URL, i18n, local fonts, remark plugin, GPS check, __APP_VERSION__
 scripts/publish-atproto.js  writes the AT Protocol records; run by .github/workflows/atproto.yml
+scripts/solarpunk-house.js  draws the homepage illustration; run by hand
 vercel.json                 headers + one rewrite for /.well-known (nothing else is configured here)
 public/admin/               Sveltia CMS: index.html + config.yml + vendored bundle
 ```
@@ -83,11 +89,11 @@ public/admin/               Sveltia CMS: index.html + config.yml + vendored bund
 
 **3. Wiki-links `[[slug]]` / `[[slug|Display]]` are parsed in TWO places — keep them in sync.**
 - `plugins/remarkWikiLinks.ts` — render-time, infers locale from file path.
-- `lib/garden.ts` — build-time, its own regex for backlinks / related / `getNoteGraph` (served at `/garden/graph.json`).
+- `lib/garden.ts` — build-time, its own regex for `getNeighbours` / `getNoteGraph` (the roots drawn under the garden, also served at `/garden/graph.json`).
 Changing the link format means editing both.
 
 **4. Schema field names differ — `content.config.ts` is the source of truth (README is informational only).**
-- `garden`: `created`, plus `status` ∈ `seed|growing|evergreen|experimental` (default `seed`).
+- `garden`: `created`, plus `status` ∈ `seed|growing|evergreen|experimental` (default `seed`) and `plant?`, one of `PLANTS` in `lib/plants.ts`: what the note is drawn as. Without one, the slug picks. Same plant in both languages.
 - `blog`: uses **`published`** (not `created`).
 - Both: `title`, `description`, `tags[]`, `updated?`, `author?`, `draft?`, `blueskyPost?` (see AT Protocol). `draft:true` hides from listings.
 
@@ -101,18 +107,30 @@ Changing the link format means editing both.
 
 ## Design
 
-Same visual system as antoniorossi.net (`../portfolio`, Tailwind there, plain CSS here — no CSS framework, no new deps). Read before styling:
+Its own look since December 2026 (version 2). It used to share antoniorossi.net's, so don't copy styles from there. Plain CSS, no framework, no new deps. **Every page is one landscape, seen from the edge: it opens in the sky, stands on a horizon and closes underground in the footer.** Three rules hold it together (also at the top of `styles/global.css`):
 
-- **Tokens** live on `:root` in `styles/global.css` and are redefined under `:root[data-theme="dark"]`, so write `var(--color-muted)`, never a dark-mode override: `paper` (bg), `surface`, `ink`, `ink-soft` (body copy), `muted` (meta), `line` / `line-strong` (hairlines), one blue-black ink `accent` (`#34507f`, `#6685b8` dark; it was terracotta until December 2026, a common AI-generated look, so avoid cream-and-clay palettes), and `seed|growing|evergreen|experimental` for status dots (`experimental` is the accent). Hairlines, not shadows. The reset gives every element `border: 0 solid var(--color-line)`, so `border-top-width: 1px` alone draws a hairline.
-- **Type:** `var(--font-serif)` (Instrument Serif, single weight — never bold it) for titles; `var(--font-sans)` (Geist 400–600) for everything else. Both are vendored latin subsets loaded through Astro's `fonts` config. The serif has no arrow glyphs, so put `→ ←` in sans text; the serif **italic** is Basic Latin only (no à/è/ì/ò/ù), so keep it to fixed English words such as "Outer *Reach*".
-- **Shared classes:** `.container` (64rem page width, shared by header/main/footer), `.eyebrow`, `.link`, `.btn` (+ `.btn-outline`), `.section-title`, `.rows`, `.prose` (all rendered markdown; `a.wiki-link` gets a dotted underline), `.img-placeholder` (pulsing surface box behind a loading image; a `::before` layer, so the wrapper must not set its own background, nor the image).
-- **Breakpoints** (min-width): 600px (inline nav replaces the menu button), 800px (side columns, list grids), 1000px, 1385px.
-- **Patterns:** `PageHeader` (eyebrow + serif h1 + lede slot) opens every non-article page. Lists are `<ul class="rows">` of `ListRow`, whose title link is stretched over the row while tag pills sit above it — never nest links. Articles go through `Longform`; its `meta` slot is rendered twice (side column on wide screens, after the body on narrow), so keep it to `<div><dt class="eyebrow">…</dt><dd>…</dd></div>` rows.
-- **Link previews:** `BaseLayout` writes the canonical address, Open Graph tags, feed link and `hreflang` pair (only when `getAlternate` finds an exact twin), so every page must pass a `description`. All pages share `public/og-image.png` (1200×630), which holds no translatable text.
+1. **A line is a horizon.** Draw one only where something stands on it, rises over it or roots under it. Lists and sections are separated by space.
+2. **Pictures come from data.** A note's plant is as grown as its `status`, the roots are the wiki-links between notes, and the arc beside a post is the sun's path on the day it came out. Don't add ornament that says nothing.
+3. **Nothing is centred.** Text keeps to the left and leaves the outer edge open.
+
+**Avoid what the redesign removed**, because it reads as AI-generated: cream paper with a high-contrast serif and a clay accent, a small label over every title, one italic or coloured word in a headline, hairlines between rows, pill-shaped tags and buttons, cards with soft shadows, `·` between details, `→` after link text, monospace for dates.
+
+- **Tokens** live on `:root` in `styles/global.css` and are redefined under `:root[data-theme="dark"]`, so write `var(--color-muted)`, never a dark-mode override. Sky: `sky` (top of the page) fading into `paper` (background), `surface`. Text: `ink`, `ink-soft` (body copy), `muted` (details). Lines: `horizon`, `line`, `line-strong`. Colour: `accent` (beetroot by day, lamplight by night), `leaf` (links between notes), `sun` (buttons, the current page) with `on-sun`, `daylight`. Below ground: `soil`, `root`, `on-soil`, `on-soil-muted`. Every text colour passes AA on every background it is used on, `sky` included: recheck when changing one (`leaf` on `sky` is the tightest, 4.5:1).
+- **Type:** `var(--font-title)` is Grenze, a cross of blackletter and roman, 600 only; use it through `.title-xl` (page), `.title-lg` (section), `.title-md` (list item). `var(--font-text)` is Rosario, 400 / 400 italic / 700. Neither has arrow glyphs. Digits are old-style; add `font-variant-numeric: lining-nums` in tables of figures.
+- **Shared classes:** `.container` (68rem + gutters, shared by header, pages and footer), `.link`, `.btn`, `.prose` (all rendered markdown; `a.wiki-link` is green, `hr` is a sun on a horizon), `.img-placeholder` (pulsing surface box behind a loading image; a `::before` layer, so the wrapper must not set its own background, nor the image), `.sr-only`.
+- **Page grid:** `<main>` puts its children in the content column; give one the class `full` to reach the window's edges, with a `.container` inside for its text.
+- **Breakpoints** (min-width): 600px (inline nav replaces the menu button), 800px (side by side headers, rows and grids), 1000px (articles get their outer margin).
+- **`PageHeader`** opens every page but the home page. Its `figure` slot holds the one thing standing on that page's horizon; without it there is no line and the sky fades out.
+- **`ListRow`** is one post or note. Its title link is stretched over the row while the tag links sit above it, so never nest links.
+- **`Longform`** lays out articles. Its slots: `figure`, `meta` (bare `<dt>`/`<dd>` pairs), `appendix` (under the text), `after` (full width, under the article).
+- **`GardenBed`** plants the notes it is given, in that order, and draws their links as roots; pointing at a note lights its own. The whole garden goes `byAge`; a note's page puts the note first, then `getNeighbours`. A bed scrolls sideways when it is wider than the page. The status is always written out as well, since `Plant` is hidden from screen readers.
+- **New plant:** add its three stages to `lib/plants.ts` (base at 0,0, up is negative, colours only through the `f-`/`s-` classes of `styles/plants.css`), its name to `PLANTS`, and the same name to `config.yml`. `experimental` is the seed stage under a glass cloche.
+- **`lib/daylight.ts`** uses one latitude, 52°, for everyone: a round figure for north-western Europe, not anybody's address.
+- **Solarpunk house** (`SolarpunkHouse.astro` + `assets/solarpunk.{svg,json}`): `node scripts/solarpunk-house.js` models the island in 3D and writes both files; never edit them by hand. The model comes from the portfolio, with its own palette and no backdrop, since it hangs in the page's sky. The SVG's night palette is picked by its `#night` fragment. The moving parts are HTML layers that animate only `transform`/`opacity`.
+- **Link previews:** `BaseLayout` writes the canonical address, Open Graph tags, feed link and `hreflang` pair (only when `getAlternate` finds an exact twin), so every page must pass a `description`. All pages share `public/og-image.png` (1200×630), which holds no translatable text. `favicon.svg` and `icon-512.png` (the AT Protocol publications' icon) are one drawing: the rings of the manifesto page.
 - **RSS:** both feeds come from `lib/rss.ts` and are styled in the browser by `styles/rss.css`, served at `/rss.css` by `pages/rss.css.ts`, which adds the hashed font addresses. Its colours are copies of the tokens in `global.css`, so change both. CSS, not XSLT: Chrome removed XSLT in November 2026.
 - **Whitespace gotcha:** Astro drops the space between back-to-back expressions in slotted text (`{n} {unit}` → "3notes"). Build such sentences as one template string.
 - **Mobile menu** is a `popover` sheet (no JS). **Theme:** `data-theme` on `<html>`, set before paint in `BaseLayout`, toggled by `ThemeToggle`.
-- **Solarpunk house** (`SolarpunkHouse.astro` + `assets/solarpunk.svg`) is copied from the portfolio, where `scripts/solarpunk-house.js` generates both the SVG and the `layout` block. To change it, regenerate there and copy the SVG and the block between the `// generated` markers here; never hand-edit either. The SVG's night palette is picked by its `#night` fragment.
 
 ## Content editing (Sveltia CMS)
 
@@ -123,13 +141,13 @@ Non-code content is edited through **Sveltia CMS** at `/admin/`, which commits m
 
 **`config.yml` mirrors `content.config.ts`, which stays the source of truth (rule 4)** — change the Zod schema first, then the CMS fields; a field in one but not the other is a bug. Also:
 
-- `i18n: { structure: multiple_folders, locales: [en, it], default_locale: en }` matches the on-disk layout (rule 1). Per field: `i18n: true` = translated (title/description/body, `tags`, `blueskyPost`), `i18n: duplicate` = copied across locales (dates, `status`, `author`, `draft`).
+- `i18n: { structure: multiple_folders, locales: [en, it], default_locale: en }` matches the on-disk layout (rule 1). Per field: `i18n: true` = translated (title/description/body, `tags`, `blueskyPost`), `i18n: duplicate` = copied across locales (dates, `status`, `plant`, `author`, `draft`).
 - Uploads go to `src/assets/images`, **not** `public/` — and `public_folder` is deliberately *relative* (`../../../assets/images`), because only relative paths trigger Astro's build-time markdown image optimization.
 - `media_libraries.default.config.transformations.raster_image` re-encodes every JPEG/PNG/WebP/AVIF/GIF upload to WebP (max 2400px) in the browser before commit. Redrawing on a canvas drops all metadata, so phone GPS never reaches the repo. HEIC passes through untouched; the build's GPS check catches it.
-- `now` / `manifesto` are body-only entries in the `pages` file collection: those files have no frontmatter and must stay plain markdown on save.
+- `now` / `manifesto` are body-only entries in the `pages` file collection: those files have no frontmatter and must stay plain markdown on save. Their titles come from `ui.ts`, so the text starts at `##`.
 - `output.omit_empty_optional_fields` + double-quote / 2-space YAML keep CMS commits from churning diffs against hand-written files.
 - No editorial workflow (Sveltia has no draft-as-PR before v1.0) — saves land on `main`; `draft: true` is the stand-in, and the opt-in line sits commented at the bottom of `config.yml`.
-- Wiki-links are plain text to the CMS. Backlinks and the graph resolve at build, so a `[[slug]]` typed in the CMS only materializes on the next deploy, and one that matches no published note fails that deploy (the previous one stays live).
+- Wiki-links are plain text to the CMS. The links between notes resolve at build, so a `[[slug]]` typed in the CMS only materializes on the next deploy, and one that matches no published note fails that deploy (the previous one stays live).
 - Local editing needs none of the auth stack: `pnpm dev`, open `/admin/`, choose **Work with Local Repository** (Chrome/Edge, File System Access API).
 
 ## AT Protocol

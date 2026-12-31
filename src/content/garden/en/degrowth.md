@@ -3,6 +3,7 @@ title: "Degrowth"
 description: "Rethinking prosperity beyond GDP — why producing and consuming less might be the most radical act of our time."
 tags: ["economics", "sustainability", "philosophy"]
 status: "evergreen"
+plant: "apple"
 created: 2025-06-10
 author: "Outer Reach"
 draft: false

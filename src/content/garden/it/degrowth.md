@@ -3,6 +3,7 @@ title: "Decrescita"
 description: "Ripensare la prosperità oltre il PIL — perché produrre e consumare meno potrebbe essere l'atto più radicale del nostro tempo."
 tags: ["economia", "sostenibilità", "filosofia"]
 status: "evergreen"
+plant: "apple"
 created: 2025-06-10
 author: "Outer Reach"
 draft: false

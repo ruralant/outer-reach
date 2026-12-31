@@ -3,6 +3,7 @@ title: "Vita Rurale"
 description: "Sulla scelta della periferia — dove il silenzio ha un peso, le stagioni dettano il ritmo, e la distanza diventa una forma di libertà."
 tags: ["stile di vita", "luogo", "sostenibilità"]
 status: "growing"
+plant: "barley"
 created: 2025-06-14
 author: "Outer Reach"
 draft: false

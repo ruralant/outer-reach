@@ -1,59 +1,74 @@
 /*
-  Design tokens and shared classes. The look follows antoniorossi.net: warm paper, ink text,
-  a single blue-black accent, hairlines instead of shadows, serif titles over sans text.
-  The accent was terracotta until December 2026, a common AI-generated look, so avoid
-  cream-and-clay palettes.
-  Components read these tokens, so the dark block below re-themes everything at once.
+  Design tokens and shared classes. Every page is one landscape, seen from the edge: it opens in
+  the sky, and closes underground in the footer. Three rules hold it together:
+
+  1. A line is a horizon. Draw one only where something stands on it, rises over it or roots
+     under it. Lists and sections are separated by space, not by rules.
+  2. Pictures come from data: a note's plant is its status, roots are the links between notes,
+     and a post's arc is the sun's path on the day it came out.
+  3. Nothing is centred. Text keeps to the left and leaves the outer edge open.
+
+  Components read these tokens, so the dark block below turns day into night everywhere at once.
 */
 
 :root {
   color-scheme: light;
 
-  --color-paper: #f7f6f2;
-  --color-surface: #efede7;
-  --color-ink: #1c1b18;
-  --color-ink-soft: #45433d;
-  --color-muted: #6d6a62;
-  --color-line: #e3e0d8;
-  --color-line-strong: #cfcbc1;
-  /* Blue-black fountain-pen ink, so the accents read as if written by hand */
-  --color-accent: #34507f;
+  /* The sky at the top of every page, and the haze it fades into, which is the page's background */
+  --color-sky: #bfdde5;
+  --color-paper: #f1f6f4;
+  --color-surface: #e2edec;
+  --color-ink: #14332c;
+  --color-ink-soft: #2f4c45;
+  --color-muted: #48615b;
+  --color-line: #c3d5d1;
+  --color-line-strong: #8fa9a3;
+  --color-horizon: #14332c;
+  /* Beetroot, for links. Leaf is for links between garden notes */
+  --color-accent: #a81c4c;
+  --color-leaf: #1f6b45;
+  --color-sun: #f2b233;
+  --color-on-sun: #14332c;
+  --color-daylight: #f5e0b0;
 
-  /* Garden status dots: the house's greens for growth, the accent ink for experiments */
-  --color-seed: #a7b48a;
-  --color-growing: #7d9160;
-  --color-evergreen: #4f6b44;
-  --color-experimental: var(--color-accent);
+  /* Below ground: the footer, and the soil under a garden bed */
+  --color-soil: #14332c;
+  --color-root: #7ea391;
+  --color-on-soil: #dcebe2;
+  --color-on-soil-muted: #9dbcae;
 
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
-  /*
-    Instrument Serif is condensed: tight tracking suits it only at display sizes. Smaller
-    serif text such as list titles and the wordmark gets this instead.
-  */
-  --tracking-title: 0.015em;
+  --radius: 0.375rem;
 
   /* Width of the header, footer and every page, so their edges line up */
-  --container: 64rem;
+  --container: 68rem;
   --gutter: 1.25rem;
 }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
 
-  --color-paper: #121211;
-  --color-surface: #1b1b19;
-  --color-ink: #edebe5;
-  --color-ink-soft: #bdbab1;
-  --color-muted: #8f8c84;
-  --color-line: #282825;
-  --color-line-strong: #3a3935;
-  /* The light ink's hue, lightened only as far as AA needs: 5.0:1 on paper, 4.6:1 on surface */
-  --color-accent: #6685b8;
+  --color-sky: #0a1430;
+  --color-paper: #131d38;
+  --color-surface: #1d2b4e;
+  --color-ink: #e8eef6;
+  --color-ink-soft: #c3cfdf;
+  --color-muted: #93a4be;
+  --color-line: #2c3b5e;
+  --color-line-strong: #566990;
+  --color-horizon: #8296bd;
+  /* A lamp in a window */
+  --color-accent: #ffc766;
+  --color-leaf: #7fcf9c;
+  --color-sun: #ffcf70;
+  --color-on-sun: #131d38;
+  --color-daylight: #33456f;
 
-  --color-seed: #9aa77f;
-  --color-growing: #8fa673;
-  --color-evergreen: #6f9163;
+  --color-soil: #0b1d1b;
+  --color-root: #5f8577;
+  --color-on-soil: #cfe3da;
+  --color-on-soil-muted: #8aa79c;
 }
 
 @media (min-width: 600px) {
@@ -74,8 +89,13 @@
 }
 
 html {
-  /* Keeps the page from shifting sideways between short and long pages */
-  scrollbar-gutter: stable;
+  /*
+    Keeps the page from shifting sideways between short and long pages. Not `scrollbar-gutter`,
+    which leaves a pale strip beside the sky and the soil on a page too short to scroll.
+  */
+  overflow-y: scroll;
+  /* What shows when the page is pulled past its top */
+  background-color: var(--color-sky);
   /* macOS otherwise thickens light text on dark backgrounds, which blurs it */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -88,18 +108,70 @@ html:has(#site-menu:popover-open) {
 }
 
 body {
+  position: relative;
+  /* Holds the stars (z-index -1) above its own background */
+  isolation: isolate;
   min-height: 100vh;
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  background-color: var(--color-paper);
+  background: linear-gradient(var(--color-sky), var(--color-paper) 44rem) no-repeat var(--color-paper);
   color: var(--color-ink);
-  font-family: var(--font-sans);
-  line-height: 1.5;
+  font-family: var(--font-text);
+  font-size: 1.0625rem;
+  line-height: 1.55;
 }
 
+/* Stars, three layers of different sizes so the repeat doesn't show. They fade out with the sky */
+:root[data-theme="dark"] body::before {
+  --star: color-mix(in srgb, var(--color-ink) 85%, transparent);
+
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: -1;
+  height: min(44rem, 100%);
+  pointer-events: none;
+  background-image:
+    radial-gradient(1.4px 1.4px at 62px 148px, var(--star) 50%, transparent),
+    radial-gradient(1px 1px at 211px 63px, var(--star) 50%, transparent),
+    radial-gradient(1px 1px at 334px 291px, var(--star) 50%, transparent),
+    radial-gradient(1.1px 1.1px at 118px 37px, var(--star) 50%, transparent),
+    radial-gradient(0.8px 0.8px at 402px 190px, var(--star) 50%, transparent),
+    radial-gradient(1.7px 1.7px at 540px 96px, var(--star) 50%, transparent),
+    radial-gradient(0.8px 0.8px at 71px 233px, var(--star) 50%, transparent);
+  background-size:
+    421px 367px,
+    421px 367px,
+    421px 367px,
+    283px 311px,
+    467px 239px,
+    683px 419px,
+    197px 271px;
+  mask-image: linear-gradient(#000, transparent);
+}
+
+/*
+  The page grid: content in the middle, and a margin either side that `.full` children reach into.
+  Declared here because pages put their own elements straight into <main>.
+*/
 main {
   flex: 1;
+  display: grid;
+  grid-template-columns:
+    [full-start] minmax(var(--gutter), 1fr)
+    [content-start] minmax(0, var(--container)) [content-end]
+    minmax(var(--gutter), 1fr) [full-end];
+  align-content: start;
+}
+
+main > * {
+  grid-column: content;
+  min-width: 0;
+}
+
+main > .full {
+  grid-column: full;
 }
 
 a {
@@ -139,12 +211,14 @@ h4 {
 }
 
 ::selection {
-  background-color: color-mix(in oklab, var(--color-accent) 24%, transparent);
+  background-color: var(--color-sun);
+  color: var(--color-on-sun);
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-accent);
+  outline: 3px solid var(--color-accent);
   outline-offset: 3px;
+  border-radius: 2px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -162,7 +236,7 @@ h4 {
 
 .container {
   width: 100%;
-  max-width: var(--container);
+  max-width: calc(var(--container) + 2 * var(--gutter));
   margin-inline: auto;
   padding-inline: var(--gutter);
 }
@@ -179,87 +253,69 @@ h4 {
   border-width: 0;
 }
 
-/* Small uppercase label above page titles and section headings */
-.eyebrow {
-  font-size: 0.75rem;
-  line-height: 1rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--color-muted);
+/* Titles. Grenze is the German for "border": cut between blackletter and roman, one weight only */
+.title-xl,
+.title-lg,
+.title-md {
+  font-family: var(--font-title);
+  font-weight: 600;
+  text-wrap: balance;
+  color: var(--color-ink);
 }
 
-/* Inline text link: ink text with a soft accent underline that fills in on hover */
+/* Page titles */
+.title-xl {
+  font-size: clamp(2.75rem, 2.05rem + 3vw, 4.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.012em;
+}
+
+/* Sections of a page */
+.title-lg {
+  font-size: clamp(2rem, 1.75rem + 1.1vw, 2.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.008em;
+}
+
+/* Titles in lists */
+.title-md {
+  font-size: clamp(1.55rem, 1.45rem + 0.4vw, 1.8rem);
+  line-height: 1.12;
+}
+
+/* Inline text link: ink text over a thick, soft underline that fills in on hover */
 .link {
   text-decoration-line: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.22em;
-  text-decoration-color: color-mix(in oklab, var(--color-accent) 55%, transparent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in oklab, var(--color-accent) 45%, transparent);
   transition-property: color, text-decoration-color;
   transition-duration: 150ms;
 }
 
 .link:hover {
   color: var(--color-accent);
-  text-decoration-color: var(--color-accent);
+  text-decoration-color: currentColor;
 }
 
-/* Slim ink pill for the few primary actions */
+/* The few primary actions */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
-  height: 2.75rem;
-  padding-inline: 1.375rem;
-  border-radius: 9999px;
-  background-color: var(--color-ink);
-  color: var(--color-paper);
-  font-size: 0.9375rem;
-  font-weight: 500;
-  line-height: 1;
-  white-space: nowrap;
+  min-height: 3rem;
+  padding: 0.5rem 1.375rem;
+  border-radius: var(--radius);
+  background-color: var(--color-sun);
+  color: var(--color-on-sun);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.2;
   transition: background-color 150ms;
 }
 
 .btn:hover {
-  background-color: color-mix(in oklab, var(--color-ink) 80%, var(--color-paper));
-}
-
-/* Hairline version of .btn for secondary actions */
-.btn-outline {
-  background-color: transparent;
-  color: var(--color-ink);
-  border: 1px solid var(--color-line-strong);
-}
-
-.btn-outline:hover {
-  background-color: transparent;
-  border-color: var(--color-ink);
-}
-
-.btn .arrow {
-  transition: translate 150ms;
-}
-
-.btn:hover .arrow {
-  translate: 0.125rem 0;
-}
-
-/* Title of a page section, under an eyebrow */
-.section-title {
-  margin-top: 0.75rem;
-  font-family: var(--font-serif);
-  font-size: 2.25rem;
-  line-height: 1;
-  letter-spacing: -0.025em;
-  color: var(--color-ink);
-}
-
-@media (min-width: 600px) {
-  .section-title {
-    font-size: 3rem;
-  }
+  background-color: color-mix(in oklab, var(--color-sun) 82%, var(--color-accent));
 }
 
 /*
@@ -267,9 +323,10 @@ h4 {
   styled through this one wrapper.
 */
 .prose {
+  max-width: 41rem;
   color: var(--color-ink-soft);
-  font-size: 1.125rem;
-  line-height: 1.78;
+  font-size: 1.1875rem;
+  line-height: 1.68;
 }
 
 .prose > :first-child {
@@ -286,33 +343,34 @@ h4 {
 .prose pre,
 .prose table,
 .prose figure {
-  margin-block: 1.33em;
+  margin-block: 1.25em;
 }
 
 .prose h2 {
-  margin-top: 2.2em;
-  margin-bottom: 0.6em;
-  font-family: var(--font-serif);
-  font-size: 1.9em;
-  line-height: 1.15;
-  letter-spacing: var(--tracking-title);
+  margin-top: 2em;
+  margin-bottom: 0.5em;
+  font-family: var(--font-title);
+  font-size: 1.85em;
+  font-weight: 600;
+  line-height: 1.1;
+  text-wrap: balance;
   color: var(--color-ink);
 }
 
 .prose h3 {
   margin-top: 1.8em;
-  margin-bottom: 0.5em;
-  font-size: 1.15em;
+  margin-bottom: 0.4em;
+  font-family: var(--font-title);
+  font-size: 1.35em;
   font-weight: 600;
-  line-height: 1.4;
-  letter-spacing: -0.01em;
+  line-height: 1.2;
   color: var(--color-ink);
 }
 
 .prose h4 {
   margin-top: 1.6em;
   margin-bottom: 0.4em;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--color-ink);
 }
 
@@ -321,38 +379,31 @@ h4 {
 }
 
 .prose strong {
-  font-weight: 600;
+  font-weight: 700;
   color: var(--color-ink);
 }
 
 .prose a {
-  color: var(--color-ink);
+  color: var(--color-accent);
   text-decoration-line: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.22em;
-  text-decoration-color: color-mix(in oklab, var(--color-accent) 55%, transparent);
-  transition-property: color, text-decoration-color;
-  transition-duration: 150ms;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in oklab, currentColor 35%, transparent);
+  transition: text-decoration-color 150ms;
 }
 
 .prose a:hover {
-  color: var(--color-accent);
-  text-decoration-color: var(--color-accent);
+  text-decoration-color: currentColor;
 }
 
-/* [[wiki-links]] between garden notes get a dotted underline, so they read as internal */
+/* [[wiki-links]] between garden notes are the garden's own colour, so they read as internal */
 .prose a.wiki-link {
-  text-decoration-style: dotted;
-  text-decoration-thickness: 1.5px;
-}
-
-.prose a.wiki-link:hover {
-  text-decoration-style: solid;
+  color: var(--color-leaf);
 }
 
 .prose ul {
   list-style: disc;
-  padding-left: 1.55em;
+  padding-left: 1.35em;
 }
 
 .prose ol {
@@ -362,11 +413,11 @@ h4 {
 
 .prose li {
   margin-block: 0.4em;
-  padding-left: 0.4em;
+  padding-left: 0.3em;
 }
 
 .prose li::marker {
-  color: var(--color-muted);
+  color: var(--color-line-strong);
 }
 
 .prose li > ul,
@@ -375,12 +426,12 @@ h4 {
 }
 
 .prose blockquote {
-  margin-block: 1.6em;
-  padding-left: 1.1em;
-  border-left: 2px solid var(--color-accent);
-  font-family: var(--font-serif);
-  font-size: 1.35em;
-  line-height: 1.45;
+  margin-block: 1.8em;
+  font-family: var(--font-title);
+  font-size: 1.5em;
+  font-weight: 600;
+  line-height: 1.25;
+  text-wrap: balance;
   color: var(--color-ink);
 }
 
@@ -388,13 +439,28 @@ h4 {
   margin-block: 0.6em;
 }
 
+/* A break in the text is a horizon with the sun half over it */
 .prose hr {
-  margin-block: 3em;
-  border-top-width: 1px;
+  position: relative;
+  overflow: visible;
+  width: 9rem;
+  margin-block: 4.5em 3em;
+  border-top: 3px solid var(--color-horizon);
+}
+
+.prose hr::before {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 2.25rem;
+  width: 2rem;
+  height: 1rem;
+  border-radius: 1rem 1rem 0 0;
+  background-color: var(--color-sun);
 }
 
 .prose img {
-  border-radius: 0.75rem;
+  border-radius: var(--radius);
   margin-block: 1.8em;
 }
 
@@ -416,17 +482,15 @@ h4 {
 }
 
 .prose :not(pre) > code {
-  padding: 0.12em 0.4em;
-  border: 1px solid var(--color-line);
-  border-radius: 0.375rem;
+  padding: 0.12em 0.35em;
+  border-radius: 0.2em;
   background-color: var(--color-surface);
 }
 
 .prose pre {
   padding: 1.1em 1.4em;
   overflow-x: auto;
-  border: 1px solid var(--color-line);
-  border-radius: 0.75rem;
+  border-radius: var(--radius);
   background-color: var(--color-surface);
   font-size: 0.9em;
   line-height: 1.6;
@@ -443,15 +507,15 @@ h4 {
 }
 
 .prose th {
-  padding: 0.5em 0.75em;
-  border-bottom: 1px solid var(--color-line-strong);
+  padding: 0.5em 0.75em 0.5em 0;
+  border-bottom: 2px solid var(--color-ink);
   text-align: left;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--color-ink);
 }
 
 .prose td {
-  padding: 0.5em 0.75em;
+  padding: 0.5em 0.75em 0.5em 0;
   border-bottom: 1px solid var(--color-line);
 }
 
@@ -472,7 +536,7 @@ h4 {
   content: "";
   position: absolute;
   inset: 0;
-  border-radius: 0.75rem;
+  border-radius: var(--radius);
   background-color: var(--color-surface);
   animation: placeholder 1.6s ease-in-out 0.3s 5;
 }
@@ -486,9 +550,4 @@ h4 {
   50% {
     opacity: 0.35;
   }
-}
-
-/* Lists of rows: hairline on top of every row, and one closing the list */
-.rows {
-  border-bottom: 1px solid var(--color-line);
 }

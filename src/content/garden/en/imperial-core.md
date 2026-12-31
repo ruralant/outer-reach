@@ -3,6 +3,7 @@ title: "Imperial Core"
 description: "Not a country but a position — and the everyday mode of living that depends on an elsewhere."
 tags: ["degrowth", "capitalism", "politics"]
 status: "growing"
+plant: "dandelion"
 created: 2026-04-21
 author: "Outer Reach"
 draft: false

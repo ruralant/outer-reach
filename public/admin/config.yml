@@ -162,6 +162,15 @@ collections:
           i18n: duplicate,
         }
       - {
+          name: plant,
+          label: Plant,
+          widget: select,
+          options: [apple, barley, bean, bulrush, dandelion, fern, mushroom, oak, sunflower],
+          required: false,
+          hint: How the note is drawn in the garden. Its status says how far the plant has grown. Left empty, the file name picks one.,
+          i18n: duplicate,
+        }
+      - {
           name: created,
           label: Created,
           widget: datetime,

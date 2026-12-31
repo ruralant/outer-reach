@@ -3,6 +3,7 @@ title: "Vita Frugale"
 description: "L'arte silenziosa di spendere meno, aver bisogno di meno, e scoprire che abbastanza è un posto in cui si può davvero vivere."
 tags: ["stile di vita", "sostenibilità", "filosofia"]
 status: "growing"
+plant: "bean"
 created: 2025-06-12
 author: "Outer Reach"
 draft: false

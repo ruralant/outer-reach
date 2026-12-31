@@ -3,6 +3,7 @@ title: "Ecological Civilisation"
 description: "What would it actually mean to live differently? Exploring sufficiency, ecosocialism, and the refusal of infinite growth on a finite planet."
 tags: ["philosophy", "sustainability", "economics"]
 status: "seed"
+plant: "oak"
 created: 2026-04-08
 author: "Outer Reach"
 draft: false

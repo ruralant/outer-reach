@@ -3,6 +3,7 @@ title: "Animismo e il Mondo Vivente"
 description: "Sul più antico modo di prestare attenzione — come le tradizioni animiste ridefiniscono il nostro rapporto con un mondo che non è inerte, ma vivo."
 tags: ["filosofia", "sostenibilità", "ecologia"]
 status: "seed"
+plant: "mushroom"
 created: 2026-04-09
 author: "Outer Reach"
 draft: false

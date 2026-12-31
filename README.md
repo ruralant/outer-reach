@@ -32,15 +32,18 @@ src/
 │   ├── ui.ts                # All UI strings (en + it)
 │   └── utils.ts             # Translation + locale-path helpers
 ├── lib/
-│   ├── garden.ts            # Backlinks, related notes, note graph
+│   ├── garden.ts            # Neighbouring notes, note graph
+│   ├── plants.ts            # Draws the garden's plants
+│   ├── daylight.ts          # The sun's path on a post's date
 │   ├── blog.ts              # Post fetching / sorting
 │   └── photos.ts            # EXIF extraction from src/photos
 ├── plugins/
 │   └── remarkWikiLinks.ts   # Renders [[wiki-links]] in note bodies
 ├── layouts/                 # BaseLayout, BlogPostLayout, GardenNoteLayout
-├── components/              # TopNav, Footer, LanguageSwitcher, Backlinks, …
+├── components/              # Header, Footer, GardenBed, Plant, Daylight, …
+│   └── views/               # One view per page, shared by both languages
 ├── pages/                   # English routes (Italian mirror under pages/it/)
-└── styles/                  # Per-page CSS
+└── styles/                  # Design tokens and shared classes
 src/photos/               # Drop .jpg/.jpeg here to add to the gallery
 ```
 
@@ -62,6 +65,7 @@ title: "Degrowth"
 description: "A short summary used in listings and meta tags"
 tags: ["economics", "ecology"]   # optional
 status: growing                  # seed | growing | evergreen | experimental (default: seed)
+plant: apple                     # optional, see below
 created: 2026-01-15
 updated: 2026-02-01              # optional
 author: "Your Name"              # optional
@@ -72,7 +76,7 @@ Note body. Link to other notes with [[other-note-slug]]
 or [[other-note-slug|Custom display text]].
 ```
 
-Notes grow through statuses (`seed` → `growing` → `evergreen`, plus `experimental`). `[[wiki-links]]` connect notes; the site computes **backlinks**, **related notes** (by shared tags), and a note **graph** (`/garden/graph.json`) at build time.
+Notes grow through statuses (`seed` → `growing` → `evergreen`, plus `experimental`), and each is drawn as a plant at that stage. `plant` picks which one: `apple`, `barley`, `bean`, `bulrush`, `dandelion`, `fern`, `mushroom`, `oak` or `sunflower`. Without it, the file name picks. `[[wiki-links]]` connect notes: the site draws them as roots between the plants, and works out each note's neighbours and a note **graph** (`/garden/graph.json`) at build time.
 
 ### Blog posts — `src/content/blog/{locale}/`
 
@@ -102,7 +106,7 @@ Drop `.jpg` / `.jpeg` files into `src/photos/` and describe each one, in English
 
 ## Theme
 
-Light/dark theme with OS-preference detection and a toggle (top-right). The choice persists in `localStorage` and is applied via a `data-theme` attribute. Colours are CSS variables defined in `src/layouts/BaseLayout.astro`.
+Every page is one landscape: sky at the top, a horizon, and soil in the footer. The light theme is its day and the dark theme its night, following the OS preference until you use the toggle (top-right). The choice persists in `localStorage` and is applied via a `data-theme` attribute. Colours are CSS variables defined in `src/styles/global.css`, whose first lines hold the design rules.
 
 ## Configuration
 
@@ -110,7 +114,7 @@ Key settings in `astro.config.mjs`:
 
 - `site` — production domain (`https://www.outerreach.life`); RSS and sitemap depend on it.
 - `i18n` — locales and routing.
-- `fonts` — local variable font (Roboto Serif) from `src/assets/fonts/`.
+- `fonts` — Grenze (titles) and Rosario (text), from `src/assets/fonts/`.
 - `markdown.remarkPlugins` — includes the wiki-links plugin.
 
 ## Deployment

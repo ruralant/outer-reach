@@ -1,7 +1,7 @@
 ---
 import { render } from 'astro:content';
 import GardenNoteLayout from '../../layouts/GardenNoteLayout.astro';
-import { getNotesForLocale, getBacklinks, getRelatedNotes } from '../../lib/garden';
+import { getNotesForLocale, getNeighbours } from '../../lib/garden';
 import { slugFromNoteId } from '../../i18n/utils';
 
 export async function getStaticPaths() {
@@ -9,18 +9,14 @@ export async function getStaticPaths() {
 
 	return allNotes.map((note) => ({
 		params: { slug: slugFromNoteId(note.id) },
-		props: {
-			note,
-			backlinks: getBacklinks(note.id, allNotes),
-			relatedNotes: getRelatedNotes(note, allNotes),
-		},
+		props: { note, neighbours: getNeighbours(note, allNotes) },
 	}));
 }
 
-const { note, backlinks, relatedNotes } = Astro.props;
+const { note, neighbours } = Astro.props;
 const { Content, headings } = await render(note);
 ---
 
-<GardenNoteLayout note={note} backlinks={backlinks} relatedNotes={relatedNotes} headings={headings}>
+<GardenNoteLayout note={note} neighbours={neighbours} headings={headings}>
 	<Content />
 </GardenNoteLayout>

@@ -1,0 +1,26 @@
+---
+import type { GardenNote } from "../lib/garden";
+import { drawPlant, plantFor, type PlantStage } from "../lib/plants";
+import { slugFromNoteId } from "../i18n/utils";
+import "../styles/plants.css";
+
+interface Props {
+	note: GardenNote;
+	class?: string;
+}
+
+const { note, class: className } = Astro.props;
+const { plant, status } = note.data;
+const slug = slugFromNoteId(note.id);
+
+// Room above the ground. All stages share one scale, so a seed is as small as it should be
+const height: Record<PlantStage, number> = { seed: 66, experimental: 96, growing: 136, evergreen: 192 };
+---
+
+{/* Hidden from screen readers: wherever a plant stands, the note's status is also written out */}
+<svg
+	class:list={["plant", className]}
+	viewBox={`-60 ${-height[status]} 120 ${height[status]}`}
+	aria-hidden="true"
+	set:html={drawPlant(plant ?? plantFor(slug), status, slug)}
+/>

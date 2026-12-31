@@ -1,0 +1,103 @@
+/* Colours of the plants drawn by lib/plants.ts: `f-` fills, `s-` strokes */
+
+.plant {
+  --leaf: #4a9a5f;
+  --leaf-dark: #2c6f4b;
+  --leaf-mid: #3a8455;
+  --leaf-lit: #86bf6d;
+  --stem: #2f7349;
+  --wood: #61443f;
+  --gold: #f0ac2e;
+  --gold-dark: #d4861c;
+  --gold-lit: #fbcf5c;
+  --beet: #bf2f58;
+  --beet-dark: #92204a;
+  --pink: #f3a3b5;
+  --pale: #fffdf5;
+  --seed: #3b2b2c;
+  --stalk: #f8ecd9;
+  --stalk-dark: #dcc7ae;
+  --straw: #e5b34d;
+  --straw-dark: #c08a2c;
+  --nut: #c98a3c;
+  --nut-lit: #e3b062;
+  --fluff: #ffffff;
+  --fluff-dark: #6f8f8a;
+
+  display: block;
+  overflow: visible;
+}
+
+:root[data-theme="dark"] .plant {
+  --leaf: #45906f;
+  --leaf-dark: #296353;
+  --leaf-mid: #35775f;
+  --leaf-lit: #79b88c;
+  --stem: #34755f;
+  --wood: #6d5a69;
+  --gold: #e9b04e;
+  --gold-dark: #b77f33;
+  --gold-lit: #f9d488;
+  --beet: #c14b77;
+  --beet-dark: #8a345c;
+  --pink: #d99db2;
+  --pale: #e8eef4;
+  --seed: #3b3350;
+  --stalk: #ccc8d6;
+  --stalk-dark: #9d98ad;
+  --straw: #d2a75e;
+  --straw-dark: #9f7a42;
+  --nut: #ae8250;
+  --nut-lit: #cba16a;
+  --fluff: #e3ecf8;
+  --fluff-dark: #7f93b0;
+}
+
+.plant * {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.plant .flat {
+  stroke-linecap: butt;
+}
+
+.plant [class^="s-"] {
+  fill: none;
+}
+
+.f-leaf { fill: var(--leaf); }
+.f-leaf-dark { fill: var(--leaf-dark); }
+.f-leaf-mid { fill: var(--leaf-mid); }
+.f-leaf-lit { fill: var(--leaf-lit); }
+.f-wood { fill: var(--wood); }
+.f-gold { fill: var(--gold); }
+.f-gold-dark { fill: var(--gold-dark); }
+.f-gold-lit { fill: var(--gold-lit); }
+.f-beet { fill: var(--beet); }
+.f-beet-dark { fill: var(--beet-dark); }
+.f-pink { fill: var(--pink); }
+.f-pale { fill: var(--pale); }
+.f-seed { fill: var(--seed); }
+.f-stalk { fill: var(--stalk); }
+.f-stalk-dark { fill: var(--stalk-dark); }
+.f-nut { fill: var(--nut); }
+.f-nut-lit { fill: var(--nut-lit); }
+.f-knob { fill: var(--fluff); }
+.f-fluff { fill: var(--fluff); opacity: 0.45; }
+.f-glass { fill: var(--fluff); opacity: 0.3; }
+
+.s-leaf { stroke: var(--leaf); }
+.s-leaf-dark { stroke: var(--leaf-dark); }
+.s-leaf-lit { stroke: var(--leaf-lit); }
+.s-stem { stroke: var(--stem); }
+.s-wood { stroke: var(--wood); }
+.s-gold { stroke: var(--gold); }
+.s-gold-dark { stroke: var(--gold-dark); }
+.s-pale { stroke: var(--pale); }
+.s-straw { stroke: var(--straw); }
+.s-straw-dark { stroke: var(--straw-dark); }
+.s-nut { stroke: var(--nut); }
+.s-fluff,
+.s-glass { stroke: var(--fluff); }
+.s-fluff-dark { stroke: var(--fluff-dark); }

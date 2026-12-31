@@ -3,6 +3,7 @@ title: "Sistema Adattivo Complesso"
 description: "Un tutto fatto delle sue interazioni più che delle sue parti, che continua a rimodellarsi in risposta a ciò che gli accade — e che si può curare, ma mai aggiustare."
 tags: ["sistemi", "ecologia", "sostenibilità"]
 status: "seed"
+plant: "fern"
 created: 2026-12-09
 author: "Outer Reach"
 draft: false

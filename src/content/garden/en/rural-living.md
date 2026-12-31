@@ -3,6 +3,7 @@ title: "Rural Living"
 description: "On choosing the periphery — where silence has weight, seasons set the schedule, and distance becomes a kind of freedom."
 tags: ["lifestyle", "place", "sustainability"]
 status: "growing"
+plant: "barley"
 created: 2025-06-14
 author: "Outer Reach"
 draft: false

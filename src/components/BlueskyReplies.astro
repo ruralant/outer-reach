@@ -24,9 +24,9 @@ const t = useTranslations(lang);
 	data-failed={t("bluesky.failed")}
 >
 	<div class="head">
-		<h2 id="bluesky-replies" tabindex="-1">{t("bluesky.title")}</h2>
+		<h2 id="bluesky-replies" class="title-lg" tabindex="-1">{t("bluesky.title")}</h2>
 		<a class="link" href={url} target="_blank" rel="external noopener noreferrer">
-			{t("bluesky.reply")}<span class="arrow" aria-hidden="true">&nbsp;↗</span><span class="sr-only">&nbsp;{t("bluesky.newTab")}</span>
+			{t("bluesky.reply")}<span class="sr-only">&nbsp;{t("bluesky.newTab")}</span>
 		</a>
 	</div>
 
@@ -104,40 +104,23 @@ const t = useTranslations(lang);
 
 <style>
 	.replies {
-		margin-top: 4rem;
-		padding-top: 2rem;
-		border-top: 1px solid var(--color-line);
+		max-width: 41rem;
+		margin-top: 5rem;
 	}
 
 	.head {
 		display: flex;
 		flex-wrap: wrap;
 		align-items: baseline;
-		justify-content: space-between;
-		gap: 0.75rem 1.5rem;
+		gap: 0.25rem 1.5rem;
 	}
 
 	h2 {
-		font-family: var(--font-serif);
-		font-size: 2rem;
-		line-height: 1;
-		letter-spacing: var(--tracking-title);
-		color: var(--color-ink);
 		outline: none;
 	}
 
-	.link {
-		font-size: 0.9375rem;
-		color: var(--color-ink);
-	}
-
-	.arrow {
-		color: var(--color-accent);
-	}
-
 	.status {
-		margin-top: 1.25rem;
-		line-height: 1.625;
+		margin-top: 1rem;
 		color: var(--color-ink-soft);
 	}
 
@@ -151,7 +134,7 @@ const t = useTranslations(lang);
 	}
 
 	.thread {
-		margin-top: 1.5rem;
+		margin-top: 2rem;
 	}
 
 	/* Answers step in, up to three levels: deeper ones would run out of room on a phone */
@@ -164,22 +147,18 @@ const t = useTranslations(lang);
 	}
 
 	.reply {
-		padding-block: 1.25rem;
-		border-top: 1px solid var(--color-line);
+		padding-bottom: 1.75rem;
 	}
 
 	.by {
-		font-weight: 500;
+		font-weight: 700;
 		overflow-wrap: anywhere;
-		color: var(--color-ink);
 	}
 
 	.by a {
 		margin-left: 0.5rem;
-		font-size: 0.875rem;
 		font-weight: 400;
 		white-space: nowrap;
-		font-variant-numeric: tabular-nums;
 		color: var(--color-muted);
 		transition: color 150ms;
 	}
@@ -189,8 +168,7 @@ const t = useTranslations(lang);
 	}
 
 	.text {
-		margin-top: 0.375rem;
-		line-height: 1.625;
+		margin-top: 0.25rem;
 		overflow-wrap: anywhere;
 		white-space: pre-line;
 		color: var(--color-ink-soft);

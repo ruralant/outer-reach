@@ -3,6 +3,7 @@ title: "Complex Adaptive System"
 description: "A whole made of its interactions rather than its parts, which keeps reshaping itself in response to what happens to it — and which can be tended, but never fixed."
 tags: ["systems", "ecology", "sustainability"]
 status: "seed"
+plant: "fern"
 created: 2026-12-09
 author: "Outer Reach"
 draft: false

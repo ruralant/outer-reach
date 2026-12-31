@@ -3,6 +3,7 @@ title: "Frugal Living"
 description: "The quiet art of spending less, needing less, and discovering that enough is a place you can actually live."
 tags: ["lifestyle", "sustainability", "philosophy"]
 status: "growing"
+plant: "bean"
 created: 2025-06-12
 author: "Outer Reach"
 draft: false

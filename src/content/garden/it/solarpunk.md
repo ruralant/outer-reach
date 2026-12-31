@@ -3,6 +3,7 @@ title: "Solarpunk"
 description: "Immaginare un futuro che non sia né distopia né tecno-utopia, ma qualcosa di artigianale, alimentato dal sole e ostinatamente pieno di speranza."
 tags: ["futuri", "sostenibilità", "filosofia"]
 status: "seed"
+plant: "sunflower"
 created: 2025-06-16
 author: "Outer Reach"
 draft: false

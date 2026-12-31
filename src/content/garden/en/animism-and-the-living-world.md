@@ -3,6 +3,7 @@ title: "Animism and the Living World"
 description: "On the oldest way of paying attention — how animist traditions reframe our relationship with a world that is not inert, but alive."
 tags: ["philosophy", "sustainability", "ecology"]
 status: "seed"
+plant: "mushroom"
 created: 2026-04-09
 author: "Outer Reach"
 draft: false

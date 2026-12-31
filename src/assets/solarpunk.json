@@ -1,0 +1,46 @@
+{
+  "width": 318,
+  "height": 280,
+  "rotor": "left:69.672cqw;top:12.449cqw;transform:matrix(0.94,0.139,0,0.914,0,0)",
+  "blades": {
+    "viewBox": "-36 -36 72 72",
+    "style": "width:22.642cqw;margin:-11.321cqw 0 0 -11.321cqw",
+    "path": "M-1.3 -2.5C-2.6 -12 -1.7 -26 -0.4 -35.4Q0 -36 0.5 -35.3C1.5 -28 2.6 -14 1.5 -2.5Z"
+  },
+  "beacon": "left:72.188cqw;top:8.631cqw",
+  "fall": "left:33.191cqw;top:67.652cqw;width:2.201cqw;height:11.006cqw",
+  "fireflies": [
+    {
+      "style": "left:27.673cqw;top:59.119cqw;animation-delay:-0s,-0s"
+    },
+    {
+      "style": "left:40.252cqw;top:64.78cqw;animation-delay:-0.83s,-0.47s"
+    },
+    {
+      "style": "left:63.522cqw;top:59.748cqw;animation-delay:-1.66s,-0.94s"
+    },
+    {
+      "style": "left:71.069cqw;top:67.925cqw;animation-delay:-2.49s,-1.41s"
+    },
+    {
+      "style": "left:20.126cqw;top:64.78cqw;animation-delay:-3.32s,-1.88s"
+    },
+    {
+      "style": "left:54.088cqw;top:72.956cqw;animation-delay:-4.15s,-2.35s"
+    },
+    {
+      "style": "left:79.874cqw;top:63.522cqw;animation-delay:-4.98s,-2.82s"
+    }
+  ],
+  "bees": [
+    {
+      "style": "left:26.869cqw;top:56.597cqw;animation-delay:-0s"
+    },
+    {
+      "style": "left:27.812cqw;top:55.968cqw;animation-delay:-1.3s"
+    },
+    {
+      "style": "left:28.756cqw;top:55.339cqw;animation-delay:-2.6s"
+    }
+  ]
+}
