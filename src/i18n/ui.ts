@@ -145,6 +145,12 @@ export const ui = {
     "now.title": "Now",
     "now.lastUpdated": "Last updated",
 
+    // 404 page, which shows both languages
+    "notFound.eyebrow": "Error 404",
+    "notFound.title": "Off the map",
+    "notFound.text": "There is no page at this address. It may have moved, or the link may be wrong.",
+    "notFound.links": "Try one of these instead",
+
     // Terms page
     "terms.eyebrow": "Legal",
     "terms.title": "Terms and Conditions",
@@ -286,6 +292,12 @@ export const ui = {
     // Now page
     "now.title": "Ora",
     "now.lastUpdated": "Ultimo aggiornamento",
+
+    // 404 page, which shows both languages
+    "notFound.eyebrow": "Errore 404",
+    "notFound.title": "Fuori dalla mappa",
+    "notFound.text": "Non c’è nessuna pagina a questo indirizzo. Forse è stata spostata, o il link è sbagliato.",
+    "notFound.links": "Prova una di queste",
 
     // Terms page
     "terms.eyebrow": "Note legali",

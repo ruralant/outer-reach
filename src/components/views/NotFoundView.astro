@@ -1,0 +1,63 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHeader from "../PageHeader.astro";
+import { navigation } from "../../lib/navigation";
+import { useTranslations, localePath } from "../../i18n/utils";
+import type { Lang } from "../../i18n/ui";
+
+// The host serves this one file for every unknown address, in either language
+const t = useTranslations("en");
+const it = useTranslations("it");
+
+const links = (lang: Lang) => {
+	const text = useTranslations(lang);
+	return [{ key: "nav.home", path: "/" } as const, ...navigation].map((item) => ({
+		href: localePath(lang, item.path),
+		text: text(item.key),
+	}));
+};
+---
+
+<BaseLayout title={`${t("notFound.title")} — ${t("site.title")}`} description={t("notFound.text") as string}>
+	<PageHeader eyebrow={t("notFound.eyebrow") as string} title={t("notFound.title") as string}>
+		{t("notFound.text")}
+	</PageHeader>
+	<nav aria-label={t("notFound.links") as string}>
+		<p class="eyebrow">{t("notFound.links")}</p>
+		<ul>
+			{links("en").map((link) => <li><a class="link" href={link.href}>{link.text}</a></li>)}
+		</ul>
+	</nav>
+
+	<section lang="it" aria-labelledby="not-found-it">
+		<h2 id="not-found-it" class="section-title">{it("notFound.title")}</h2>
+		<p class="text">{it("notFound.text")}</p>
+		<nav aria-label={it("notFound.links") as string}>
+			<p class="eyebrow">{it("notFound.links")}</p>
+			<ul>
+				{links("it").map((link) => <li><a class="link" href={link.href}>{link.text}</a></li>)}
+			</ul>
+		</nav>
+	</section>
+</BaseLayout>
+
+<style>
+	ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1.5rem;
+		margin-top: 0.75rem;
+	}
+
+	section {
+		margin-top: 4rem;
+		padding-top: 3rem;
+		border-top-width: 1px;
+	}
+
+	.text {
+		max-width: 42rem;
+		margin-block: 1rem 2rem;
+		color: var(--color-ink-soft);
+	}
+</style>

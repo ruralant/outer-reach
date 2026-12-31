@@ -5,6 +5,7 @@ import sitemap from "@astrojs/sitemap";
 import remarkWikiLinks from "./src/plugins/remarkWikiLinks.ts";
 import rehypeImagePlaceholders from "./src/plugins/rehypeImagePlaceholders.ts";
 import noGpsInImages from "./src/plugins/noGpsInImages.ts";
+import noBrokenLinks from "./src/plugins/noBrokenLinks.ts";
 import { unified } from "@astrojs/markdown-remark";
 import { readFileSync } from "node:fs";
 
@@ -64,7 +65,7 @@ export default defineConfig({
       },
     },
   ],
-  integrations: [noGpsInImages(), mdx(), sitemap()],
+  integrations: [noGpsInImages(), mdx(), sitemap(), noBrokenLinks()],
   markdown: {
     processor: unified({
       gfm: true,

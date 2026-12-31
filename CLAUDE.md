@@ -34,13 +34,14 @@ src/
     manifesto/{en,it}.md    loose files
   i18n/
     ui.ts                   ALL UI strings: ui.en + ui.it (en must be complete)
-    utils.ts                useTranslations, localePath, slugFromNoteId, getAlternateLocaleUrl, dates
+    utils.ts                useTranslations, localePath, slugFromNoteId, dates
   lib/
     garden.ts               backlinks, related-notes, note-graph (re-parses [[ ]] at build)
     blog.ts                 per-locale fetch + sort
     photos.ts               reads src/photos/*.jpg EXIF + attaches ImageMetadata (via import.meta.glob) at build
     atproto.ts              AT Protocol account, record keys, one publication per language (see AT Protocol)
     bluesky.ts              fetches and filters a Bluesky thread, in the browser, on request
+    alternates.ts           the current page in the other language, or the nearest list
     navigation.ts           header / mobile menu / footer links, one list
     rows.ts                 postRow / noteRow → props for a ListRow
   plugins/
@@ -48,10 +49,13 @@ src/
     rehypeImagePlaceholders.ts  wraps each markdown <img> in .img-placeholder (wired in astro.config)
     noGpsInImages.ts        integration: `build` fails (dev warns) if an image in src/photos or
                             src/assets/images carries a GPS location — the repo is public
+    noBrokenLinks.ts        integration: `build` fails if a page links to an internal address that wasn't
+                            built, so a `[[slug]]` must match a published note in that language, case included
   layouts/                  BaseLayout (head, theme, Header + <main> + Footer), Longform (article grid:
                             side column + body), BlogPostLayout / GardenNoteLayout (fill Longform's meta)
   components/views/         ONE view per page (HomeView, BlogIndexView, GardenIndexView, TagsView, TaggedView,
-                            GardenStatusView, PhotosView, PhotoView, NowView, ManifestoView) — markup + styles
+                            GardenStatusView, PhotosView, PhotoView, NowView, ManifestoView, TermsView,
+                            NotFoundView) — markup + styles
   components/               Header, Footer, PageHeader, SectionHead, ListRow, Tag, StatusBadge, NoteLinks,
                             PhotoGrid, SolarpunkHouse, LanguageSwitcher, ThemeToggle, BlueskyReplies
   pages/                    thin route wrappers: EN at root, IT mirror under pages/it/ (see i18n rule)
@@ -74,7 +78,7 @@ public/admin/               Sveltia CMS: index.html + config.yml + vendored bund
 - Content is duplicated by directory, so collection `id` = `en/degrowth` / `it/degrowth`. Use `slugFromNoteId()` to get the bare slug for URLs and wiki-links.
 - Per-locale filtering = `id.startsWith(\`${locale}/\`)` (see `getNotesForLocale`).
 
-**2. New UI string → add to BOTH `ui.en` and `ui.it`** in `src/i18n/ui.ts`. Read via `useTranslations(lang)` → `t("key")`. Never hand-build locale paths — use `localePath` / `gardenNotePath` / `getAlternateLocaleUrl`.
+**2. New UI string → add to BOTH `ui.en` and `ui.it`** in `src/i18n/ui.ts`. Read via `useTranslations(lang)` → `t("key")`. Never hand-build locale paths — use `localePath` / `gardenNotePath`, or `getAlternate` (`lib/alternates.ts`) for the same page in the other language. It falls back to the nearest list when a note, post or tag has no twin.
 
 **3. Wiki-links `[[slug]]` / `[[slug|Display]]` are parsed in TWO places — keep them in sync.**
 - `plugins/remarkWikiLinks.ts` — render-time, infers locale from file path.
@@ -90,6 +94,7 @@ Changing the link format means editing both.
 
 - **Garden note / blog post:** create the `.md` under **both** `content/<coll>/en/` and `.../it/` (content is per-locale, no auto-fallback for files). Match the schema for that collection.
 - **New page/route:** write a view in `components/views/` that takes `lang`, wraps itself in `BaseLayout` (which already renders the header and footer) and keeps its CSS in a scoped `<style>`; then add a wrapper under `pages/` **and** `pages/it/`.
+  The one exception is `pages/404.astro`: the host serves a single `404.html` for every unknown address, so it shows both languages.
 - **New UI text:** rule 2.
 - **Photo:** drop a `.jpg`/`.jpeg` into `src/photos/` — EXIF + sort + image optimization (WebP/responsive via `<Image>`) are automatic; slug = filename. Grids go through `PhotoGrid`; anything else uses `photo.image` with `astro:assets` `<Picture>` (AVIF + WebP fallback), never a raw `<img src>`; put `.img-placeholder` on the element wrapping it so a box pulses while it loads. The original file, with all its EXIF, is committed to a public repo, so strip any GPS location first; `pnpm build` refuses a photo that has one (`plugins/noGpsInImages.ts`).
 
@@ -121,7 +126,7 @@ Non-code content is edited through **Sveltia CMS** at `/admin/`, which commits m
 - `now` / `manifesto` are body-only entries in the `pages` file collection: those files have no frontmatter and must stay plain markdown on save.
 - `output.omit_empty_optional_fields` + double-quote / 2-space YAML keep CMS commits from churning diffs against hand-written files.
 - No editorial workflow (Sveltia has no draft-as-PR before v1.0) — saves land on `main`; `draft: true` is the stand-in, and the opt-in line sits commented at the bottom of `config.yml`.
-- Wiki-links are plain text to the CMS. Backlinks and the graph resolve at build, so a `[[slug]]` typed in the CMS only materializes on the next deploy.
+- Wiki-links are plain text to the CMS. Backlinks and the graph resolve at build, so a `[[slug]]` typed in the CMS only materializes on the next deploy, and one that matches no published note fails that deploy (the previous one stays live).
 - Local editing needs none of the auth stack: `pnpm dev`, open `/admin/`, choose **Work with Local Repository** (Chrome/Edge, File System Access API).
 
 ## AT Protocol
