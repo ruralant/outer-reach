@@ -16,6 +16,7 @@ export const ui = {
     // Site-wide
     "site.title": "Outer Reach",
     "site.tagline": "A way of living, not a place on a map.",
+    "og.imageAlt": "Outer Reach, beside an illustration of a solarpunk house on a floating island",
     "footer.carbon.perView": "/view",
     "footer.carbon.cleaner": "Cleaner than {pct}% of pages tested",
 
@@ -143,6 +144,7 @@ export const ui = {
 
     // Now page
     "now.title": "Now",
+    "now.description": "What I’m working on, reading and thinking about at the moment.",
     "now.lastUpdated": "Last updated",
 
     // 404 page, which shows both languages
@@ -162,6 +164,7 @@ export const ui = {
     // Site-wide
     "site.title": "Outer Reach",
     "site.tagline": "Un modo di vivere, non un punto sulla mappa.",
+    "og.imageAlt": "Outer Reach, accanto all’illustrazione di una casa solarpunk su un’isola sospesa",
     "footer.carbon.perView": "/visita",
     "footer.carbon.cleaner": "Più pulito di {pct} pagine testate su 100",
 
@@ -291,6 +294,7 @@ export const ui = {
 
     // Now page
     "now.title": "Ora",
+    "now.description": "A cosa sto lavorando, cosa leggo e a cosa penso in questo periodo.",
     "now.lastUpdated": "Ultimo aggiornamento",
 
     // 404 page, which shows both languages

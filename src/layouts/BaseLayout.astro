@@ -2,21 +2,31 @@
 import { Font } from "astro:assets";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import { getAlternate } from "../lib/alternates";
 import { CONTRACT_URL } from "../lib/terms";
-import { useTranslations } from "../i18n/utils";
+import { localePath, useTranslations } from "../i18n/utils";
 import type { Lang } from "../i18n/ui";
 import "../styles/global.css";
 
 interface Props {
 	title: string;
-	description?: string;
+	description: string;
+	/** What the page is, for link previews */
+	type?: "website" | "article";
 	/** AT URI of the page's own standard.site record. Readers trust a record only if its page names it */
 	recordUri?: string;
 }
 
-const { title, description, recordUri } = Astro.props;
+const { title, description, type = "website", recordUri } = Astro.props;
 const lang = (Astro.currentLocale || "en") as Lang;
 const t = useTranslations(lang);
+
+const absolute = (path: string) => new URL(path, Astro.site).href;
+const canonical = absolute(Astro.url.pathname);
+const alternate = await getAlternate(Astro.url, lang);
+// Served for every unknown address, so it has none of its own
+const is404 = /^\/404\/?$/.test(Astro.url.pathname);
+const ogLocales: Record<Lang, string> = { en: "en_GB", it: "it_IT" };
 ---
 
 <!DOCTYPE html>
@@ -27,7 +37,33 @@ const t = useTranslations(lang);
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
-		{description && <meta name="description" content={description} />}
+		<meta name="description" content={description} />
+		{is404 ? (
+			<meta name="robots" content="noindex" />
+		) : (
+			<Fragment>
+				<link rel="canonical" href={canonical} />
+				<meta property="og:url" content={canonical} />
+			</Fragment>
+		)}
+		{alternate.exact && (
+			<Fragment>
+				<link rel="alternate" hreflang={lang} href={canonical} />
+				<link rel="alternate" hreflang={alternate.lang} href={absolute(alternate.path)} />
+				<meta property="og:locale:alternate" content={ogLocales[alternate.lang]} />
+			</Fragment>
+		)}
+		<link rel="alternate" type="application/rss+xml" title={t("rss.title") as string} href={localePath(lang, "/rss.xml")} />
+		<meta property="og:site_name" content={t("site.title") as string} />
+		<meta property="og:type" content={type} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:locale" content={ogLocales[lang]} />
+		<meta property="og:image" content={absolute("/og-image.png")} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content={t("og.imageAlt") as string} />
+		<meta name="twitter:card" content="summary_large_image" />
 		{recordUri && <link rel="site.standard.document" href={recordUri} />}
 		<link rel="terms-of-service" href={CONTRACT_URL} />
 		<Font cssVariable="--font-serif" />
