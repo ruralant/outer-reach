@@ -16,6 +16,7 @@ export const ui = {
     // Site-wide
     "site.title": "Outer Reach",
     "site.tagline": "A way of living, not a place on a map.",
+    "og.imageAlt": "Outer Reach, beside an illustration of a solarpunk house on a floating island",
     "footer.carbon.perView": "/view",
     "footer.carbon.cleaner": "Cleaner than {pct}% of pages tested",
 
@@ -117,6 +118,11 @@ export const ui = {
     "rss.title": "Outer Reach",
     "rss.description":
       "A journey towards a rural and sufficient life at the far edge of society.",
+    "rss.intro":
+      "This is a web feed. Copy this page’s address into a feed reader and new notes and posts will come to you.",
+    "rss.what": "What is a feed?",
+    "rss.readNote": "Read the note",
+    "rss.readPost": "Read the post",
 
     // AT Protocol: how each language's publication is listed in readers
     "atproto.name": "Outer Reach",
@@ -143,7 +149,14 @@ export const ui = {
 
     // Now page
     "now.title": "Now",
+    "now.description": "What I’m working on, reading and thinking about at the moment.",
     "now.lastUpdated": "Last updated",
+
+    // 404 page, which shows both languages
+    "notFound.eyebrow": "Error 404",
+    "notFound.title": "Off the map",
+    "notFound.text": "There is no page at this address. It may have moved, or the link may be wrong.",
+    "notFound.links": "Try one of these instead",
 
     // Terms page
     "terms.eyebrow": "Legal",
@@ -156,6 +169,7 @@ export const ui = {
     // Site-wide
     "site.title": "Outer Reach",
     "site.tagline": "Un modo di vivere, non un punto sulla mappa.",
+    "og.imageAlt": "Outer Reach, accanto all’illustrazione di una casa solarpunk su un’isola sospesa",
     "footer.carbon.perView": "/visita",
     "footer.carbon.cleaner": "Più pulito di {pct} pagine testate su 100",
 
@@ -258,6 +272,11 @@ export const ui = {
     "rss.title": "Note del giardino e articoli del blog",
     "rss.description":
       "Feed RSS con le note del giardino e gli articoli del blog in italiano.",
+    "rss.intro":
+      "Questo è un feed web. Copia l’indirizzo di questa pagina in un lettore di feed e riceverai le nuove note e i nuovi articoli.",
+    "rss.what": "Che cos’è un feed?",
+    "rss.readNote": "Leggi la nota",
+    "rss.readPost": "Leggi l’articolo",
 
     // AT Protocol: how each language's publication is listed in readers
     "atproto.name": "Outer Reach (italiano)",
@@ -285,7 +304,14 @@ export const ui = {
 
     // Now page
     "now.title": "Ora",
+    "now.description": "A cosa sto lavorando, cosa leggo e a cosa penso in questo periodo.",
     "now.lastUpdated": "Ultimo aggiornamento",
+
+    // 404 page, which shows both languages
+    "notFound.eyebrow": "Errore 404",
+    "notFound.title": "Fuori dalla mappa",
+    "notFound.text": "Non c’è nessuna pagina a questo indirizzo. Forse è stata spostata, o il link è sbagliato.",
+    "notFound.links": "Prova una di queste",
 
     // Terms page
     "terms.eyebrow": "Note legali",

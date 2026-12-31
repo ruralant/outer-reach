@@ -46,7 +46,7 @@ const rows = [
 			<h1 class="sr-only">{t("photos.title")}: {date ?? photo.slug}</h1>
 			<Picture
 				src={photo.image}
-				alt={photo.slug}
+				alt={photo.alt[lang]}
 				widths={[640, 933, 1400]}
 				sizes="(max-width: 799px) 100vw, 46rem"
 				formats={["avif"]}

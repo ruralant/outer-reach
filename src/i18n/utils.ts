@@ -61,24 +61,6 @@ export function localeDateShort(
 }
 
 /**
- * Get the URL for the same page in the other language.
- * Swaps the locale prefix.
- */
-export function getAlternateLocaleUrl(url: URL, currentLang: Lang): string {
-  const targetLang: Lang = currentLang === "en" ? "it" : "en";
-  const path = url.pathname;
-
-  if (currentLang === defaultLang) {
-    // English page has no prefix → add /it
-    return `/${targetLang}${path}`;
-  } else {
-    // Non-default language → strip the prefix
-    const withoutLocale = path.replace(new RegExp(`^/${currentLang}`), "");
-    return withoutLocale || "/";
-  }
-}
-
-/**
  * Strip the locale prefix (e.g. "en/" or "it/") from a note ID.
  * "en/degrowth" → "degrowth"
  */

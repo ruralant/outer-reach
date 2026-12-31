@@ -24,7 +24,7 @@ Immanuel Wallerstein called this structure a world-system. Jason Moore calls it 
 
 A growing body of work — by researchers like Alf Hornborg and Christian Dorninger — has tried to measure the flows. The picture is consistent: core countries import more embodied energy, materials, land, and labour than they export, by large and widening margins.
 
-Put simply: the prosperity of the core is underwritten by a net transfer from the [[periphery]]. Every kilowatt-hour spent on a smart home, every next-day delivery, every cheap t-shirt, carries with it a silent claim on someone else's land, water, time, and lungs.
+Put simply: the prosperity of the core is underwritten by a net transfer from the periphery. Every kilowatt-hour spent on a smart home, every next-day delivery, every cheap t-shirt, carries with it a silent claim on someone else's land, water, time, and lungs.
 
 This isn't a moral scandal to be resolved with better shopping. It's a structural fact.
 
@@ -40,7 +40,7 @@ What makes it tenacious is that it feels like freedom.
 
 Capital accumulation, as Moore argues, has always relied on what he calls _cheap natures_ — cheap food, cheap labour, cheap energy, cheap raw materials. When one frontier is exhausted, capital seeks another. This is why the history of capitalism is inseparable from the history of colonialism, enclosure, and ecological frontier-making.
 
-[[Degrowth]] thinkers — Timothée Parrique, Jason Hickel, Giorgos Kallis — argue that this dynamic cannot be reformed away by efficiency gains or green technologies alone. A system whose metabolism requires perpetual expansion will find new frontiers wherever it can: in the deep sea, in rare earths, in data, in our attention.
+[[degrowth|Degrowth]] thinkers — Timothée Parrique, Jason Hickel, Giorgos Kallis — argue that this dynamic cannot be reformed away by efficiency gains or green technologies alone. A system whose metabolism requires perpetual expansion will find new frontiers wherever it can: in the deep sea, in rare earths, in data, in our attention.
 
 There is, in this reading, no non-imperial capitalism — only capitalism that has temporarily run out of elsewhere.
 

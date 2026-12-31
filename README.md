@@ -34,14 +34,14 @@ src/
 ├── lib/
 │   ├── garden.ts            # Backlinks, related notes, note graph
 │   ├── blog.ts              # Post fetching / sorting
-│   └── photos.ts            # EXIF extraction from public/photos
+│   └── photos.ts            # EXIF extraction from src/photos
 ├── plugins/
 │   └── remarkWikiLinks.ts   # Renders [[wiki-links]] in note bodies
 ├── layouts/                 # BaseLayout, BlogPostLayout, GardenNoteLayout
 ├── components/              # TopNav, Footer, LanguageSwitcher, Backlinks, …
 ├── pages/                   # English routes (Italian mirror under pages/it/)
 └── styles/                  # Per-page CSS
-public/photos/               # Drop .jpg/.jpeg here to add to the gallery
+src/photos/               # Drop .jpg/.jpeg here to add to the gallery
 ```
 
 ## Internationalisation
@@ -90,9 +90,9 @@ draft: false        # optional
 ---
 ```
 
-### Photos — `public/photos/`
+### Photos — `src/photos/`
 
-Drop `.jpg` / `.jpeg` files into `public/photos/`. Camera, lens, exposure, and date are read from EXIF at build time, and photos are sorted newest-first. The filename (without extension) becomes the slug.
+Drop `.jpg` / `.jpeg` files into `src/photos/` and describe each one, in English and Italian, in `src/photos/alt.json` (the build fails without it). Camera, lens, exposure, and date are read from EXIF at build time, and photos are sorted newest-first. The filename (without extension) becomes the slug.
 
 ### Now / Manifesto
 

@@ -17,7 +17,7 @@ const Content = lang === "it" ? NowIt : NowEn;
 const lastUpdated = new Date(Date.UTC(2026, 2, 1));
 ---
 
-<BaseLayout title={`${t("now.title")} — ${t("site.title")}`}>
+<BaseLayout title={`${t("now.title")} — ${t("site.title")}`} description={t("now.description") as string}>
 	<article class="now">
 		<p class="eyebrow">{t("now.lastUpdated")}: {localeDateString(lastUpdated, lang, { month: "long", year: "numeric" })}</p>
 		<div class="prose">

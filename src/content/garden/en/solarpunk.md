@@ -44,7 +44,7 @@ But there's a tension. Some solarpunk visions lean heavily on technology — adv
 
 You don't need to wait for the revolution. Solarpunk values can be practiced today:
 
-- **At home:** Solar panels, rain barrels, a garden, a compost bin. [[Frugal-living|Frugal living]] principles applied to household design. Every home can be a tiny prototype of the future.
+- **At home:** Solar panels, rain barrels, a garden, a compost bin. [[frugal-living|Frugal living]] principles applied to household design. Every home can be a tiny prototype of the future.
 - **In community:** Tool libraries, community solar projects, seed swaps, skill shares, mutual aid networks.
 - **In work:** Open-source software, cooperative business models, remote work reducing commutes and office energy use.
 - **In place:** Many solarpunk ideas are easier to implement in [[rural-living|rural settings]], where land is available and regulations are lighter. But urban solarpunk is equally vital — transforming rooftops into farms, parking lots into parks, highways into greenways.

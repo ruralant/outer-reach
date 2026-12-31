@@ -2,10 +2,11 @@
 import { Picture } from "astro:assets";
 import type { Photo } from "../lib/photos";
 import { localePath } from "../i18n/utils";
+import type { Lang } from "../i18n/ui";
 
 interface Props {
 	photos: Photo[];
-	lang: string;
+	lang: Lang;
 	/** Columns below 600px; the homepage strip of three keeps 3 so no photo is left alone */
 	mobileColumns?: 2 | 3;
 }
@@ -21,7 +22,7 @@ const cell = 310;
 			<a class="img-placeholder" href={localePath(lang, `/photos/${photo.slug}`)}>
 				<Picture
 					src={photo.image}
-					alt={photo.slug}
+					alt={photo.alt[lang]}
 					width={cell}
 					height={cell}
 					widths={[cell, cell * 2]}
