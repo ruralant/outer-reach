@@ -2,6 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import ExifReader from "exifreader";
 import type { ImageMetadata } from "astro";
+import type { Lang } from "../i18n/ui";
+import altTexts from "../photos/alt.json";
 
 /**
  * Source images live in `src/photos/` so Astro's asset pipeline can optimize
@@ -31,6 +33,8 @@ export interface Photo {
   slug: string;
   /** Optimizable image metadata for use with Astro's `<Image>` component. */
   image: ImageMetadata;
+  /** What the photo shows, per language, from `src/photos/alt.json` */
+  alt: Record<Lang, string>;
   exif: PhotoExif;
 }
 
@@ -139,6 +143,14 @@ function readFullExif(filePath: string): PhotoExif {
   }
 }
 
+function getAlt(slug: string): Record<Lang, string> {
+  const alt = (altTexts as Record<string, Partial<Record<Lang, string>>>)[slug];
+  if (!alt?.en || !alt.it) {
+    throw new Error(`Photo "${slug}" needs a description in "en" and "it" in src/photos/alt.json`);
+  }
+  return { en: alt.en, it: alt.it };
+}
+
 export async function getPhotos(options?: GetPhotosOptions): Promise<Photo[]> {
   const { limit, lite = false } = options ?? {};
   const photosDir = path.join(process.cwd(), "src", "photos");
@@ -167,6 +179,7 @@ export async function getPhotos(options?: GetPhotosOptions): Promise<Photo[]> {
       filename: file,
       slug,
       image: imageMod.default,
+      alt: getAlt(slug),
       exif,
     });
   }
