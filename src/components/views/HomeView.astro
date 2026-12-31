@@ -95,7 +95,9 @@ const latestNotes = (await getNotesForLocale(lang)).sort(byAge).slice(-8);
 		gap: 2rem;
 	}
 
+	/* Three lines on every phone, in both languages: the second cloud stands beside the third one */
 	h1 {
+		max-width: 7.1em;
 		font-family: var(--font-title);
 		font-size: clamp(3rem, 1.9rem + 4.7vw, 5.5rem);
 		font-weight: 600;
