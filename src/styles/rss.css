@@ -1,0 +1,145 @@
+@namespace h url("http://www.w3.org/1999/xhtml");
+
+/* fonts */
+
+rss {
+  --paper: #f7f6f2;
+  --surface: #efede7;
+  --ink: #1c1b18;
+  --ink-soft: #45433d;
+  --muted: #6d6a62;
+  --line: #e3e0d8;
+  --accent: #34507f;
+  --serif: "Instrument Serif", Georgia, serif;
+  --sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+
+  display: block;
+  min-height: 100vh;
+  padding: 4rem 1.25rem 6rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  rss {
+    --paper: #121211;
+    --surface: #1b1b19;
+    --ink: #edebe5;
+    --ink-soft: #bdbab1;
+    --muted: #8f8c84;
+    --line: #282825;
+    --accent: #6685b8;
+  }
+}
+
+channel {
+  display: block;
+  max-width: 42rem;
+  margin-inline: auto;
+}
+
+channel > *,
+item > * {
+  display: none;
+}
+
+channel::before {
+  content: "RSS";
+  display: block;
+  font: 400 1.1875rem/1.2 var(--serif);
+  color: var(--muted);
+}
+
+channel > title {
+  display: block;
+  margin-top: 0.75rem;
+  font: 400 3.5rem/1 var(--serif);
+  letter-spacing: -0.01em;
+}
+
+channel > description {
+  display: block;
+  margin-top: 1.25rem;
+  max-width: 34rem;
+  font-size: 1.125rem;
+  color: var(--ink-soft);
+}
+
+channel > item {
+  display: flex;
+  flex-direction: column;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+channel > item:first-of-type {
+  margin-top: 3rem;
+}
+
+item > pubDate {
+  display: block;
+  order: -1;
+  /* Clips "Mon, 15 Dec 2026 00:00:00 GMT" to the day, which CSS can't reformat */
+  width: 16ch;
+  overflow: hidden;
+  white-space: nowrap;
+  font:
+    0.8125rem/1.4 ui-monospace,
+    "SF Mono",
+    Menlo,
+    monospace;
+  color: var(--muted);
+}
+
+item > title {
+  display: block;
+  margin-top: 0.5rem;
+  font: 400 1.75rem/1.15 var(--serif);
+  letter-spacing: 0.015em;
+}
+
+item > description {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--ink-soft);
+}
+
+h|p {
+  display: block;
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
+h|p > h|a {
+  margin-inline-start: 0.35em;
+}
+
+h|a {
+  color: var(--ink);
+  text-decoration: underline 1px color-mix(in oklab, var(--accent) 55%, transparent);
+  text-underline-offset: 0.22em;
+}
+
+h|a:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
+item > h|a {
+  display: block;
+  order: 9;
+  margin-top: 0.75rem;
+  width: fit-content;
+  font-size: 0.9375rem;
+}
+
+item > h|a::after {
+  content: " →" / "";
+}

@@ -118,6 +118,11 @@ export const ui = {
     "rss.title": "Outer Reach",
     "rss.description":
       "A journey towards a rural and sufficient life at the far edge of society.",
+    "rss.intro":
+      "This is a web feed. Copy this page’s address into a feed reader and new notes and posts will come to you.",
+    "rss.what": "What is a feed?",
+    "rss.readNote": "Read the note",
+    "rss.readPost": "Read the post",
 
     // AT Protocol: how each language's publication is listed in readers
     "atproto.name": "Outer Reach",
@@ -267,6 +272,11 @@ export const ui = {
     "rss.title": "Note del giardino e articoli del blog",
     "rss.description":
       "Feed RSS con le note del giardino e gli articoli del blog in italiano.",
+    "rss.intro":
+      "Questo è un feed web. Copia l’indirizzo di questa pagina in un lettore di feed e riceverai le nuove note e i nuovi articoli.",
+    "rss.what": "Che cos’è un feed?",
+    "rss.readNote": "Leggi la nota",
+    "rss.readPost": "Leggi l’articolo",
 
     // AT Protocol: how each language's publication is listed in readers
     "atproto.name": "Outer Reach (italiano)",
