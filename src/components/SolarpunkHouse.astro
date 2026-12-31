@@ -8,12 +8,12 @@ const lang = (Astro.currentLocale || "en") as Lang;
 const t = useTranslations(lang);
 ---
 
-<!--
+{/*
 	The drawing is a fixed 3/4 view of a 3D model, flattened to SVG by scripts/solarpunk-house.js: a
 	single file cached like any other image, whose night palette is picked by the #night fragment.
 	Only the small layers on top of it move, and they animate nothing but transform and opacity, so
 	the drawing never repaints.
--->
+*/}
 <div class="scene" style={`aspect-ratio: ${layout.width} / ${layout.height}`} role="img" aria-label={t("home.illustration") as string}>
 	<img class="art art-day" src={art} alt="" width={layout.width} height={layout.height} decoding="async" />
 	<img class="art art-night" src={`${art}#night`} alt="" width={layout.width} height={layout.height} decoding="async" />

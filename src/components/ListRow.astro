@@ -22,12 +22,12 @@ const { href, title, description, meta, tags, date, note, headingLevel = 2 } = A
 const Heading = `h${headingLevel}` as "h2" | "h3";
 ---
 
-<!--
+{/*
 	One row in a list of posts or notes: a strip of land, with the picture and the words standing on
 	it. On a phone a post's words go under the line instead, for want of width. The title is the
 	row's only link, stretched over the whole row with ::after; the tag links sit above it, so no
 	link is ever nested in another.
--->
+*/}
 <li class:list={["row", { post: date }]}>
 	<div class="picture">
 		{date && <Daylight date={date} />}
