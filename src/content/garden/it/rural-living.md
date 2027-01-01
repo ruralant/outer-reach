@@ -23,7 +23,7 @@ Alcune cose da sapere:
 - **Per tutto serve l'auto.** Spesa, ferramenta, medici, amici. Impari a raggruppare le commissioni, a organizzarti prima e a tenere la dispensa piena.
 - **Le infrastrutture sono poche.** Internet può essere lento, il telefono a volte prende e a volte no, e i blackout durano di più. Finisci per avere piani di riserva per i piani di riserva.
 - **La comunità è piccola.** In un paese di 200 persone tutti conoscono tutti. Può essere bellissimo (aiuto reciproco, pasti insieme, attrezzi in prestito) o soffocante (pettegolezzi, conformismo, sempre le stesse facce). Di solito è tutte e due le cose.
-- **La terra va curata.** Se ne hai, ci sono recinzioni, drenaggio, fasce tagliafuoco e specie invasive a cui pensare. Non puoi comprarla e dimenticartene. Somiglia di più a una relazione.
+- **La terra va curata.** Se ne hai, ci sono recinzioni, drenaggio, fasce tagliafuoco e specie invasive a cui pensare. Non puoi comprarla e dimenticartene. Somiglia di più a una [[animism-and-the-living-world|relazione]].
 
 ## I conti
 

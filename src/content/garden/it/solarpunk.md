@@ -31,7 +31,7 @@ L'aspetto è solo una parte. Il solarpunk porta con sé anche degli impegni:
 - **Energia rinnovabile per tutti.** Sole, vento e geotermia, con l'energia trattata come un bene comune che nessuno ci rivende.
 - **Decentralizzazione.** Il potere, elettrico e politico, distribuito tra le comunità, senza un singolo punto da cui si controlla tutto o che può far crollare tutto.
 - **Cultura della riparazione.** Leggi sul diritto alla riparazione, laboratori di quartiere e prodotti fatti per durare ed essere mantenuti.
-- **Biodiversità.** Città che lasciano posto agli ecosistemi, con spazi rinaturalizzati, food forest e giardini per gli impollinatori. Vorrebbe dire mettere fine alla guerra alla natura.
+- **Biodiversità.** Città che lasciano posto agli ecosistemi, con spazi rinaturalizzati, food forest e giardini per gli impollinatori. Vorrebbe dire mettere fine alla guerra alla natura, e forse tornare a un [[animism-and-the-living-world|modo più antico di prestarle attenzione]].
 - **Equità sociale.** Senza giustizia non c'è solarpunk. Se una società bella e sostenibile funziona solo per i privilegiati, è un quartiere recintato con un bel giardino.
 
 ## Solarpunk e decrescita
