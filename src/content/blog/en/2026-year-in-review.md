@@ -39,6 +39,20 @@ The harder job is the back garden, which the previous owner covered with a massi
 
 **[TO FILL: have you started on the slab? If not, say so. Has the rain shown you where the water collects?]**
 
+## The summer it didn't rain
+
+Then it stopped raining. In my memory it was three months without a single drop. The records say it was closer to two: at Wisley, in Surrey, the Met Office counted [62 dry days in a row](<https://www.metoffice.gov.uk/blog/2026/what-were-the-longest-dry-spells-of-summer-2026-so-far>). Either way, this is the UK, where we plan everything around the rain. It was absurd. England had its [driest July since records began in 1836](<https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/historic-july-sees-record-dryness-unprecedented-sunshine-and-exceptional-warmth>).
+
+I have to be honest, I enjoyed a lot of it. Every morning was a good morning to work outside, and I got more done than in any summer I can remember. It was perfect weather for a long bike ride, too, and I'll get to that.
+
+The garden had a much harder time. A water butt is a fine thing, but it only works if it rains. The same blue sky that made me so happy at breakfast was slowly killing what I'd planted, and I knew it every time I looked up.
+
+**[TO FILL: what did you lose and what survived? How did you keep things watered, and how long did the 500 litres last?]**
+
+It wasn't only here. The [strongest El Niño since modern records began in 1950](<https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027>) built up in the Pacific this year. El Niño is a natural cycle, but this one came on top of all the heat we've already added. A year ago the Met Office [expected 2026 to fall just short](<https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2025/2026-outlook-likely-another-year-above-1.4c>) of 2024, the hottest year so far. Then November became the first month on record to pass 2 °C of warming. The final figures aren't out yet, but Copernicus gives 2026 [more than a 70% chance](<https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels>) of matching or beating 2024. It wasn't supposed to be the hottest year, and it probably was.
+
+So that was my summer: the best weather I could have asked for, and a warning.
+
 ## Warmth and power
 
 My energy provider lent me a thermal camera this year. You point it at a ceiling you've lived under for years and there they are, the cold spots, in blue. I spent part of the spring in the attic, working on the insulation.
@@ -55,7 +69,7 @@ A friend gave me a bike. It needed work on the rear brake and the gears, so I go
 
 I also started building a pantry out of reclaimed wood, to have somewhere to keep homemade preserves and to throw away less food. Outside, I began the first phase of a permaculture design for the garden, with a plant guild along the path that leads to the back.
 
-**[TO FILL: how did these end up? Is the pantry up, and what's on its shelves? What grew, and what didn't?]**
+**[TO FILL: how did these end up? Is the pantry up, and what's on its shelves?]**
 
 Then there was the sorting. In September I started keeping a list of the things in the house that I don't need, so that I could sell them or give them away. In December I made another one for my tools, to see which ones I'm missing and which are worn out. One list for having less, and one for looking after what stays.
 
@@ -75,7 +89,7 @@ I set off thinking of it as an adventure, and it was one. It was also the best p
 
 **[TO FILL: the route and the days. Where did you start, where did you finish, when was it, and where did you sleep?]**
 
-**[TO FILL: one thing that happened on the road. Rain, a wrong turn, a stranger, the best thing you ate. This is where the adventure becomes yours.]**
+**[TO FILL: one thing that happened on the road. The heat, a wrong turn, a stranger, the best thing you ate. This is where the adventure becomes yours.]**
 
 ## Paying attention
 

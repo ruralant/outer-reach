@@ -39,6 +39,20 @@ Il lavoro più difficile è il giardino sul retro, che il proprietario precedent
 
 **[DA COMPLETARE: hai cominciato con la lastra? Se no, dillo. La pioggia ti ha fatto vedere dove si raccoglie l'acqua?]**
 
+## L'estate in cui non ha piovuto
+
+Poi ha smesso di piovere. Nel mio ricordo sono stati tre mesi senza una sola goccia. I dati dicono che sono stati più vicini a due: a Wisley, nel Surrey, il Met Office ha contato [62 giorni asciutti di fila](<https://www.metoffice.gov.uk/blog/2026/what-were-the-longest-dry-spells-of-summer-2026-so-far>). In ogni caso siamo nel Regno Unito, dove si organizza tutto in base alla pioggia. Era assurdo. L'Inghilterra ha avuto il [luglio più secco dall'inizio delle misurazioni, nel 1836](<https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/historic-july-sees-record-dryness-unprecedented-sunshine-and-exceptional-warmth>).
+
+Devo essere onesto, me la sono goduta parecchio. Ogni mattina era buona per lavorare fuori, e ho combinato più cose che in qualsiasi altra estate che ricordi. Era anche il tempo perfetto per un lungo giro in bici, ma ci arrivo dopo.
+
+Per il giardino è stata molto più dura. Un serbatoio per la pioggia è una bella cosa, ma funziona solo se piove. Lo stesso cielo azzurro che mi rendeva così felice a colazione stava uccidendo piano piano quello che avevo piantato, e lo sapevo ogni volta che alzavo gli occhi.
+
+**[DA COMPLETARE: cosa hai perso e cosa ha resistito? Come hai fatto ad annaffiare, e quanto sono durati i 500 litri?]**
+
+Non è successo solo qui. Quest'anno nel Pacifico si è formato il [Niño più forte dall'inizio delle misurazioni moderne, nel 1950](<https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027>). El Niño è un ciclo naturale, ma questo si è aggiunto a tutto il calore che abbiamo già messo noi. Un anno fa il Met Office [si aspettava che il 2026 restasse appena sotto](<https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2025/2026-outlook-likely-another-year-above-1.4c>) il 2024, finora l'anno più caldo. Poi novembre è diventato il primo mese mai registrato a superare i 2 °C di riscaldamento. I dati definitivi non ci sono ancora, ma Copernicus dà al 2026 [più del 70% di probabilità](<https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels>) di eguagliare o superare il 2024. Non doveva essere l'anno più caldo, e probabilmente lo è stato.
+
+La mia estate è stata questa: il tempo migliore che potessi chiedere, e un avvertimento.
+
 ## Calore ed energia
 
 Quest'anno il mio fornitore di energia mi ha prestato una termocamera. La punti verso un soffitto sotto cui vivi da anni ed eccoli lì, i punti freddi, in blu. Ho passato parte della primavera in soffitta, a lavorare sull'isolamento.
@@ -55,7 +69,7 @@ Un amico mi ha regalato una bici. C'era da lavorare sul freno posteriore e sul c
 
 Ho anche cominciato a costruire una dispensa con del legno di recupero, per avere un posto dove tenere le conserve fatte in casa e buttare via meno cibo. Fuori ho iniziato la prima fase di un progetto di permacultura per il giardino, con una consociazione di piante lungo il vialetto che porta sul retro.
 
-**[DA COMPLETARE: com'è andata a finire? La dispensa è montata, e cosa c'è sugli scaffali? Cosa è cresciuto e cosa no?]**
+**[DA COMPLETARE: com'è andata a finire? La dispensa è montata, e cosa c'è sugli scaffali?]**
 
 Poi c'è stato il riordino. A settembre ho cominciato a tenere una lista delle cose che ho in casa e che non mi servono, per venderle o regalarle. A dicembre ne ho fatta un'altra per gli attrezzi, per vedere quali mi mancano e quali sono consumati. Una lista per avere meno, e una per prendermi cura di quello che resta.
 
@@ -75,7 +89,7 @@ Sono partito pensando a un'avventura, e lo è stata. È stata anche la prova mig
 
 **[DA COMPLETARE: il percorso e i giorni. Da dove sei partito, dove sei arrivato, quando è stato e dove hai dormito?]**
 
-**[DA COMPLETARE: una cosa successa per strada. La pioggia, una svolta sbagliata, uno sconosciuto, la cosa più buona che hai mangiato. È qui che l'avventura diventa tua.]**
+**[DA COMPLETARE: una cosa successa per strada. Il caldo, una svolta sbagliata, uno sconosciuto, la cosa più buona che hai mangiato. È qui che l'avventura diventa tua.]**
 
 ## Fare attenzione
 
