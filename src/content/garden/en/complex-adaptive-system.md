@@ -3,6 +3,7 @@ title: "Complex Adaptive System"
 description: "Something made of interactions more than parts, which keeps changing in response to what happens to it. You can look after it, but you can't fix it."
 tags: ["systems", "ecology", "sustainability"]
 status: "seed"
+plant: "fern"
 created: 2026-12-09
 author: "Outer Reach"
 draft: false

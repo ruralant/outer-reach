@@ -3,6 +3,7 @@ title: "Imperial Core"
 description: "The part of the world economy that takes more than it gives back, and the everyday way of living that depends on it."
 tags: ["degrowth", "capitalism", "politics"]
 status: "growing"
+plant: "dandelion"
 created: 2026-04-21
 author: "Outer Reach"
 draft: false

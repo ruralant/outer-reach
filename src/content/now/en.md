@@ -1,7 +1,3 @@
-# Now
-
-## What I'm currently up to
-
 ## Working on
 
 - Perfecting attic insulation to address cold spots highlighted by the thermal camera loaned me by my energy provider.

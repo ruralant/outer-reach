@@ -2,14 +2,15 @@ import rss from "@astrojs/rss";
 import type { APIContext } from "astro";
 import { getNotesForLocale } from "./garden";
 import { getSortedPostsForLocale } from "./blog";
-import { useTranslations, localePath, slugFromNoteId } from "../i18n/utils";
+import { useTranslations, localePath, localeDateString, slugFromNoteId } from "../i18n/utils";
 import type { Lang } from "../i18n/ui";
 
 const languageCodes: Record<Lang, string> = { en: "en-gb", it: "it" };
 
 /**
  * One language's feed. `rss.css` styles it for anyone who opens it in a browser. CSS can't add
- * links, so the feed carries a few XHTML elements (`h:`), which feed readers skip.
+ * links or write a date out in words, so the feed carries a few XHTML elements (`h:`), which feed
+ * readers skip.
  */
 export async function buildFeed(lang: Lang, context: APIContext) {
   const t = useTranslations(lang);
@@ -41,7 +42,9 @@ export async function buildFeed(lang: Lang, context: APIContext) {
       .sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf())
       .map(({ readMore, ...item }) => ({
         ...item,
-        customData: `<h:a href="${new URL(item.link, context.site).href}">${readMore}</h:a>`,
+        customData:
+          `<h:time>${localeDateString(item.pubDate, lang)}</h:time>` +
+          `<h:a href="${new URL(item.link, context.site).href}">${readMore}</h:a>`,
       })),
     // The text and the link are separate elements: the RSS package loses the order of mixed content
     customData: `<language>${languageCodes[lang]}</language><h:p><h:span>${t("rss.intro")}</h:span><h:a href="https://aboutfeeds.com/">${t("rss.what")}</h:a></h:p>`,

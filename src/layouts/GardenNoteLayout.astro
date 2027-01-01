@@ -2,76 +2,101 @@
 import type { CollectionEntry } from "astro:content";
 import type { MarkdownHeading } from "astro";
 import Longform from "./Longform.astro";
-import Tag from "../components/Tag.astro";
-import StatusBadge from "../components/StatusBadge.astro";
-import NoteLinks from "../components/NoteLinks.astro";
-import type { GardenNote } from "../lib/garden";
 import BlueskyReplies from "../components/BlueskyReplies.astro";
+import GardenBed from "../components/GardenBed.astro";
+import Plant from "../components/Plant.astro";
+import SectionHead from "../components/SectionHead.astro";
+import TagList from "../components/TagList.astro";
+import type { GardenNote } from "../lib/garden";
 import { ATPROTO_ON, blueskyPostUri, documentUri } from "../lib/atproto";
-import { useTranslations, localePath, localeDateString } from "../i18n/utils";
+import { useTranslations, localePath, localeDateString, slugFromNoteId } from "../i18n/utils";
 import type { Lang } from "../i18n/ui";
 
 interface Props {
 	note: CollectionEntry<"garden">;
-	backlinks: GardenNote[];
-	relatedNotes: GardenNote[];
+	/** The notes growing around this one, from `getNeighbours` */
+	neighbours: GardenNote[];
 	headings?: MarkdownHeading[];
 }
 
-const { note, backlinks, relatedNotes, headings } = Astro.props;
+const { note, neighbours, headings } = Astro.props;
 const { title, description, created, updated, author, tags, status, blueskyPost } = note.data;
 const lang = (Astro.currentLocale || "en") as Lang;
 const t = useTranslations(lang);
 
 const iso = (date: Date) => date.toISOString().slice(0, 10);
+const back = { href: localePath(lang, "/garden/"), text: t("garden.all") as string };
 ---
 
 <Longform
 	title={title}
 	description={description}
-	back={{ href: localePath(lang, "/garden/"), text: t("garden.all") as string }}
-	eyebrow={`${t(`status.${status}`)} · ${t("note.planted")} ${localeDateString(created, lang)}`}
+	back={back}
 	headings={headings}
 	recordUri={ATPROTO_ON ? documentUri(note) : undefined}
 >
+	<div slot="figure" class="figure"><Plant note={note} /></div>
+
 	<Fragment slot="meta">
-		<div>
-			<dt class="eyebrow">{t("garden.filterStatus")}</dt>
-			<dd class="pills"><StatusBadge status={status} link /></dd>
-		</div>
-		<div>
-			<dt class="eyebrow">{t("note.planted")}</dt>
-			<dd><time datetime={iso(created)}>{localeDateString(created, lang)}</time></dd>
-		</div>
+		<dt>{t("garden.filterStatus")}</dt>
+		<dd><a class="link" href={localePath(lang, `/garden/status/${status}`)}>{t(`status.${status}`)}</a></dd>
+		<dt>{t("note.planted")}</dt>
+		<dd><time datetime={iso(created)}>{localeDateString(created, lang)}</time></dd>
 		{updated && (
-			<div>
-				<dt class="eyebrow">{t("note.tended")}</dt>
+			<Fragment>
+				<dt>{t("note.tended")}</dt>
 				<dd><time datetime={iso(updated)}>{localeDateString(updated, lang)}</time></dd>
-			</div>
+			</Fragment>
 		)}
 		{author && (
-			<div>
-				<dt class="eyebrow">{t("note.author")}</dt>
+			<Fragment>
+				<dt>{t("note.author")}</dt>
 				<dd>{author}</dd>
-			</div>
+			</Fragment>
 		)}
 		{tags.length > 0 && (
-			<div>
-				<dt class="eyebrow">{t("garden.filterTags")}</dt>
-				<dd class="pills">
-					{tags.map((tag) => <Tag label={tag} href={localePath(lang, `/garden/tags/${tag}`)} />)}
-				</dd>
-			</div>
+			<Fragment>
+				<dt>{t("garden.filterTags")}</dt>
+				<dd><TagList tags={tags.map((tag) => ({ label: tag, href: localePath(lang, `/garden/tags/${tag}`) }))} /></dd>
+			</Fragment>
 		)}
 	</Fragment>
 
 	<slot />
 
 	<Fragment slot="appendix">
-		<NoteLinks title={t("note.relatedNotes") as string} notes={relatedNotes} />
-		<NoteLinks title={t("note.linkedFrom") as string} notes={backlinks} />
 		{ATPROTO_ON && blueskyPost && (
 			<BlueskyReplies url={blueskyPost} uri={blueskyPostUri(blueskyPost)} />
 		)}
 	</Fragment>
+
+	{neighbours.length > 0 && (
+		<Fragment slot="after">
+			<section class="neighbours" aria-labelledby="neighbours">
+				<SectionHead id="neighbours" title={t("note.relatedNotes") as string} href={back.href} linkText={back.text} />
+			</section>
+			<GardenBed notes={[note, ...neighbours]} lang={lang} current={slugFromNoteId(note.id)} label={t("note.relatedNotes") as string} />
+		</Fragment>
+	)}
 </Longform>
+
+<style>
+	.figure {
+		width: 8rem;
+	}
+
+	.neighbours {
+		padding-top: 6rem;
+	}
+
+	@media (min-width: 1000px) {
+		.figure {
+			width: 13rem;
+			margin-right: 2.5rem;
+		}
+
+		.neighbours {
+			padding-top: 8rem;
+		}
+	}
+</style>

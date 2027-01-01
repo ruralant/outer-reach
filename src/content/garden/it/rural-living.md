@@ -3,6 +3,7 @@ title: "Vita rurale"
 description: "Scegliere di vivere lontano dal centro: cosa ci guadagni, quanto costa e a chi può andare bene."
 tags: ["stile di vita", "luogo", "sostenibilità"]
 status: "growing"
+plant: "barley"
 created: 2025-06-14
 author: "Outer Reach"
 draft: false

@@ -3,6 +3,7 @@ title: "Sistema adattivo complesso"
 description: "Qualcosa fatto di interazioni più che di parti, che continua a cambiare in risposta a ciò che gli succede. Puoi prendertene cura, ma non aggiustarlo."
 tags: ["sistemi", "ecologia", "sostenibilità"]
 status: "seed"
+plant: "fern"
 created: 2026-12-09
 author: "Outer Reach"
 draft: false

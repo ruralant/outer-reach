@@ -2,42 +2,47 @@
 
 /* fonts */
 
+/* The feeds, for anyone who opens one in a browser. The colours are copies of those in global.css */
 rss {
-  --paper: #f7f6f2;
-  --surface: #efede7;
-  --ink: #1c1b18;
-  --ink-soft: #45433d;
-  --muted: #6d6a62;
-  --line: #e3e0d8;
-  --accent: #34507f;
-  --serif: "Instrument Serif", Georgia, serif;
-  --sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --sky: #bfdde5;
+  --paper: #f1f6f4;
+  --ink: #14332c;
+  --ink-soft: #2f4c45;
+  --muted: #48615b;
+  --horizon: #14332c;
+  --accent: #a81c4c;
+  --sun: #f2b233;
+  --title: "Grenze", Georgia, serif;
+  --text: "Rosario", ui-sans-serif, system-ui, sans-serif;
 
   display: block;
   min-height: 100vh;
   padding: 4rem 1.25rem 6rem;
-  background: var(--paper);
+  overflow-x: clip;
+  background: linear-gradient(var(--sky), var(--paper) 44rem) var(--paper);
   color: var(--ink);
-  font: 400 1rem/1.6 var(--sans);
+  font: 400 100%/1.55 var(--text);
   -webkit-font-smoothing: antialiased;
 }
 
 @media (prefers-color-scheme: dark) {
   rss {
-    --paper: #121211;
-    --surface: #1b1b19;
-    --ink: #edebe5;
-    --ink-soft: #bdbab1;
-    --muted: #8f8c84;
-    --line: #282825;
-    --accent: #6685b8;
+    --sky: #0a1430;
+    --paper: #131d38;
+    --ink: #e8eef6;
+    --ink-soft: #c3cfdf;
+    --muted: #93a4be;
+    --horizon: #8296bd;
+    --accent: #ffc766;
+    --sun: #ffcf70;
   }
 }
 
 channel {
   display: block;
-  max-width: 42rem;
+  max-width: 68rem;
   margin-inline: auto;
+  font-size: 1.0625rem;
 }
 
 channel > *,
@@ -45,76 +50,60 @@ item > * {
   display: none;
 }
 
-channel::before {
-  content: "RSS";
+channel > title,
+item > title {
   display: block;
-  font: 400 1.1875rem/1.2 var(--serif);
-  color: var(--muted);
+  font-family: var(--title);
+  font-weight: 600;
+  text-wrap: balance;
 }
 
 channel > title {
-  display: block;
-  margin-top: 0.75rem;
-  font: 400 3.5rem/1 var(--serif);
-  letter-spacing: -0.01em;
+  font-size: clamp(2.75rem, 2.05rem + 3vw, 4.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.012em;
 }
 
 channel > description {
   display: block;
-  margin-top: 1.25rem;
   max-width: 34rem;
-  font-size: 1.125rem;
-  color: var(--ink-soft);
-}
-
-channel > item {
-  display: flex;
-  flex-direction: column;
-  padding-block: 1.5rem;
-  border-top: 1px solid var(--line);
-}
-
-channel > item:first-of-type {
-  margin-top: 3rem;
-}
-
-item > pubDate {
-  display: block;
-  order: -1;
-  /* Clips "Mon, 15 Dec 2026 00:00:00 GMT" to the day, which CSS can't reformat */
-  width: 16ch;
-  overflow: hidden;
-  white-space: nowrap;
-  font:
-    0.8125rem/1.4 ui-monospace,
-    "SF Mono",
-    Menlo,
-    monospace;
-  color: var(--muted);
-}
-
-item > title {
-  display: block;
-  margin-top: 0.5rem;
-  font: 400 1.75rem/1.15 var(--serif);
-  letter-spacing: 0.015em;
-}
-
-item > description {
-  display: block;
-  margin-top: 0.5rem;
+  margin-top: 1.25rem;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  text-wrap: pretty;
   color: var(--ink-soft);
 }
 
 h|p {
+  position: relative;
   display: block;
-  margin-top: 2rem;
-  padding: 1rem 1.25rem;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: var(--surface);
-  color: var(--ink-soft);
-  font-size: 0.9375rem;
+  max-width: 34rem;
+  margin-top: 1.25rem;
+  padding-bottom: 7rem;
+}
+
+/* The horizon, as wide as the window, with no sky below it and the sun half over it */
+h|p::before,
+h|p::after {
+  content: "";
+  position: absolute;
+}
+
+h|p::before {
+  inset: 100% -100vw auto;
+  z-index: -1;
+  height: 44rem;
+  border-top: 2px solid var(--horizon);
+  background: var(--paper);
+}
+
+h|p::after {
+  bottom: 0;
+  left: 3rem;
+  width: 4rem;
+  height: 2rem;
+  border-radius: 2rem 2rem 0 0;
+  background: var(--sun);
 }
 
 h|p > h|a {
@@ -123,23 +112,43 @@ h|p > h|a {
 
 h|a {
   color: var(--ink);
-  text-decoration: underline 1px color-mix(in oklab, var(--accent) 55%, transparent);
-  text-underline-offset: 0.22em;
+  text-decoration: underline 2px color-mix(in oklab, var(--accent) 45%, transparent);
+  text-underline-offset: 0.2em;
 }
 
 h|a:hover {
   color: var(--accent);
-  text-decoration-color: var(--accent);
+  text-decoration-color: currentColor;
 }
 
+channel > item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  max-width: 40rem;
+  margin-top: 3rem;
+}
+
+item > title,
+item > description {
+  width: 100%;
+}
+
+item > title {
+  font-size: 1.8rem;
+  line-height: 1.12;
+}
+
+item > description,
+item > h|time,
 item > h|a {
   display: block;
-  order: 9;
-  margin-top: 0.75rem;
-  width: fit-content;
-  font-size: 0.9375rem;
 }
 
-item > h|a::after {
-  content: " →" / "";
+item > description {
+  color: var(--ink-soft);
+}
+
+item > h|time {
+  color: var(--muted);
 }

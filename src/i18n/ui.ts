@@ -36,15 +36,14 @@ export const ui = {
 
     // Footer
     "footer.site": "Site",
-    "footer.elsewhere": "Elsewhere",
     "footer.rss": "RSS feed",
     "footer.terms": "Terms",
 
     // Homepage
-    "home.recentPhotos": "Recent photos",
-    "home.eyebrowWriting": "Writing",
+    "home.lede":
+      "Outer Reach is a journey towards a rural and sufficient life at the far edge of society.",
     "home.illustration":
-      "Illustration of a solarpunk house on a floating island: a rammed-earth cottage with solar panels on its roof, a glass dome greenhouse, a wind turbine, fruit trees and cypresses, raised vegetable beds, a beehive and a pond that spills over the edge as a waterfall",
+      "Illustration of a solarpunk house on a floating island: a limewashed cottage with solar panels on its roof, a glass dome greenhouse, a wind turbine, fruit trees and cypresses, raised vegetable beds, a beehive and a pond that spills over the edge as a waterfall",
 
     // Photos
     "photos.title": "Photos",
@@ -58,14 +57,12 @@ export const ui = {
     "exif.aperture": "Aperture",
     "exif.shutter": "Shutter",
     "exif.iso": "ISO",
-    "exif.date": "Taken",
 
     // Garden index
     "garden.title": "Garden",
     "garden.subtitle":
       "A collection of interconnected notes, ideas, and evergreen content. Notes grow over time — from seeds to evergreen.",
     "garden.heading": "Notes that grow over time",
-    "garden.recentNotes": "Recent notes",
     "garden.all": "All notes",
     "garden.filterStatus": "Status",
     "garden.filterTags": "Tags",
@@ -82,18 +79,19 @@ export const ui = {
     "blog.all": "All posts",
     "blog.published": "Published",
     "blog.updated": "Updated",
+    "blog.sun": "Sun",
+    "blog.daylight": "{hours} hours of daylight",
     "blog.noPosts": "No posts yet.",
     "blog.post": "post",
     "blog.posts": "posts",
     "blog.tagsSubtitle": "Browse blog posts by topic",
-    "blog.recentPosts": "Recent posts",
 
     // Note meta
     "note.author": "Author",
     "note.planted": "Planted",
+    "note.plantedOn": "planted {date}",
     "note.tended": "Tended",
     "note.contents": "Contents",
-    "note.linkedFrom": "Linked from",
     "note.relatedNotes": "Related notes",
     "note.note": "note",
     "note.notes": "notes",
@@ -101,7 +99,6 @@ export const ui = {
     // Tags page
     "tags.title": "Tags",
     "tags.subtitle": "Browse notes by topic",
-    "tags.tag": "Tag",
     "tags.all": "All tags",
 
     // Status labels
@@ -152,14 +149,15 @@ export const ui = {
     "now.description": "What I’m working on, reading and thinking about at the moment.",
     "now.lastUpdated": "Last updated",
 
+    // Manifesto page
+    "manifesto.title": "The Outer\u00a0Reach manifesto",
+
     // 404 page, which shows both languages
-    "notFound.eyebrow": "Error 404",
     "notFound.title": "Off the map",
     "notFound.text": "There is no page at this address. It may have moved, or the link may be wrong.",
     "notFound.links": "Try one of these instead",
 
     // Terms page
-    "terms.eyebrow": "Legal",
     "terms.title": "Terms and Conditions",
     "terms.description":
       "The terms and conditions that govern access to outerreach.life, including the Search Only Terms Contract and its Access Fee.",
@@ -189,15 +187,14 @@ export const ui = {
 
     // Footer
     "footer.site": "Sito",
-    "footer.elsewhere": "Altrove",
     "footer.rss": "Feed RSS",
     "footer.terms": "Termini",
 
     // Homepage
-    "home.recentPhotos": "Foto recenti",
-    "home.eyebrowWriting": "Scritti",
+    "home.lede":
+      "Outer Reach è un viaggio verso una vita rurale e sufficiente, ai margini estremi della società.",
     "home.illustration":
-      "Illustrazione di una casa solarpunk su un'isola sospesa: un cottage in terra cruda con pannelli solari sul tetto, una serra a cupola di vetro, una turbina eolica, alberi da frutto e cipressi, orti rialzati, un alveare e uno stagno che trabocca dal bordo in una cascata",
+      "Illustrazione di una casa solarpunk su un'isola sospesa: un cottage imbiancato a calce con pannelli solari sul tetto, una serra a cupola di vetro, una turbina eolica, alberi da frutto e cipressi, orti rialzati, un alveare e uno stagno che trabocca dal bordo in una cascata",
 
     // Photos
     "photos.title": "Foto",
@@ -211,14 +208,12 @@ export const ui = {
     "exif.aperture": "Apertura",
     "exif.shutter": "Tempo di scatto",
     "exif.iso": "ISO",
-    "exif.date": "Scattata",
 
     // Garden index
     "garden.title": "Giardino",
     "garden.subtitle":
       "Una raccolta di note interconnesse, idee e contenuti sempreverdi. Le note crescono nel tempo — da semi a sempreverdi.",
     "garden.heading": "Note che crescono nel tempo",
-    "garden.recentNotes": "Note recenti",
     "garden.all": "Tutte le note",
     "garden.filterStatus": "Stato",
     "garden.filterTags": "Tag",
@@ -235,18 +230,19 @@ export const ui = {
     "blog.all": "Tutti gli articoli",
     "blog.published": "Pubblicato",
     "blog.updated": "Aggiornato",
+    "blog.sun": "Sole",
+    "blog.daylight": "{hours} ore di luce",
     "blog.noPosts": "Ancora nessun articolo.",
     "blog.post": "articolo",
     "blog.posts": "articoli",
     "blog.tagsSubtitle": "Esplora gli articoli per argomento",
-    "blog.recentPosts": "Articoli recenti",
 
     // Note meta
     "note.author": "Autore",
-    "note.planted": "Piantato",
-    "note.tended": "Curato",
+    "note.planted": "Piantata",
+    "note.plantedOn": "piantata il {date}",
+    "note.tended": "Curata",
     "note.contents": "Indice",
-    "note.linkedFrom": "Collegato da",
     "note.relatedNotes": "Note correlate",
     "note.note": "nota",
     "note.notes": "note",
@@ -254,12 +250,11 @@ export const ui = {
     // Tags page
     "tags.title": "Tag",
     "tags.subtitle": "Esplora le note per argomento",
-    "tags.tag": "Tag",
     "tags.all": "Tutti i tag",
 
     // Status labels
     "status.seed": "Seme",
-    "status.growing": "In Crescita",
+    "status.growing": "In crescita",
     "status.evergreen": "Sempreverde",
     "status.experimental": "Sperimentale",
     "status.seed.description": "Un'idea iniziale, appena piantata",
@@ -307,14 +302,15 @@ export const ui = {
     "now.description": "A cosa sto lavorando, cosa leggo e a cosa penso in questo periodo.",
     "now.lastUpdated": "Ultimo aggiornamento",
 
+    // Manifesto page
+    "manifesto.title": "Il manifesto di Outer\u00a0Reach",
+
     // 404 page, which shows both languages
-    "notFound.eyebrow": "Errore 404",
     "notFound.title": "Fuori dalla mappa",
     "notFound.text": "Non c’è nessuna pagina a questo indirizzo. Forse è stata spostata, o il link è sbagliato.",
     "notFound.links": "Prova una di queste",
 
     // Terms page
-    "terms.eyebrow": "Note legali",
     "terms.title": "Termini e Condizioni",
     "terms.description":
       "I termini e le condizioni che regolano l’accesso a outerreach.life, incluso il Search Only Terms Contract e la sua Access Fee.",

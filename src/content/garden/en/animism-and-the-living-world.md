@@ -3,6 +3,7 @@ title: "Animism and the Living World"
 description: "Animist traditions see the world as alive. What that means, and what it could change in how the rest of us treat it."
 tags: ["philosophy", "sustainability", "ecology"]
 status: "seed"
+plant: "mushroom"
 created: 2026-04-09
 author: "Outer Reach"
 draft: false

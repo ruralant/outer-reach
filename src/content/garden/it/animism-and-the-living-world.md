@@ -3,6 +3,7 @@ title: "Animismo e il mondo vivente"
 description: "Per le tradizioni animiste il mondo è vivo. Cosa significa, e cosa potrebbe cambiare nel modo in cui lo trattiamo noi."
 tags: ["filosofia", "sostenibilità", "ecologia"]
 status: "seed"
+plant: "mushroom"
 created: 2026-04-09
 author: "Outer Reach"
 draft: false

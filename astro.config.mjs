@@ -25,41 +25,45 @@ export default defineConfig({
     // redirect that collided with the real pages/it/index.astro and emitted
     // empty routes for the (shared, unprefixed) /photos pages.
   },
-  // Same type as antoniorossi.net: Instrument Serif for titles, Geist for text. The files are
-  // the portfolio's latin subsets, vendored. The italic is Basic Latin only (no à/è/ì/ò/ù), so
-  // keep it to short English accents such as the homepage title.
+  // Grenze (German for "border") for titles, Rosario for text. Both are latin subsets with every
+  // Western European accent; src/assets/fonts/README.md says how they were cut.
   fonts: [
     {
       provider: fontProviders.local(),
-      name: "Instrument Serif",
-      cssVariable: "--font-serif",
+      name: "Grenze",
+      cssVariable: "--font-title",
       fallbacks: ["Georgia", "serif"],
       options: {
         variants: [
           {
-            weight: "400",
+            weight: "600",
             style: "normal",
-            src: ["./src/assets/fonts/instrument-serif-latin-400-subset.woff2"],
-          },
-          {
-            weight: "400",
-            style: "italic",
-            src: ["./src/assets/fonts/instrument-serif-latin-400-italic-subset.woff2"],
+            src: ["./src/assets/fonts/grenze-latin-600-subset.woff2"],
           },
         ],
       },
     },
     {
       provider: fontProviders.local(),
-      name: "Geist",
-      cssVariable: "--font-sans",
+      name: "Rosario",
+      cssVariable: "--font-text",
       fallbacks: ["ui-sans-serif", "system-ui", "sans-serif"],
       options: {
         variants: [
           {
-            weight: "400 600",
+            weight: "400",
             style: "normal",
-            src: ["./src/assets/fonts/geist-latin-400-600-subset.woff2"],
+            src: ["./src/assets/fonts/rosario-latin-400-subset.woff2"],
+          },
+          {
+            weight: "400",
+            style: "italic",
+            src: ["./src/assets/fonts/rosario-latin-400-italic-subset.woff2"],
+          },
+          {
+            weight: "700",
+            style: "normal",
+            src: ["./src/assets/fonts/rosario-latin-700-subset.woff2"],
           },
         ],
       },

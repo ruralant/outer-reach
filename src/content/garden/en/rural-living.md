@@ -3,6 +3,7 @@ title: "Rural Living"
 description: "On choosing to live away from the centre: what you gain, what it costs, and who it suits."
 tags: ["lifestyle", "place", "sustainability"]
 status: "growing"
+plant: "barley"
 created: 2025-06-14
 author: "Outer Reach"
 draft: false

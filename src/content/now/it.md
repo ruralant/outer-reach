@@ -1,7 +1,3 @@
-# Ora
-
-## Cosa sto facendo in questo momento
-
 ## A cosa sto lavorando
 
 - Migliorare l'isolamento della soffitta per risolvere i punti freddi evidenziati dalla termocamera prestatami dal mio fornitore di energia.

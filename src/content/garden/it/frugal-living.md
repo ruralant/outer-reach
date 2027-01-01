@@ -3,6 +3,7 @@ title: "Vita frugale"
 description: "Spendere meno, aver bisogno di meno e capire quanto è abbastanza."
 tags: ["stile di vita", "sostenibilità", "filosofia"]
 status: "growing"
+plant: "bean"
 created: 2025-06-12
 author: "Outer Reach"
 draft: false

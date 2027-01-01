@@ -1,5 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHeader from "../PageHeader.astro";
+import Daylight from "../Daylight.astro";
 import { useTranslations, localeDateString } from "../../i18n/utils";
 import type { Lang } from "../../i18n/ui";
 import { Content as NowEn } from "../../content/now/en.md";
@@ -18,44 +20,30 @@ const lastUpdated = new Date(Date.UTC(2026, 2, 1));
 ---
 
 <BaseLayout title={`${t("now.title")} — ${t("site.title")}`} description={t("now.description") as string}>
-	<article class="now">
-		<p class="eyebrow">{t("now.lastUpdated")}: {localeDateString(lastUpdated, lang, { month: "long", year: "numeric" })}</p>
-		<div class="prose">
-			<Content />
-		</div>
-	</article>
+	<PageHeader title={t("now.title") as string}>
+		{t("now.description")}
+		<div slot="figure" class="day"><Daylight date={lastUpdated} /></div>
+	</PageHeader>
+
+	<p class="updated">{`${t("now.lastUpdated")}: ${localeDateString(lastUpdated, lang, { month: "long", year: "numeric" })}`}</p>
+	<div class="prose">
+		<Content />
+	</div>
 </BaseLayout>
 
 <style>
-	.now {
-		max-width: 42rem;
+	.day {
+		width: 16rem;
 	}
 
-	/* The markdown opens with "# Now" and a "## …" line under it: style them as the page header */
-	.prose :global(h1:first-child) {
-		margin-top: 1rem;
-		font-family: var(--font-serif);
-		font-size: 3rem;
-		line-height: 1.05;
-		letter-spacing: -0.025em;
-		color: var(--color-ink);
+	.updated {
+		margin-bottom: 2.5rem;
+		color: var(--color-muted);
 	}
 
-	.prose :global(h1:first-child + h2) {
-		margin-top: 1.5rem;
-		margin-bottom: 0;
-		padding-bottom: 2.5rem;
-		border-bottom: 1px solid var(--color-line);
-		font-family: var(--font-sans);
-		font-size: 1.25rem;
-		line-height: 1.625;
-		letter-spacing: 0;
-		color: var(--color-ink-soft);
-	}
-
-	@media (min-width: 600px) {
-		.prose :global(h1:first-child) {
-			font-size: 4rem;
+	@media (min-width: 1000px) {
+		.day {
+			width: 24rem;
 		}
 	}
 </style>

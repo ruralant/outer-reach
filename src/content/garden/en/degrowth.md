@@ -3,6 +3,7 @@ title: "Degrowth"
 description: "What prosperity could look like if we stopped measuring it with GDP, and why producing and consuming less is such a radical idea."
 tags: ["economics", "sustainability", "philosophy"]
 status: "evergreen"
+plant: "apple"
 created: 2025-06-10
 author: "Outer Reach"
 draft: false

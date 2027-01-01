@@ -1,0 +1,36 @@
+---
+import { sunHeight } from "../lib/daylight";
+
+interface Props {
+	date: Date;
+	class?: string;
+}
+
+const { date, class: className } = Astro.props;
+
+// Ten units an hour across, and high enough for the longest day at 1.2 units a degree
+const y = (hour: number) => Math.round(-12 * sunHeight(date, hour)) / 10;
+const hours = Array.from({ length: 49 }, (_, i) => i / 2);
+const path = `M0 90L${hours.map((hour) => `${hour * 10} ${y(hour)}`).join("L")}L240 90Z`;
+---
+
+{/* The night half of the path runs under the horizon, where the view box cuts it off */}
+<svg class:list={["daylight", className]} viewBox="0 -90 240 90" aria-hidden="true">
+	<path d={path} />
+	<circle cx="120" cy={y(12)} r="13" />
+</svg>
+
+<style>
+	.daylight {
+		width: 100%;
+		overflow: hidden;
+	}
+
+	path {
+		fill: var(--color-daylight);
+	}
+
+	circle {
+		fill: var(--color-sun);
+	}
+</style>

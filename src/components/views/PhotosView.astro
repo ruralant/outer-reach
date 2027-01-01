@@ -16,15 +16,9 @@ const photos = await getPhotos({ lite: true });
 ---
 
 <BaseLayout title={`${t("photos.title")} — ${t("site.title")}`} description={t("photos.description") as string}>
-	<PageHeader eyebrow={t("photos.title") as string} title={t("photos.heading") as string}>
-		{t("photos.description")}
+	<PageHeader title={t("photos.heading") as string}>
+		{photos.length === 0 ? t("photos.empty") : t("photos.description")}
 	</PageHeader>
 
-	{photos.length === 0 ? <p class="empty">{t("photos.empty")}</p> : <PhotoGrid photos={photos} lang={lang} />}
+	{photos.length > 0 && <PhotoGrid photos={photos} lang={lang} />}
 </BaseLayout>
-
-<style>
-	.empty {
-		color: var(--color-muted);
-	}
-</style>

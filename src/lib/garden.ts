@@ -43,50 +43,33 @@ function extractWikiLinks(body: string): string[] {
   return Array.from(slugs);
 }
 
-/**
- * Compute backlinks for a given note.
- *
- * Scans all published notes' raw markdown bodies for wiki-links
- * pointing to `currentId`. This is an O(n²) operation but runs
- * only at build time.
- */
-export function getBacklinks(
-  currentId: string,
-  allNotes: GardenNote[],
-): GardenNote[] {
-  const currentSlug = slugFromNoteId(currentId);
-  return allNotes.filter((note) => {
-    if (note.id === currentId) return false;
-    const links = extractWikiLinks(note.body ?? "");
-    return links.includes(currentSlug);
-  });
+/** Oldest first: the order of a garden bed, where new notes come up at the far end */
+export function byAge(a: GardenNote, b: GardenNote) {
+  return a.data.created.valueOf() - b.data.created.valueOf();
 }
 
 /**
- * Find notes that share at least one tag with the current note.
- * Sorted by number of shared tags (descending), then alphabetically.
+ * The notes to show around one note: first those a wiki-link joins it to, in either direction,
+ * then those that share the most tags with it.
  */
-export function getRelatedNotes(
-  currentNote: GardenNote,
-  allNotes: GardenNote[],
-  limit = 5,
-): GardenNote[] {
-  const currentTags = new Set(currentNote.data.tags);
-  if (currentTags.size === 0) return [];
+export function getNeighbours(note: GardenNote, allNotes: GardenNote[], limit = 7): GardenNote[] {
+  const slug = slugFromNoteId(note.id);
+  const links = extractWikiLinks(note.body ?? "");
+  const isLinked = (other: GardenNote) =>
+    links.includes(slugFromNoteId(other.id)) || extractWikiLinks(other.body ?? "").includes(slug);
 
-  const scored = allNotes
-    .filter((note) => note.id !== currentNote.id)
-    .map((note) => {
-      const shared = note.data.tags.filter((t) => currentTags.has(t)).length;
-      return { note, shared };
-    })
-    .filter(({ shared }) => shared > 0)
-    .sort((a, b) => {
-      if (b.shared !== a.shared) return b.shared - a.shared;
-      return a.note.data.title.localeCompare(b.note.data.title);
-    });
-
-  return scored.slice(0, limit).map(({ note }) => note);
+  return allNotes
+    .filter((other) => other.id !== note.id)
+    .map((other) => ({
+      other,
+      linked: Number(isLinked(other)),
+      shared: other.data.tags.filter((tag) => note.data.tags.includes(tag)).length,
+    }))
+    .filter(({ linked, shared }) => linked || shared)
+    .sort((a, b) => b.linked - a.linked || b.shared - a.shared || a.other.data.title.localeCompare(b.other.data.title))
+    .slice(0, limit)
+    .map(({ other }) => other)
+    .sort(byAge);
 }
 
 /**

@@ -3,6 +3,7 @@ title: "Decrescita"
 description: "Che aspetto avrebbe la prosperità se smettessimo di misurarla con il PIL, e perché produrre e consumare meno è un'idea così radicale."
 tags: ["economia", "sostenibilità", "filosofia"]
 status: "evergreen"
+plant: "apple"
 created: 2025-06-10
 author: "Outer Reach"
 draft: false
