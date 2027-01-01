@@ -7,7 +7,7 @@ author: "Outer Reach"
 draft: true
 ---
 
-Nel 2026 è successa una cosa grande: ho estinto il mutuo. Tutto il resto è stato piccolo. Ho installato due serbatoi per l'acqua piovana, ho lavorato su una bici di seconda mano, ho cercato di capire da dove entrasse il freddo in casa e ho letto qualche bel libro.
+Nel 2026 è successa una cosa grande: ho estinto il mutuo. Tutto il resto è stato piccolo. Ho installato due serbatoi per l'acqua piovana, ho rimesso in sesto una bici di seconda mano e ci ho attraversato il paese per 300 chilometri, ho cercato di capire da dove entrasse il freddo in casa e ho letto qualche bel libro.
 
 Mi sono anche convinto sempre di più che il modo in cui viviamo adesso non reggerà. Non so quando si romperà, né se sarà un unico grande evento o una lenta serie di cose che smettono di funzionare. Credo la seconda, e credo che sia già cominciata. Così quest'anno ho provato a fare due cose insieme: godermi una vita normale e imparare a viverla con un po' meno.
 
@@ -55,11 +55,27 @@ Un amico mi ha regalato una bici. C'era da lavorare sul freno posteriore e sul c
 
 Ho anche cominciato a costruire una dispensa con del legno di recupero, per avere un posto dove tenere le conserve fatte in casa e buttare via meno cibo. Fuori ho iniziato la prima fase di un progetto di permacultura per il giardino, con una consociazione di piante lungo il vialetto che porta sul retro.
 
-**[DA COMPLETARE: com'è andata a finire? La bici è su strada, la dispensa è montata, cosa c'è sugli scaffali? Cosa è cresciuto e cosa no?]**
+**[DA COMPLETARE: com'è andata a finire? La dispensa è montata, e cosa c'è sugli scaffali? Cosa è cresciuto e cosa no?]**
 
 Poi c'è stato il riordino. A settembre ho cominciato a tenere una lista delle cose che ho in casa e che non mi servono, per venderle o regalarle. A dicembre ne ho fatta un'altra per gli attrezzi, per vedere quali mi mancano e quali sono consumati. Una lista per avere meno, e una per prendermi cura di quello che resta.
 
 Per i libri mi sono dato la stessa regola: niente libri nuovi finché non ho letto quelli che sono già sullo scaffale.
+
+## Trecento chilometri
+
+Poi ho preso la bici e ci ho attraversato il paese.
+
+Trecento chilometri, su una bici che mi avevano regalato, con borse comprate usate su Vinted. Tutto quello che mi serviva era legato al telaio, e ogni chilo andava portato in cima alla salita successiva con le mie gambe. Impari in fretta di cosa puoi fare a meno.
+
+La strada entrava nei boschi, dove la luce diventa verde, l'aria si fa fresca di colpo e il rumore più forte per chilometri è quello della tua catena. Saliva sulle colline, piano, un giro di pedali dopo l'altro, finché la terra si apriva e non restava altro da fare che mollare i freni e lasciarsi cadere dall'altra parte con il vento nelle orecchie. E attraversava i villaggi, uno dopo l'altro, ognuno con le sue poche case e il suo piccolo silenzio, lì per un momento e poi già alle mie spalle.
+
+Un'auto avrebbe attraversato tutto questo in un pomeriggio, senza vederne niente. In bici il paesaggio ha un odore e una pendenza. Ne senti ogni salita nelle gambe, e la sera la distanza te la sei guadagnata.
+
+Sono partito pensando a un'avventura, e lo è stata. È stata anche la prova migliore, in tutto l'anno, di quello che cerco di dire qui. Un vecchio regalo, qualche borsa usata e un po' di pazienza con la chiave inglese possono portarti dall'altra parte di un paese.
+
+**[DA COMPLETARE: il percorso e i giorni. Da dove sei partito, dove sei arrivato, quando è stato e dove hai dormito?]**
+
+**[DA COMPLETARE: una cosa successa per strada. La pioggia, una svolta sbagliata, uno sconosciuto, la cosa più buona che hai mangiato. È qui che l'avventura diventa tua.]**
 
 ## Fare attenzione
 
@@ -94,4 +110,4 @@ Non voglio una lista lunga. Mi piacerebbe:
 
 Poco prima di Natale il Climate Majority Project ha pubblicato un articolo intitolato ["Majorities are up for consuming less"](https://climatemajorityproject.substack.com/p/majorities-are-up-for-consuming-less) (la maggioranza è pronta a consumare meno). L'ho salvato perché torna su una domanda a cui tengo: come si vive bene con meno?
 
-Non ho una grande risposta. Ho una casa pagata, 500 litri di acqua piovana, una soffitta messa meglio e una bici. È un inizio, e me lo sono goduto.
+Non ho una grande risposta. Ho una casa pagata, 500 litri di acqua piovana, una soffitta messa meglio e una bici che ha attraversato il paese. È un inizio, e me lo sono goduto.

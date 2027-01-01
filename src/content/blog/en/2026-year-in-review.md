@@ -7,7 +7,7 @@ author: "Outer Reach"
 draft: true
 ---
 
-One big thing happened in 2026: I repaid the mortgage. Everything else was small. I installed two water butts, worked on a second-hand bike, tried to find out where the cold was getting into the house, and read some good books.
+One big thing happened in 2026: I repaid the mortgage. Everything else was small. I installed two water butts, fixed up a second-hand bike and rode it 300 kilometres across the country, tried to find out where the cold was getting into the house, and read some good books.
 
 I also became more convinced that the way we live now won't hold. I don't know when it will break, or whether it will be one big event or a slow series of things that stop working. I think it will be the second, and that it has already started. So this year I tried to do two things at once: enjoy an ordinary life, and get a bit better at living it with less.
 
@@ -55,11 +55,27 @@ A friend gave me a bike. It needed work on the rear brake and the gears, so I go
 
 I also started building a pantry out of reclaimed wood, to have somewhere to keep homemade preserves and to throw away less food. Outside, I began the first phase of a permaculture design for the garden, with a plant guild along the path that leads to the back.
 
-**[TO FILL: how did these end up? Is the bike on the road, is the pantry up, what's on its shelves? What grew, and what didn't?]**
+**[TO FILL: how did these end up? Is the pantry up, and what's on its shelves? What grew, and what didn't?]**
 
 Then there was the sorting. In September I started keeping a list of the things in the house that I don't need, so that I could sell them or give them away. In December I made another one for my tools, to see which ones I'm missing and which are worn out. One list for having less, and one for looking after what stays.
 
 I've made the same rule for books: no new ones until I've read the ones already on the shelf.
+
+## Three hundred kilometres
+
+Then I took the bike and rode it across the country.
+
+Three hundred kilometres, on a bike somebody gave me, with bags and panniers I'd bought second-hand on Vinted. Everything I needed was strapped to the frame, and every kilo of it had to be carried up the next hill by my own legs. You soon learn what you can do without.
+
+The road went into forests, where the light turns green and the air is suddenly cool, and the loudest thing for miles is your own chain. It climbed into the hills, slowly, one turn of the pedals after another, until the land opened and there was nothing left to do but let go of the brakes and fall down the other side with the wind in my ears. And it ran through villages, one after another, each with its few houses and its own small silence, there and then gone behind me.
+
+A car would have crossed all of it in an afternoon and seen none of it. On a bike the country has a smell and a slope. You feel every rise of it in your legs, and by evening you've earned the distance.
+
+I set off thinking of it as an adventure, and it was one. It was also the best proof I had all year of what this post is about. An old gift, some used bags and a bit of patience with a spanner can carry you across a country.
+
+**[TO FILL: the route and the days. Where did you start, where did you finish, when was it, and where did you sleep?]**
+
+**[TO FILL: one thing that happened on the road. Rain, a wrong turn, a stranger, the best thing you ate. This is where the adventure becomes yours.]**
 
 ## Paying attention
 
@@ -94,4 +110,4 @@ I don't want a long list. I'd like to:
 
 Just before Christmas the Climate Majority Project published a piece called ["Majorities are up for consuming less"](https://climatemajorityproject.substack.com/p/majorities-are-up-for-consuming-less). I saved it because it goes back to a question I care about: how do we live well with less?
 
-I don't have a big answer. I have a house that's paid for, 500 litres of rainwater, a better attic and a bike. It's a start, and I've enjoyed it.
+I don't have a big answer. I have a house that's paid for, 500 litres of rainwater, a better attic and a bike that has crossed the country. It's a start, and I've enjoyed it.
