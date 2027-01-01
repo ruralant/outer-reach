@@ -1,19 +1,31 @@
 ---
 title: "2026, a Year of Small Things"
-description: "Two water butts, a bike from a friend, a battery and a lot of reading. What I did this year to enjoy life more and depend on less."
+description: "I repaid the mortgage, and then there were two water butts, a bike from a friend and a lot of reading. What I did this year to enjoy life more and depend on less."
 tags: ["reflections", "yearly", "resilience"]
 published: 2027-01-01
 author: "Outer Reach"
 draft: true
 ---
 
-Nothing very big happened here in 2026. I installed two water butts, worked on a second-hand bike, tried to find out where the cold was getting into the house, and read some good books.
+One big thing happened in 2026: I repaid the mortgage. Everything else was small. I installed two water butts, worked on a second-hand bike, tried to find out where the cold was getting into the house, and read some good books.
 
 I also became more convinced that the way we live now won't hold. I don't know when it will break, or whether it will be one big event or a slow series of things that stop working. I think it will be the second, and that it has already started. So this year I tried to do two things at once: enjoy an ordinary life, and get a bit better at living it with less.
 
 Most of the time they turned out to be the same thing.
 
 **[TO FILL: one small moment from 2026 that you still think about. A meal, a walk, a morning in the garden. Two or three sentences, as plain as possible.]**
+
+## The mortgage
+
+Repaying the mortgage is my biggest achievement of the year. From the outside nothing changed. It's the same house, with the same cold spots and the same slab of concrete in the back garden. But it's the cornerstone for everything else in this post.
+
+A mortgage is a promise that the next years will look more or less like the last ones: the same income, every month, for a very long time. I don't believe in that promise any more, so I didn't want the roof over my head to depend on it.
+
+Financial resilience sounds like something from a bank leaflet. For me it's simple. If things get harder, I need less money to stay where I am, and I can face what's coming with more confidence. It also makes the small jobs feel different. Every hour I put into this house and this garden now goes into something that's paid for.
+
+**[TO FILL: how did it happen, and how long did it take? What did you give up to get there, and was it worth it? Share only what you're happy to have in public.]**
+
+**[TO FILL: the day it was done. Where were you, and how did you feel? Did you celebrate?]**
 
 ## Water
 
@@ -67,7 +79,7 @@ I don't mean a film. I mean [[imperial-core|a way of living]] that takes more th
 
 In December I learned a term that helped me with this: [[complex-adaptive-system|complex adaptive system]]. Systems like that can absorb pressure for a long time and then change quite suddenly. You can't fix them like an engine. You can keep in mind where you'd like to get to, try small things, and do more of what helps.
 
-That's how I see resilience now. I'm not building a bunker. I don't think anyone gets through this alone with a full cupboard, and I wouldn't want to. Being able to store some water, keep a room warm and mend what breaks means I'll need a bit less help, and have a bit more to offer the people around me.
+That's how I see resilience now. I'm not building a bunker. I don't think anyone gets through this alone with a full cupboard, and I wouldn't want to. Having no mortgage, being able to store some water and mending what breaks means I'll need a bit less help, and have a bit more to offer the people around me.
 
 **[TO FILL: Who are the people around you? Is there a neighbour, a group or a place that made you feel less alone with this in 2026?]**
 
@@ -82,4 +94,4 @@ I don't want a long list. I'd like to:
 
 Just before Christmas the Climate Majority Project published a piece called ["Majorities are up for consuming less"](https://climatemajorityproject.substack.com/p/majorities-are-up-for-consuming-less). I saved it because it goes back to a question I care about: how do we live well with less?
 
-I don't have a big answer. I have 500 litres of rainwater, a better attic and a bike. It's a start, and I've enjoyed it.
+I don't have a big answer. I have a house that's paid for, 500 litres of rainwater, a better attic and a bike. It's a start, and I've enjoyed it.

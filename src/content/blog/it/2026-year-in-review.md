@@ -1,19 +1,31 @@
 ---
 title: "2026, un anno di piccole cose"
-description: "Due serbatoi per la pioggia, la bici di un amico, una batteria e tante letture. Cosa ho fatto quest'anno per godermi di più la vita e dipendere da meno cose."
+description: "Ho estinto il mutuo, e poi due serbatoi per la pioggia, la bici di un amico e tante letture. Cosa ho fatto quest'anno per godermi di più la vita e dipendere da meno cose."
 tags: ["reflections", "yearly", "resilience"]
 published: 2027-01-01
 author: "Outer Reach"
 draft: true
 ---
 
-Nel 2026 qui non è successo niente di davvero grande. Ho installato due serbatoi per l'acqua piovana, ho lavorato su una bici di seconda mano, ho cercato di capire da dove entrasse il freddo in casa e ho letto qualche bel libro.
+Nel 2026 è successa una cosa grande: ho estinto il mutuo. Tutto il resto è stato piccolo. Ho installato due serbatoi per l'acqua piovana, ho lavorato su una bici di seconda mano, ho cercato di capire da dove entrasse il freddo in casa e ho letto qualche bel libro.
 
 Mi sono anche convinto sempre di più che il modo in cui viviamo adesso non reggerà. Non so quando si romperà, né se sarà un unico grande evento o una lenta serie di cose che smettono di funzionare. Credo la seconda, e credo che sia già cominciata. Così quest'anno ho provato a fare due cose insieme: godermi una vita normale e imparare a viverla con un po' meno.
 
 Il più delle volte si sono rivelate la stessa cosa.
 
 **[DA COMPLETARE: un piccolo momento del 2026 a cui pensi ancora. Un pasto, una passeggiata, una mattina in giardino. Due o tre frasi, il più semplici possibile.]**
+
+## Il mutuo
+
+Aver estinto il mutuo è il mio traguardo più importante dell'anno. Da fuori non è cambiato niente. La casa è la stessa, con gli stessi punti freddi e la stessa lastra di cemento nel giardino sul retro. Ma è la pietra angolare di tutto il resto di questo articolo.
+
+Un mutuo è una promessa: che i prossimi anni somiglieranno più o meno a quelli passati, con lo stesso reddito, ogni mese, per moltissimo tempo. Io a quella promessa non credo più, quindi non volevo che il tetto sopra la mia testa dipendesse da lei.
+
+"Resilienza finanziaria" sembra un'espressione da opuscolo della banca. Per me è semplice. Se le cose si fanno più difficili, mi servono meno soldi per restare dove sono, e posso affrontare quello che arriva con più fiducia. Cambia anche il modo in cui vedo i piccoli lavori. Ogni ora che dedico a questa casa e a questo giardino adesso va in qualcosa che è già pagato.
+
+**[DA COMPLETARE: com'è successo, e quanto tempo ci è voluto? A cosa hai rinunciato per arrivarci, e ne è valsa la pena? Racconta solo quello che ti va di rendere pubblico.]**
+
+**[DA COMPLETARE: il giorno in cui è finita. Dov'eri, e come ti sei sentito? Hai festeggiato?]**
 
 ## Acqua
 
@@ -67,7 +79,7 @@ Non intendo un film. Intendo [[imperial-core|un modo di vivere]] che prende più
 
 A dicembre ho imparato un termine che mi ha aiutato a ragionarci: [[complex-adaptive-system|sistema adattivo complesso]]. Sistemi così possono assorbire pressione a lungo e poi cambiare all'improvviso. Non puoi aggiustarli come un motore. Puoi tenere a mente dove vorresti arrivare, provare piccole cose e fare di più di quello che aiuta.
 
-È così che vedo la resilienza adesso. Non sto costruendo un bunker. Non credo che qualcuno possa superare tutto questo da solo con la dispensa piena, e non lo vorrei nemmeno. Saper conservare un po' d'acqua, tenere calda una stanza e riparare quello che si rompe vuol dire che avrò bisogno di un po' meno aiuto, e che avrò qualcosa in più da offrire a chi mi sta intorno.
+È così che vedo la resilienza adesso. Non sto costruendo un bunker. Non credo che qualcuno possa superare tutto questo da solo con la dispensa piena, e non lo vorrei nemmeno. Non avere più un mutuo, saper conservare un po' d'acqua e riparare quello che si rompe vuol dire che avrò bisogno di un po' meno aiuto, e che avrò qualcosa in più da offrire a chi mi sta intorno.
 
 **[DA COMPLETARE: Chi sono le persone intorno a te? C'è un vicino, un gruppo o un posto che nel 2026 ti ha fatto sentire meno solo in tutto questo?]**
 
@@ -82,4 +94,4 @@ Non voglio una lista lunga. Mi piacerebbe:
 
 Poco prima di Natale il Climate Majority Project ha pubblicato un articolo intitolato ["Majorities are up for consuming less"](https://climatemajorityproject.substack.com/p/majorities-are-up-for-consuming-less) (la maggioranza è pronta a consumare meno). L'ho salvato perché torna su una domanda a cui tengo: come si vive bene con meno?
 
-Non ho una grande risposta. Ho 500 litri di acqua piovana, una soffitta messa meglio e una bici. È un inizio, e me lo sono goduto.
+Non ho una grande risposta. Ho una casa pagata, 500 litri di acqua piovana, una soffitta messa meglio e una bici. È un inizio, e me lo sono goduto.
