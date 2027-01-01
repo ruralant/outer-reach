@@ -1,0 +1,85 @@
+---
+title: "2026, un anno di piccole cose"
+description: "Due serbatoi per la pioggia, la bici di un amico, una batteria e tante letture. Cosa ho fatto quest'anno per godermi di più la vita e dipendere da meno cose."
+tags: ["reflections", "yearly", "resilience"]
+published: 2027-01-01
+author: "Outer Reach"
+draft: true
+---
+
+Nel 2026 qui non è successo niente di davvero grande. Ho installato due serbatoi per l'acqua piovana, ho lavorato su una bici di seconda mano, ho cercato di capire da dove entrasse il freddo in casa e ho letto qualche bel libro.
+
+Mi sono anche convinto sempre di più che il modo in cui viviamo adesso non reggerà. Non so quando si romperà, né se sarà un unico grande evento o una lenta serie di cose che smettono di funzionare. Credo la seconda, e credo che sia già cominciata. Così quest'anno ho provato a fare due cose insieme: godermi una vita normale e imparare a viverla con un po' meno.
+
+Il più delle volte si sono rivelate la stessa cosa.
+
+**[DA COMPLETARE: un piccolo momento del 2026 a cui pensi ancora. Un pasto, una passeggiata, una mattina in giardino. Due o tre frasi, il più semplici possibile.]**
+
+## Acqua
+
+A giugno ho letto di Charlecote Park sulla rivista del National Trust. È una dimora Tudor nel Warwickshire, in Inghilterra, sul fiume Avon. Nel gennaio 2024 il fiume è uscito dagli argini e l'ha allagata. Nel marzo 2025 la sorgente da cui prendevano l'acqua si è prosciugata, per la prima volta in cento anni.
+
+Troppa acqua e poi niente, nello stesso posto e a poco più di un anno di distanza. Da allora ci ho pensato spesso.
+
+Per l'Avon non posso fare niente, ma per il mio tetto sì. Quel mese ho messo due serbatoi per la pioggia, 500 litri in tutto. Era il lavoro più facile della lista. È ancora un piacere riempire l'annaffiatoio con la pioggia che sarebbe finita nello scarico.
+
+Il lavoro più difficile è il giardino sul retro, che il proprietario precedente ha coperto con un'enorme lastra di cemento. Voglio romperla e lasciare che la terra torni a bere. L'avevo messo in programma per quest'inverno.
+
+**[DA COMPLETARE: hai cominciato con la lastra? Se no, dillo. La pioggia ti ha fatto vedere dove si raccoglie l'acqua?]**
+
+## Calore ed energia
+
+Quest'anno il mio fornitore di energia mi ha prestato una termocamera. La punti verso un soffitto sotto cui vivi da anni ed eccoli lì, i punti freddi, in blu. Ho passato parte della primavera in soffitta, a lavorare sull'isolamento.
+
+L'isolamento è difficile da mettere in mostra. Nessuno viene a trovarti per ammirarlo. Ma il calore che non perdi è calore che non devi comprare, e sarà vero qualunque cosa succeda ai prezzi o alla rete elettrica.
+
+Il solare va più piano. Le regole urbanistiche non mi permettono di mettere i pannelli sul lato più soleggiato della casa, quindi sto pensando al fotovoltaico da balcone e a un piccolo capanno solare su cui montarlo. A dicembre ho comprato il primo pezzo, una batteria. I pannelli arriveranno più avanti.
+
+**[DA COMPLETARE: cosa vorresti tenere acceso con la batteria durante un blackout? Ti è già stata utile?]**
+
+## Riparare e costruire
+
+Un amico mi ha regalato una bici. C'era da lavorare sul freno posteriore e sul cambio, quindi l'ho conosciuta sporcandomi le mani, che è il modo migliore per conoscere una bici.
+
+Ho anche cominciato a costruire una dispensa con del legno di recupero, per avere un posto dove tenere le conserve fatte in casa e buttare via meno cibo. Fuori ho iniziato la prima fase di un progetto di permacultura per il giardino, con una consociazione di piante lungo il vialetto che porta sul retro.
+
+**[DA COMPLETARE: com'è andata a finire? La bici è su strada, la dispensa è montata, cosa c'è sugli scaffali? Cosa è cresciuto e cosa no?]**
+
+Poi c'è stato il riordino. A settembre ho cominciato a tenere una lista delle cose che ho in casa e che non mi servono, per venderle o regalarle. A dicembre ne ho fatta un'altra per gli attrezzi, per vedere quali mi mancano e quali sono consumati. Una lista per avere meno, e una per prendermi cura di quello che resta.
+
+Per i libri mi sono dato la stessa regola: niente libri nuovi finché non ho letto quelli che sono già sullo scaffale.
+
+## Fare attenzione
+
+Questa è la parte che faccio più fatica a spiegare accanto alla parola "collasso", e credo che conti quanto l'acqua e la batteria.
+
+Se l'unico motivo per coltivare qualcosa o riparare una bici è la paura, non vai avanti a lungo. Io faccio queste cose perché mi piacciono. Mi piace il rumore della pioggia che entra nel serbatoio. Mi piace essere lento in qualcosa. Se mi sbaglio sul futuro, avrò passato qualche anno bello con un bel giardino.
+
+In primavera stavo leggendo _Why Buddhism Is True_ di Robert Wright. Quello che vorrei imparare a fare meglio è semplicemente essere dove sono.
+
+**[DA COMPLETARE: cosa ti ha lasciato il libro? Quando, nel 2026, sei riuscito a rallentare, e dov'eri?]**
+
+## Cosa intendo per collasso
+
+È una parola pesante, quindi vorrei chiarire come la uso.
+
+Non intendo un film. Intendo [[imperial-core|un modo di vivere]] che prende più di quello che restituisce, e che per andare avanti ha bisogno di energia a buon mercato, di un clima stabile e della terra e del lavoro di qualcun altro. Queste cose stanno finendo, o non sono mai state nostre. Quando verranno a mancare, se ne andrà anche molto di quello che consideriamo normale.
+
+A dicembre ho imparato un termine che mi ha aiutato a ragionarci: [[complex-adaptive-system|sistema adattivo complesso]]. Sistemi così possono assorbire pressione a lungo e poi cambiare all'improvviso. Non puoi aggiustarli come un motore. Puoi tenere a mente dove vorresti arrivare, provare piccole cose e fare di più di quello che aiuta.
+
+È così che vedo la resilienza adesso. Non sto costruendo un bunker. Non credo che qualcuno possa superare tutto questo da solo con la dispensa piena, e non lo vorrei nemmeno. Saper conservare un po' d'acqua, tenere calda una stanza e riparare quello che si rompe vuol dire che avrò bisogno di un po' meno aiuto, e che avrò qualcosa in più da offrire a chi mi sta intorno.
+
+**[DA COMPLETARE: Chi sono le persone intorno a te? C'è un vicino, un gruppo o un posto che nel 2026 ti ha fatto sentire meno solo in tutto questo?]**
+
+## L'anno prossimo
+
+Non voglio una lista lunga. Mi piacerebbe:
+
+- rompere il cemento, o almeno il primo metro quadrato
+- mettere un po' di sole in quella batteria
+- finire i libri sullo scaffale
+- **[DA COMPLETARE: una cosa da fare insieme ad altre persone]**
+
+Poco prima di Natale il Climate Majority Project ha pubblicato un articolo intitolato ["Majorities are up for consuming less"](https://climatemajorityproject.substack.com/p/majorities-are-up-for-consuming-less) (la maggioranza è pronta a consumare meno). L'ho salvato perché torna su una domanda a cui tengo: come si vive bene con meno?
+
+Non ho una grande risposta. Ho 500 litri di acqua piovana, una soffitta messa meglio e una bici. È un inizio, e me lo sono goduto.
