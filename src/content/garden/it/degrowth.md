@@ -1,6 +1,6 @@
 ---
 title: "Decrescita"
-description: "Ripensare la prosperità oltre il PIL — perché produrre e consumare meno potrebbe essere l'atto più radicale del nostro tempo."
+description: "Che aspetto avrebbe la prosperità se smettessimo di misurarla con il PIL, e perché produrre e consumare meno è un'idea così radicale."
 tags: ["economia", "sostenibilità", "filosofia"]
 status: "evergreen"
 created: 2025-06-10
@@ -8,45 +8,47 @@ author: "Outer Reach"
 draft: false
 ---
 
-## La Trappola della Crescita
+## La trappola della crescita
 
-Le economie moderne sono costruite su un unico presupposto: che la crescita sia sempre positiva. Il PIL deve salire. I mercati devono espandersi. Il consumo deve aumentare. Ma su un pianeta finito, la crescita infinita non è solo irrealistica — è una forma di lenta autodistruzione.
+Le economie moderne si reggono su un solo presupposto: la crescita è sempre un bene. Il PIL deve salire, i mercati devono espandersi e tutti dobbiamo continuare a comprare di più. Il problema è che viviamo su un pianeta finito, e un'economia che deve crescere per sempre finisce per distruggere ciò da cui dipende.
 
-La decrescita è il ridimensionamento deliberato e democratico della produzione e del consumo per riportare l'economia entro i limiti ecologici. Non è recessione. La recessione è la crescita che fallisce. La decrescita è scegliere, collettivamente, di misurare la prosperità in modo diverso.
+Decrescita vuol dire ridurre la produzione e i consumi in modo deliberato e democratico, fino a riportare l'economia entro i limiti ecologici. Spesso la si confonde con la recessione, ma la recessione è quello che succede quando un'economia della crescita si inceppa. La decrescita è una cosa che sceglieremmo insieme, e con lei un modo diverso di misurare come stiamo.
 
-## Cosa Significa Realmente Decrescita
+## Cosa significa davvero
 
-La decrescita non significa povertà. Significa sufficienza. Significa chiedersi: _Quanto è abbastanza?_
+Decrescita non vuol dire povertà. La parola che ci si avvicina di più è sufficienza, e la domanda che c'è dietro è _quanto è abbastanza?_
 
-> "Qualsiasi sciocco intelligente può rendere le cose più grandi, più complesse e più violente. Ci vuole un tocco di genialità — e molto coraggio — per muoversi nella direzione opposta." — E.F. Schumacher
+> "Qualsiasi sciocco intelligente può rendere le cose più grandi, più complesse e più violente. Ci vuole un tocco di genialità, e molto coraggio, per muoversi nella direzione opposta."
+>
+> E.F. Schumacher
 
-Le idee centrali:
+Le idee centrali sono queste:
 
-- **Ridurre il flusso** — meno estrazione, meno rifiuti, impronte materiali più piccole
-- **Redistribuire la ricchezza** — condividere ciò che esiste in modo più equo piuttosto che far crescere la torta all'infinito
-- **Ridefinire il valore** — il lavoro di cura, la comunità, la salute ecologica, il tempo libero — contano più dei guadagni trimestrali
-- **Rilocalizzare** — catene di approvvigionamento più corte, sistemi alimentari regionali, energia su scala comunitaria
+- **Ridurre il flusso.** Estrarre meno, sprecare meno e usare meno materiali in generale.
+- **Redistribuire la ricchezza.** Dividere in modo più equo quello che c'è già, invece di aspettare che la torta diventi più grande.
+- **Ridefinire il valore.** Il lavoro di cura, la comunità, gli ecosistemi in salute e il tempo libero contano più degli utili trimestrali.
+- **Rilocalizzare.** Filiere più corte, cibo della zona ed energia prodotta a livello di comunità.
 
-## Decrescita e Vita Quotidiana
+## Decrescita e vita quotidiana
 
-In pratica, la decrescita si sovrappone molto alla [[frugal-living|vita frugale]]. Quando ripari invece di sostituire, cucini invece di ordinare, cammini invece di guidare — stai già praticando la decrescita a livello individuale. La differenza è che la decrescita insiste che queste non dovrebbero essere solo scelte personali. Devono essere strutturali.
+Nella vita di tutti i giorni la decrescita somiglia molto alla [[frugal-living|vita frugale]]. Se ripari le cose, cucini a casa e vai a piedi quando potresti prendere l'auto, la stai già praticando in piccolo. La decrescita però va oltre, e dice che non si può lasciare tutto alle scelte personali. Deve cambiare anche il modo in cui è organizzata l'economia.
 
-C'è anche una connessione profonda con la [[rural-living|vita rurale]]. Le comunità rurali, in particolare quelle che mantengono tradizioni agricole, spesso incarnano i principi della decrescita senza chiamarli così. Scala più piccola. Ritmo più lento. Cicli di retroazione più stretti tra azione e conseguenza.
+Ha molto in comune anche con la [[rural-living|vita rurale]]. Tante comunità rurali, soprattutto quelle che hanno conservato le tradizioni agricole, vivono così da molto tempo senza averle mai dato un nome. Lì la vita è più piccola e più lenta, e le conseguenze di quello che fai si vedono molto prima.
 
-## La Connessione Solarpunk
+## Il legame con il solarpunk
 
-Dove la decrescita descrive _cosa smettere di fare_, il [[solarpunk]] immagina _cosa costruire al suo posto_. Un mondo solarpunk funziona con energia rinnovabile, valorizza l'artigianato e la riparazione, e progetta città attorno alle persone piuttosto che alle auto. La decrescita prepara il terreno; il solarpunk pianta il giardino.
+La decrescita parla soprattutto di _cosa smettere di fare_. Il [[solarpunk]] parla di _cosa costruire al suo posto_: un mondo che va avanti a energia rinnovabile, dà valore all'artigianato e alla riparazione, e progetta le città intorno alle persone e non alle auto.
 
-I due movimenti hanno bisogno l'uno dell'altro. Senza la critica della decrescita, il solarpunk rischia di diventare capitalismo verde — lo stesso sistema estrattivo con pannelli solari sopra. Senza l'immaginazione del solarpunk, la decrescita rischia di essere percepita come austerità, sacrificio, un ritorno al passato.
+Secondo me hanno bisogno l'uno dell'altra. Senza la critica della decrescita, il solarpunk può diventare facilmente capitalismo verde, cioè lo stesso sistema estrattivo con i pannelli solari sopra. E senza l'immaginazione del solarpunk, la decrescita alla maggior parte della gente suona come austerità e ritorno al passato.
 
-## Obiezioni Comuni
+## Obiezioni comuni
 
-**"Le persone non perderanno il lavoro?"** — I sostenitori della decrescita propongono la condivisione del lavoro, settimane lavorative più corte e un reddito di base universale. L'obiettivo è meno _lavoro_, non meno mezzi di sussistenza.
+**"Ma la gente non perderà il lavoro?"** Chi sostiene la decrescita propone di distribuire il lavoro, accorciare la settimana lavorativa e introdurre un reddito di base universale. L'obiettivo è _lavorare_ meno senza perdere di che vivere.
 
-**"E i paesi in via di sviluppo?"** — La decrescita è rivolta principalmente alle nazioni ricche e ad alto consumo. Il Sud globale ha bisogno di spazio per svilupparsi — il che significa che il Nord globale deve contrarsi.
+**"E i paesi in via di sviluppo?"** La decrescita riguarda soprattutto i paesi ricchi, che consumano molto. Il Sud globale ha bisogno di spazio per svilupparsi, e per questo il Nord globale deve ridursi.
 
-**"Non è irrealistico?"** — Forse. Ma lo era anche abolire la schiavitù, o dare il voto alle donne. La domanda non è se sia facile. La domanda è se sia necessario.
+**"Non è irrealistico?"** Forse. Lo si diceva anche dell'abolizione della schiavitù e del voto alle donne. Io preferisco chiedermi se è necessario, pur sapendo che non sarà facile.
 
 ## Approfondimenti
 
-La decrescita non è più un'idea marginale. Economisti come Jason Hickel, Kate Raworth e Giorgos Kallis l'hanno portata nel discorso accademico mainstream. La conversazione cresce — anche se sostiene che dovremmo ridurci.
+La decrescita non è più un'idea marginale. Economisti come Jason Hickel, Kate Raworth e Giorgos Kallis l'hanno portata nel dibattito accademico. È un po' ironico che un movimento che parla di ridursi continui a crescere.

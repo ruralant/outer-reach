@@ -1,6 +1,6 @@
 ---
 title: "Animism and the Living World"
-description: "On the oldest way of paying attention — how animist traditions reframe our relationship with a world that is not inert, but alive."
+description: "Animist traditions see the world as alive. What that means, and what it could change in how the rest of us treat it."
 tags: ["philosophy", "sustainability", "ecology"]
 status: "seed"
 created: 2026-04-09
@@ -14,51 +14,51 @@ _On the oldest way of paying attention_
 
 ---
 
-There is a moment, familiar to anyone who has spent time alone outdoors, when the boundary between observer and landscape softens. The river is not scenery. The oak is not timber. The rock face is not a problem to be solved. Something shifts — not into mysticism, but into a different quality of attention. The world starts to feel like it is looking back.
+If you've spent time alone outdoors, you may know the moment when the line between you and the landscape gets a bit blurry. You stop seeing the river as scenery, the oak as timber or the rock face as a problem to solve. Nothing mystical has happened. You're just paying attention in a different way, and it starts to feel as if the world is looking back.
 
-This is the threshold of animism. Not as a doctrine, but as a disposition.
+I think that's where animism begins, as an attitude you can recognise before you know anything about the doctrine.
 
 ## What animism is (and isn't)
 
-In the simplest terms, animism is the understanding that the world is populated by persons, only some of whom are human. Animals, plants, rivers, mountains, weather systems, stones — all possess some form of agency, interiority, or relational presence. This is not a metaphor. It is not a charming way of talking about ecology. For animist cultures — which span every inhabited continent and stretch back to the earliest evidence of human symbolic life — it is a straightforward description of reality.
+Put simply, animism is the understanding that the world is full of persons, and only some of them are human. Animals, plants, rivers, mountains, weather and stones all have some kind of agency, inner life or presence in relation to others. Animist cultures exist on every inhabited continent and go back to the earliest evidence of human symbolic life. For them this isn't a metaphor, or a charming way to talk about ecology. They are describing the world as it is.
 
-Western anthropology spent a long time getting this wrong. When Edward Tylor coined the term in 1871, he framed animism as the most "primitive" form of religion — a mistake born of projection, the assumption that Indigenous peoples were simply confused about where consciousness begins and ends. It took over a century for the discipline to reconsider. The anthropologist Irving Hallowell, working with the Ojibwe in the mid-twentieth century, asked an elder whether all stones were alive. The answer — "No, but some are" — upended the Western expectation of a neat categorical boundary between living and inert. The world, it turned out, was more discerning than the theory.
+Western anthropology got this wrong for a long time. When Edward Tylor coined the term in 1871, he presented animism as the most "primitive" form of religion. He saw it as a mistake, and assumed that Indigenous peoples were confused about where consciousness begins and ends. It took the discipline over a century to think again. In the mid-twentieth century the anthropologist Irving Hallowell, who worked with the Ojibwe, asked an elder whether all stones were alive. The elder answered: "No, but some are." Hallowell's question expected a neat line between living things and inert ones, and the answer didn't fit it.
 
-More recently, scholars like Philippe Descola and Eduardo Viveiros de Castro have reframed animism not as a failed science but as an alternative ontology — a fundamentally different way of organising the relationship between self and world. In Descola's framework, animism is one of four basic modes of identification (alongside naturalism, totemism, and analogism). What distinguishes it is the attribution of interiority — something like subjectivity or soul — to non-human beings, while recognising that bodies and forms differ. It is, in a sense, the inverse of the Western naturalist assumption: we tend to grant shared physicality to all beings but reserve interiority for humans. Animism does the opposite.
+More recently, scholars like Philippe Descola and Eduardo Viveiros de Castro have stopped treating animism as failed science. They describe it as an alternative ontology, a fundamentally different way of organising the relationship between self and world. For Descola it's one of four basic ways of identifying with other beings, alongside naturalism, totemism and analogism. Animism gives non-human beings an interior life, something like subjectivity or a soul, while recognising that bodies and forms differ. Western naturalism does the reverse. We accept that all beings are made of the same physical stuff, and keep the inner life for humans.
 
 ## Why this matters now
 
-It would be easy to treat animism as an artefact of pre-modern thought — interesting, even beautiful, but irrelevant to the material crises of the present. That would be a mistake.
+It would be easy to file animism under pre-modern thought: interesting, even beautiful, and no help with the crises we have now. I think that would be a mistake.
 
-The ecological emergency is, at root, a crisis of relation. The dominant economic system treats the living world as a standing reserve of resources — inert matter awaiting extraction. Forests become board-feet of lumber. Rivers become megawatts. Soil becomes a medium for chemical inputs. This is not a failure of information; we know, in extraordinary empirical detail, how living systems function and how they are unravelling. It is a failure of orientation. We know what the world is made of. We have forgotten what it is.
+The ecological emergency is, at root, a crisis of relationship. Our economic system treats the living world as a stock of resources waiting to be extracted. Forests become board-feet of lumber, rivers become megawatts, and soil becomes something to put chemicals in. We can't blame a lack of information for this, because we know in extraordinary detail how living systems work and how they're coming apart. We know what the world is made of, but we've forgotten what it is.
 
-Animism does not offer a technical fix for this — that work belongs to movements like [[degrowth]] and the broader reimagining of an [[ecological-civilisation]]. It offers something prior: a way of attending to the world that makes extraction feel like a violation rather than an operation. When a river is a person — not metaphorically, but relationally — damming it is not an engineering decision. It is a moral one.
+Animism has no technical fix to offer. That work belongs to movements like [[degrowth]] and to the wider effort to imagine an [[ecological-civilisation]]. What it offers comes before all that: a way of looking at the world in which extraction feels like a violation. If you relate to a river as a person, and mean it, then building a dam across it stops being only an engineering decision and becomes a moral one.
 
-This is not as exotic as it sounds. Legal systems are beginning to catch up. The Whanganui River in Aotearoa New Zealand was granted legal personhood in 2017, recognising the Māori understanding of the river as an ancestor. The Ganges and Yamuna in India received similar status the same year. These are not symbolic gestures. They are ontological shifts encoded in law — tentative, imperfect, but real.
+This is less exotic than it sounds, and legal systems are starting to catch up. In 2017 the Whanganui River in Aotearoa New Zealand was granted legal personhood, in recognition of the Māori understanding of the river as an ancestor. The same year an Indian court gave similar status to the Ganges and Yamuna, although the Supreme Court suspended it a few months later. These steps are tentative and imperfect, but they write a different idea of what a river is into law, and I think that makes them more than symbolic.
 
 ## Animism and the new materialisms
 
-Animism's contemporary resonance extends beyond Indigenous rights and environmental law. It has found unexpected allies in Western philosophy itself.
+Animism has also found some unexpected allies inside Western philosophy.
 
-The "new materialisms" — the work of Jane Bennett, Karen Barad, Timothy Morton, and others — have spent the last two decades arguing that matter is not passive. Bennett's concept of "vibrant matter" explicitly draws on animist intuitions: the capacity of things (a dead rat, a bottle cap, a power grid) to exert agency, to act in ways that exceed human intention. This is not a wholesale adoption of Indigenous ontology — and it should not be mistaken for one — but it represents a significant crack in the naturalist consensus. Western thought is slowly, unevenly arriving at conclusions that animist cultures have inhabited for millennia.
+For the last two decades the "new materialists" (Jane Bennett, Karen Barad, Timothy Morton and others) have been arguing that matter isn't passive. Bennett's idea of "vibrant matter" draws openly on animist intuitions. She writes about the capacity of things, such as a dead rat, a bottle cap or a power grid, to act in ways that go beyond what humans intended. This isn't the same as adopting an Indigenous ontology and shouldn't be mistaken for it. Still, it's a significant crack in the naturalist consensus. Slowly and unevenly, Western thought is arriving at conclusions that animist cultures have lived with for millennia.
 
-There is a similar convergence in ecological science. The mycologist Merlin Sheldrake's work on fungal networks, Suzanne Simard's research on forest communication, and the broader field of biosemiotics all point toward a living world far more interconnected, communicative, and — the word is hard to avoid — _intentional_ than the mechanistic model allows. None of this proves animism in a metaphysical sense. But it narrows the gap between what animist peoples have always said and what Western empiricism is now prepared to hear.
+Something similar is happening in ecological science. The mycologist Merlin Sheldrake's work on fungal networks, Suzanne Simard's research on communication in forests, and the wider field of biosemiotics all point to a living world that is far more connected and communicative than the mechanistic model allows. It's hard to avoid the word _intentional_, too. None of this proves animism in a metaphysical sense. It does narrow the gap between what animist peoples have always said and what Western science is now willing to hear.
 
 ## Limits and care
 
-Two cautions are worth noting.
+I have two cautions.
 
-First, animism is not a single thing. The word gathers an enormous diversity of practices, cosmologies, and relational ethics under one umbrella. Ojibwe animism is not the same as Shinto. Neither is identical to the relational ontologies of Andean or Aboriginal Australian peoples. Using the term too loosely risks flattening precisely the specificity that makes these traditions meaningful. What they share is a family resemblance — a conviction that the world is relationally alive — but the details matter, and the details belong to particular peoples and places.
+First, animism isn't one thing. The word covers an enormous range of practices, cosmologies and ethics. Ojibwe animism is not the same as Shinto, and neither is the same as the traditions of Andean or Aboriginal Australian peoples. Use the term too loosely and you flatten exactly what makes each of them meaningful. They do share a family resemblance, a conviction that the world is alive and in relationship with us. But the details matter, and they belong to particular peoples and places.
 
-Second, there is a real risk of appropriation. When animism becomes a lifestyle aesthetic — sage bundles, spirit animals, "connecting with nature" as consumer experience — it is stripped of its cultural context and political weight. Many animist traditions belong to peoples who have been colonised, displaced, and systematically denied the right to practice their own cosmologies. Engaging with animist thought seriously means engaging with that history, not bypassing it.
+Second, there's a real risk of appropriation. When animism becomes a lifestyle aesthetic, with sage bundles, spirit animals and "connecting with nature" sold as an experience, it loses its cultural context and its political weight. Many animist traditions belong to peoples who have been colonised, displaced and systematically denied the right to practise their own cosmologies. If you want to take animist thought seriously, you have to take that history seriously as well.
 
-For those of us shaped by Western naturalism, the more honest path is probably not to adopt animism wholesale but to let it challenge our default assumptions. To notice the moments when the world feels alive and to resist the reflex to explain them away. To take seriously the possibility that attention itself is a form of relationship, and that the quality of our attention shapes what the world can become.
+For those of us shaped by Western naturalism, I suspect the more honest path is to let animism challenge our assumptions, without claiming it as our own. We can notice the moments when the world feels alive and resist the urge to explain them away. We can also take seriously the idea that attention is a form of relationship, and that the way we pay attention has an effect on what the world becomes.
 
 ## Paying attention at the periphery
 
-I think about this often in the small, overlooked encounters of [[rural-living|a life lived at the periphery]]. The fox that crosses the garden at dusk. The self-seeded buddleia splitting the pavement. The particular way a south-facing brick wall holds warmth into the evening. None of these require a metaphysical commitment. They require a willingness to be addressed — to let the world be an interlocutor rather than a backdrop.
+I think about this often in the small encounters of [[rural-living|a life lived at the periphery]]: the fox that crosses the garden at dusk, the self-seeded buddleia splitting the pavement, the way a south-facing brick wall holds its warmth into the evening. You don't need to commit to any metaphysics to enjoy those. You only need to be willing to let the world talk to you, instead of treating it as a backdrop.
 
-This is, perhaps, the most practical thing animism offers to anyone trying to live differently within an extractive system: a reminder that the world is not waiting for us to save it. It is already doing something. The question is whether we are paying enough attention to notice.
+That may be the most practical thing animism offers to anyone trying to live differently inside an extractive system. The world isn't sitting there waiting for us to save it. It's already busy with its own things, and we might notice them if we paid a bit more attention.
 
 ---
 

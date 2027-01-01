@@ -1,6 +1,6 @@
 ---
 title: "Solarpunk"
-description: "Imagining a future that's not dystopia or techno-utopia but something handmade, sun-powered, and stubbornly hopeful."
+description: "Imagining a future that isn't a dystopia or a tech fantasy: handmade, solar-powered and stubbornly hopeful."
 tags: ["futures", "sustainability", "philosophy"]
 status: "seed"
 created: 2025-06-16
@@ -10,55 +10,53 @@ draft: false
 
 ## Against Dystopia
 
-We've been telling ourselves stories about the future for decades, and most of them are dark. Climate collapse. Authoritarian surveillance. Corporate feudalism. Cyberpunk gave us neon-lit misery. Post-apocalyptic fiction gave us rubble and cannibalism. Even our "optimistic" futures tend to involve billionaires fleeing to Mars while the Earth burns.
+Most of the stories we've been telling ourselves about the future for decades are dark: climate collapse, surveillance states, corporations running everything. Cyberpunk gave us misery in neon, and post-apocalyptic fiction gave us rubble and cannibals. Even the supposedly optimistic versions tend to involve billionaires escaping to Mars while the Earth burns.
 
-Solarpunk says: what if we told a different story?
+Solarpunk asks what would happen if we told a different story.
 
-Not a naive one. Not a story where technology magically saves us. But a story where people — ordinary, stubborn, creative people — build something beautiful out of what we have. A future powered by the sun, grown in gardens, repaired instead of replaced, shared instead of hoarded.
+It doesn't have to be a naive one, where technology magically saves us. In solarpunk, ordinary, stubborn, creative people build something beautiful out of what they have. They run it on the sun, grow food in gardens, repair things and share them.
 
 ## The Aesthetic
 
-Solarpunk has a look. You'll know it when you see it: buildings wrapped in greenery, solar panels integrated into architecture like stained glass, community workshops, vertical farms, trains instead of highways, and everywhere the sense that design serves people and ecology rather than profit.
+Solarpunk has a look, and you'll know it when you see it. Buildings are covered in plants and solar panels are worked into the architecture like stained glass. There are community workshops, vertical farms, and trains where the motorways used to be. You get the feeling that someone designed it all for people and ecology, with profit a long way down the list.
 
 > "Solarpunk is a movement in speculative fiction, art, fashion, and activism that seeks to answer and embody the question: what does a sustainable civilization look like, and how can we get there?"
 
-It draws from Art Nouveau's organic curves, from the Bauhaus emphasis on function, from the DIY maker ethos, and from indigenous design philosophies that never separated beauty from utility.
+It borrows the organic curves of Art Nouveau, the Bauhaus focus on function, the DIY attitude of makers, and indigenous design traditions that never separated beauty from usefulness.
 
 ## Core Principles
 
-Solarpunk isn't just aesthetics. It's a set of commitments:
+The look is only part of it. Solarpunk also comes with some commitments:
 
-- **Renewable energy for all.** Solar, wind, geothermal — energy as a commons, not a commodity.
-- **Decentralization.** Power (both electrical and political) distributed to communities. No single point of control or failure.
-- **Repair culture.** Right-to-repair laws, community fix-it clinics, products designed to last and be maintained. The opposite of planned obsolescence.
-- **Biodiversity.** Cities that make room for ecosystems. Rewilded spaces. Food forests. Pollinator gardens. An end to the war on nature — and perhaps the beginning of an [[animism-and-the-living-world|older way of paying attention]] to it.
-- **Social equity.** There's no solarpunk without justice. A beautiful, sustainable society that only works for the privileged isn't solarpunk — it's a gated community with nice landscaping.
+- **Renewable energy for all.** Solar, wind and geothermal, with energy treated as a commons that nobody gets to sell back to us.
+- **Decentralisation.** Power, electrical and political, spread across communities, so there's no single point of control or failure.
+- **Repair culture.** Right-to-repair laws, community repair clinics, and products designed to last and be maintained.
+- **Biodiversity.** Cities that make room for ecosystems, with rewilded spaces, food forests and pollinator gardens. It would mean ending the war on nature, and perhaps going back to an [[animism-and-the-living-world|older way of paying attention]] to it.
+- **Social equity.** There's no solarpunk without justice. If a beautiful, sustainable society only works for the privileged, it's a gated community with nice landscaping.
 
 ## Solarpunk and Degrowth
 
-Solarpunk and [[degrowth]] are natural allies, though they approach the problem from different angles. Degrowth diagnoses the illness: an economic system addicted to growth on a finite planet. Solarpunk prescribes the therapy: build the alternative.
+Solarpunk and [[degrowth]] are natural allies, but they come at the problem from different sides. Degrowth is the diagnosis: an economic system addicted to growth on a finite planet. Solarpunk is more interested in the treatment, which is building the alternative.
 
-But there's a tension. Some solarpunk visions lean heavily on technology — advanced materials, AI-optimized farming, fusion energy. Degrowth tends to be skeptical of techno-fixes. The most honest solarpunk futures sit in the middle: technology in service of sufficiency rather than abundance.
+They don't agree on everything. Some solarpunk visions lean heavily on technology (advanced materials, farming optimised by AI, fusion energy), while degrowth tends to be sceptical of techno-fixes. The solarpunk futures I find most honest are somewhere in the middle, and use technology to give everyone enough rather than to keep producing more.
 
 ## Living Solarpunk Now
 
-You don't need to wait for the revolution. Solarpunk values can be practiced today:
+You don't need to wait for the revolution. There's plenty you can do today:
 
-- **At home:** Solar panels, rain barrels, a garden, a compost bin. [[frugal-living|Frugal living]] principles applied to household design. Every home can be a tiny prototype of the future.
-- **In community:** Tool libraries, community solar projects, seed swaps, skill shares, mutual aid networks.
-- **In work:** Open-source software, cooperative business models, remote work reducing commutes and office energy use.
-- **In place:** Many solarpunk ideas are easier to implement in [[rural-living|rural settings]], where land is available and regulations are lighter. But urban solarpunk is equally vital — transforming rooftops into farms, parking lots into parks, highways into greenways.
+- **At home:** Solar panels, rain barrels, a garden, a compost bin. It's [[frugal-living|frugal living]] applied to the design of a house, and any home can be a small prototype.
+- **In the community:** Tool libraries, community solar projects, seed swaps, skill shares, mutual aid networks.
+- **At work:** Open-source software, cooperatives, and remote work that cuts commuting and office energy use.
+- **Where you live:** A lot of this is easier in [[rural-living|rural settings]], where there's land and fewer regulations. Cities matter just as much, though. Rooftops can become farms, car parks can become parks and motorways can become greenways.
 
 ## The Role of Fiction
 
-Solarpunk started in fiction and art, and that matters. Before you can build a better world, you have to imagine it. The stories we tell shape the futures we consider possible.
+Solarpunk started in fiction and art, and I think that matters. It's hard to build a better world if you've never pictured one, and the stories we hear shape what we believe is possible.
 
-Dystopian fiction has its place — it warns us about what to avoid. But we also need fiction that shows us what to aim for. Not as propaganda, not as promise, but as _invitation_. Here's a world that could work. Here's what Monday morning might look like if we get this right.
+Dystopian fiction is useful because it warns us about what to avoid. We also need some fiction that shows us what to aim for. I don't mean propaganda, or a promise. I think of it as an _invitation_: here's a world that could work, and here's what a Monday morning might look like if we got it right.
 
 ## Why It Matters
 
-We're at a point where people, especially young people, are drowning in dread about the future. Climate anxiety is real. Political pessimism is real. And the standard responses — "technology will save us" or "we're doomed" — aren't helpful.
+A lot of people, especially young people, are drowning in dread about the future. Climate anxiety is real and so is political pessimism. The usual answers are "technology will save us" and "we're doomed", and neither of them helps.
 
-Solarpunk offers a third option: _we can build something better, and the building itself is meaningful, even if we don't get everything right_. It's not optimism. It's something harder and more useful than optimism. It's agency.
-
-The future isn't written. It's planted, tended, and grown.
+Solarpunk gives us a third one: _we can build something better, and the building itself is meaningful, even if we don't get everything right_. You don't have to be an optimist to believe that. You only have to think that what you do still counts, and for me that's more useful than optimism.

@@ -1,6 +1,6 @@
 ---
 title: "Maggio 2026"
-description: "L'orto raggiunge il pieno ritmo, le serate si allungano e una settimana di pioggia mette alla prova il drenaggio — un mese di crescita e terra tra le mani."
+description: "L'orto esplode, piove per cinque giorni di fila e il repair café non è mai stato così pieno."
 tags: ["monthly", "reflections", "community", "gardening"]
 published: 2026-05-14
 author: "Outer Reach"
@@ -9,45 +9,45 @@ draft: false
 
 ## Tutto insieme
 
-Maggio è arrivato senza preavviso. In una settimana le piantine erano ancora esitanti, in quella successiva le aiuole erano sovraffollate, le zucchine superavano tutto il resto e il giro quotidiano dell'orto era diventato una trattativa.
+Una settimana avevo qualche piantina timida. Quella dopo le aiuole erano sovraffollate, le zucchine crescevano più di tutto il resto e il giro quotidiano dell'orto era diventato una trattativa.
 
-Questo è il sopraffacimento che la pianificazione invernale dimentica silenziosamente. Si leggono le buste dei semi a gennaio con ottimismo; a maggio ci si ritrova a diradare le piante al tramonto, chiedendosi se si è esagerato con la lattuga.
+Ogni inverno me ne dimentico. A gennaio leggo le bustine dei semi e sono ottimista. A maggio sono fuori al tramonto a diradare le piante e mi chiedo se ho esagerato con la lattuga.
 
-La risposta, invariabilmente, è sì. Ma i diradamenti hanno fatto una splendida insalata.
+Sì, come sempre. Però con le piantine tolte abbiamo fatto un'ottima insalata.
 
 ## Pioggia e drenaggio
 
-Abbiamo avuto cinque giorni consecutivi di pioggia nella seconda settimana — non insolito per maggio, ma più intenso di quanto prevedesse il meteo. La nuova canaletta sul versante nord ha retto bene, indirizzando l'acqua lontano dalle aiuole e verso il serbatoio di stoccaggio che alimenta l'irrigazione a goccia. L'investimento in quel lavoro di terra lo scorso autunno si è ripagato in una singola settimana piovosa.
+Nella seconda settimana ha piovuto per cinque giorni di fila. A maggio può capitare, ma è stata più forte del previsto. La nuova canaletta sul versante nord ha fatto il suo dovere: ha tenuto l'acqua lontana dalle aiuole e l'ha portata al serbatoio che alimenta l'irrigazione a goccia. Lo scavo dell'autunno scorso era stato un bell'impegno, e si è ripagato in una sola settimana di pioggia.
 
-Un'aiuola rialzata ha mostrato ristagno d'acqua entro il terzo giorno. L'ho segnata per un intervento — la base ha bisogno di un materiale drenante migliore prima delle semine autunnali.
+In un'aiuola rialzata, al terzo giorno, l'acqua ristagnava. Alla base serve un materiale che dreni meglio, quindi l'ho messa nella lista delle cose da sistemare prima delle semine autunnali.
 
 ## I primi raccolti all'aperto
 
-Le fave sono arrivate a metà mese, prima dello scorso anno. Le abbiamo raccolte piccole e dolci, senza quasi sgusciarle. Ravanelli, cipollotti, lattughe — la cucina non dipende più dalla dispensa. Questa transizione, dal conservato al fresco, è una delle piccole cerimonie dell'anno.
+Le fave erano pronte a metà mese, prima dell'anno scorso. Le abbiamo raccolte piccole e dolci, quasi senza togliere la pellicina. Con i ravanelli, i cipollotti e le lattughe, finalmente si cucina con quello che c'è nell'orto e non più con la dispensa. È un momento piccolo, ma ogni anno sembra un po' una cerimonia.
 
-Le prime fragole sono comparse il 22. Le abbiamo mangiate in piedi in giardino, ancora calde di sole.
+Le prime fragole sono spuntate il 22. Le abbiamo mangiate in piedi nell'orto, ancora calde di sole.
 
 ## Attrezzi e repair café
 
-La sessione del repair café di questo mese ha attirato la folla più numerosa finora — diciannove persone. Una scuola locale ha portato quattro studenti che volevano imparare l'elettronica di base. Abbiamo riparato una macchina da cucire che si era bloccata dopo anni in un capannone umido, e qualcuno ha portato una cara macchina fotografica analogica che aveva bisogno di una pulizia del meccanismo dell'otturatore.
+È stato il repair café più affollato finora, con diciannove persone. Una scuola della zona ha portato quattro studenti che volevano imparare un po' di elettronica di base. Abbiamo riparato una macchina da cucire bloccata dopo anni in un capanno umido, e qualcuno ha portato una macchina fotografica analogica a cui teneva molto, con l'otturatore da pulire.
 
-La riparazione della fotocamera ha occupato l'intera sessione e non è stata completata, ma il proprietario è tornato la settimana successiva con il caffè e la promessa di portare le stampe una volta completato un rullino.
+La macchina fotografica ci ha preso tutta la sessione e non l'abbiamo nemmeno finita. La settimana dopo il proprietario è tornato lo stesso, con il caffè e la promessa di portarci qualche stampa appena avrà finito un rullino.
 
-Questa è la parte che non si presta facilmente alle statistiche sulle riparazioni: le storie che vengono con gli oggetti rotti.
+Le riparazioni si possono contare, ma a me restano in mente le storie che la gente racconta sulle cose che porta.
 
 ## Letture
 
-- **"Intrecciare dolcezza" di Robin Wall Kimmerer** — ho girato intorno a questo libro per molto tempo e finalmente mi sono deciso. La sua scrittura sulla reciprocità tra piante e persone sta cambiando il modo in cui cammino tra le aiuole.
-- **Vecchi numeri di una piccola rivista di permacultura** — appunti pratici sulla gestione dell'acqua e sui test del suolo, meno lirici ma direttamente utili questo mese.
+- **"La meravigliosa trama del tutto" di Robin Wall Kimmerer.** Giravo intorno a questo libro da tanto tempo e finalmente l'ho iniziato. Parla di quello che piante e persone si danno a vicenda, e sta cambiando il modo in cui cammino nell'orto.
+- **Vecchi numeri di una piccola rivista di permacultura.** Appunti pratici sulla gestione dell'acqua e sulle analisi del terreno. Non proprio lirici, ma erano quello che mi serviva questo mese.
 
 ## Energia a maggio
 
-Il sistema solare sta funzionando bene. La produzione giornaliera è costantemente superiore al fabbisogno domestico e abbiamo iniziato a indirizzare il surplus verso il riscaldamento dell'acqua. Le batterie raggiungono la carica completa entro mezzogiorno nella maggior parte dei giorni, il che solleva una domanda su cui sto riflettendo: cosa fare con l'energia in eccesso che non può essere facilmente immagazzinata o condivisa.
+L'impianto solare va bene. Quasi tutti i giorni produciamo più di quello che consumiamo, e abbiamo cominciato a usare il surplus per scaldare l'acqua. Di solito a mezzogiorno le batterie sono già piene, quindi adesso sto cercando di capire cosa fare dell'energia che non è facile immagazzinare o condividere.
 
-È un buon problema da avere. Ma vale la pena pensarci.
+È un bel problema da avere, ma vorrei comunque risolverlo.
 
 ## Prossimi passi
 
-Giugno porterà le giornate più lunghe, i primi pomodori che maturano sotto la serra e quasi certamente un periodo di caldo che metterà alla prova la gestione dell'acqua. Voglio anche finire il pezzo più lungo sulla sufficienza energetica — gli appunti si accumulano da mesi.
+A giugno arriveranno le giornate più lunghe, i primi pomodori maturi in serra e, quasi di sicuro, un'ondata di caldo che metterà alla prova la gestione dell'acqua. Vorrei anche finire quel pezzo più lungo sulla sufficienza energetica. Sono mesi che accumulo appunti.
 
-Per ora, è l'orto a prendere la maggior parte delle decisioni.
+Per ora è l'orto a prendere quasi tutte le decisioni.
