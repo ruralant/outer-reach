@@ -7,7 +7,7 @@ author: "Outer Reach"
 draft: true
 ---
 
-Nel 2026 è successa una cosa grande: ho estinto il mutuo. Tutto il resto è stato piccolo. Ho installato due serbatoi per l'acqua piovana, ho rimesso in sesto una bici di seconda mano e ci ho attraversato il paese per 300 chilometri, ho cercato di capire da dove entrasse il freddo in casa e ho letto qualche bel libro.
+Nel 2026 è successa una cosa grande: ho estinto il mutuo. Tutto il resto è stato più piccolo. Ho installato due serbatoi per l'acqua piovana, ho rimesso in sesto una bici di seconda mano e ci ho attraversato il paese per 300 chilometri, ho cercato di capire da dove entrasse il freddo in casa e ho letto qualche bel libro.
 
 Mi sono anche convinto sempre di più che il modo in cui viviamo adesso non reggerà. Non so quando si romperà, né se sarà un unico grande evento o una lenta serie di cose che smettono di funzionare. Credo la seconda, e credo che sia già cominciata. Così quest'anno ho provato a fare due cose insieme: godermi una vita normale e imparare a viverla con un po' meno.
 

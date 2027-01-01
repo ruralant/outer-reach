@@ -7,7 +7,7 @@ author: "Outer Reach"
 draft: true
 ---
 
-One big thing happened in 2026: I repaid the mortgage. Everything else was small. I installed two water butts, fixed up a second-hand bike and rode it 300 kilometres across the country, tried to find out where the cold was getting into the house, and read some good books.
+One big thing happened in 2026: I repaid the mortgage. Everything else was smaller. I installed two water butts, fixed up a second-hand bike and rode it 300 kilometres across the country, tried to find out where the cold was getting into the house, and read some good books.
 
 I also became more convinced that the way we live now won't hold. I don't know when it will break, or whether it will be one big event or a slow series of things that stop working. I think it will be the second, and that it has already started. So this year I tried to do two things at once: enjoy an ordinary life, and get a bit better at living it with less.
 
