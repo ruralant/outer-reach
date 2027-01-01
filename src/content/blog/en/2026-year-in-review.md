@@ -83,6 +83,8 @@ Then I took the bike and rode it across the country.
 
 Three hundred kilometres, on a bike somebody gave me, with bags and panniers I'd bought second-hand on Vinted. Everything I needed was strapped to the frame, and every kilo of it had to be carried up the next hill by my own legs. You soon learn what you can do without.
 
+I'm no stranger to slow travel. I've walked pilgrimages, the Camino de Santiago and the Pilgrims' Way among them, so I already knew what happens when you cross a place at the speed of your own body. But I'd always done it on foot. This was my first multi-day ride on a bike.
+
 The road went into forests, where the light turns green and the air is suddenly cool, and the loudest thing for miles is your own chain. It climbed into the hills, slowly, one turn of the pedals after another, until the land opened and there was nothing left to do but let go of the brakes and fall down the other side with the wind in my ears. And it ran through villages, one after another, each with its few houses and its own small silence, there and then gone behind me.
 
 A car would have crossed all of it in an afternoon and seen none of it. On a bike the country has a smell and a slope. You feel every rise of it in your legs, and by evening you've earned the distance.

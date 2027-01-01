@@ -83,6 +83,8 @@ Poi ho preso la bici e ci ho attraversato il paese.
 
 Trecento chilometri, su una bici che mi avevano regalato, con borse comprate usate su Vinted. Tutto quello che mi serviva era legato al telaio, e ogni chilo andava portato in cima alla salita successiva con le mie gambe. Impari in fretta di cosa puoi fare a meno.
 
+Viaggiare piano non è una novità per me. Ho fatto diversi pellegrinaggi a piedi, tra cui il Cammino di Santiago e la Pilgrims' Way in Inghilterra, quindi sapevo già cosa succede quando attraversi un posto alla velocità del tuo corpo. Ma l'avevo sempre fatto camminando. Questo era il mio primo viaggio in bici di più giorni.
+
 La strada entrava nei boschi, dove la luce diventa verde, l'aria si fa fresca di colpo e il rumore più forte per chilometri è quello della tua catena. Saliva sulle colline, piano, un giro di pedali dopo l'altro, finché la terra si apriva e non restava altro da fare che mollare i freni e lasciarsi cadere dall'altra parte con il vento nelle orecchie. E attraversava i villaggi, uno dopo l'altro, ognuno con le sue poche case e il suo piccolo silenzio, lì per un momento e poi già alle mie spalle.
 
 Un'auto avrebbe attraversato tutto questo in un pomeriggio, senza vederne niente. In bici il paesaggio ha un odore e una pendenza. Ne senti ogni salita nelle gambe, e la sera la distanza te la sei guadagnata.
