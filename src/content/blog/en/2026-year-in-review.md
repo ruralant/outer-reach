@@ -43,7 +43,7 @@ The harder job is the back garden, which the previous owner covered with a massi
 
 Then it stopped raining. For three months, not a single drop fell on my garden. This is the UK, where we plan everything around the rain. It was absurd.
 
-Other places had it nearly as dry. At Wisley, in Surrey, the Met Office counted [62 dry days in a row](<https://www.metoffice.gov.uk/blog/2026/what-were-the-longest-dry-spells-of-summer-2026-so-far>). England as a whole had its [driest July since records began in 1836](<https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/historic-july-sees-record-dryness-unprecedented-sunshine-and-exceptional-warmth>).
+It was very dry elsewhere too. At Wisley, in Surrey, the Met Office counted [62 dry days in a row](<https://www.metoffice.gov.uk/blog/2026/what-were-the-longest-dry-spells-of-summer-2026-so-far>). England as a whole had its [driest July since records began in 1836](<https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/historic-july-sees-record-dryness-unprecedented-sunshine-and-exceptional-warmth>).
 
 I have to be honest, I enjoyed a lot of it. Every morning was a good morning to work outside, and I got more done than in any summer I can remember. It was perfect weather for a long bike ride, too, and I'll get to that.
 

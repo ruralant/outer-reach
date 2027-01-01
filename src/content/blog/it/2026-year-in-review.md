@@ -43,7 +43,7 @@ Il lavoro più difficile è il giardino sul retro, che il proprietario precedent
 
 Poi ha smesso di piovere. Per tre mesi sul mio giardino non è caduta una sola goccia. Siamo nel Regno Unito, dove si organizza tutto in base alla pioggia. Era assurdo.
 
-Altrove è stato quasi altrettanto secco. A Wisley, nel Surrey, il Met Office ha contato [62 giorni asciutti di fila](<https://www.metoffice.gov.uk/blog/2026/what-were-the-longest-dry-spells-of-summer-2026-so-far>). L'Inghilterra nel suo insieme ha avuto il [luglio più secco dall'inizio delle misurazioni, nel 1836](<https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/historic-july-sees-record-dryness-unprecedented-sunshine-and-exceptional-warmth>).
+Anche altrove è stato molto secco. A Wisley, nel Surrey, il Met Office ha contato [62 giorni asciutti di fila](<https://www.metoffice.gov.uk/blog/2026/what-were-the-longest-dry-spells-of-summer-2026-so-far>). L'Inghilterra nel suo insieme ha avuto il [luglio più secco dall'inizio delle misurazioni, nel 1836](<https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/historic-july-sees-record-dryness-unprecedented-sunshine-and-exceptional-warmth>).
 
 Devo essere onesto, me la sono goduta parecchio. Ogni mattina era buona per lavorare fuori, e ho combinato più cose che in qualsiasi altra estate che ricordi. Era anche il tempo perfetto per un lungo giro in bici, ma ci arrivo dopo.
 
