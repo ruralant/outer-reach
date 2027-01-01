@@ -1,6 +1,6 @@
 ---
 title: "January 2026"
-description: "A slow start to the year — reflections on winter routines, energy use, and the quiet work of staying grounded."
+description: "A slow start to the year: winter routines, making do with less power, and a lot of soup."
 tags: ["monthly", "reflections", "off-grid"]
 published: 2026-01-31
 author: "Outer Reach"
@@ -9,32 +9,32 @@ draft: false
 
 ## Starting the Year Slowly
 
-January arrived with frost and silence. After the noise of the holiday season, the first weeks of the year felt like a deep exhale — the kind of stillness that only winter can offer.
+January was frosty and very quiet. After the noise of the holidays I was glad of it, and I spent the first couple of weeks doing as little as I could get away with.
 
-This month was about getting back to basics. No grand plans, no ambitious resolutions. Just the daily rhythm of wood, water, and light.
+I didn't make any resolutions or big plans this year. Most days were about keeping the stove going, sorting out the water and making the most of the light while we had it.
 
 ## Energy and Light
 
-The days are still short here. We've been running on roughly four hours of usable solar, which means being deliberate about when we use power-hungry tools. The batteries have held up well, though the cold does reduce their capacity noticeably. By mid-month we adjusted our habits: charging devices during the peak window, shifting heavier tasks to brighter days.
+The days are still short here. We've had about four hours of usable solar a day, so we have to think about when we switch on anything power-hungry. The batteries have coped well, although you can tell the cold is eating into their capacity. By the middle of the month we'd changed a few habits: devices get charged around midday, and the heavier jobs wait for a bright day.
 
-There's something clarifying about limits. When energy isn't invisible and infinite, you start to notice what actually matters.
+Having a limit helps, in a way. When you can see how much energy you have left, you work out pretty quickly what you actually need it for.
 
 ## Reading and Thinking
 
-January was a good reading month. I spent time with:
+I got a lot of reading done in January:
 
-- **Ivan Illich's "Tools for Conviviality"** — still one of the sharpest critiques of industrial systems I've encountered. His concept of "radical monopoly" keeps coming back to me.
-- **A few essays on degrowth economics** — particularly the tension between voluntary simplicity and systemic change. Individual choices matter, but they aren't sufficient.
-- **Seed catalogues** — not exactly literature, but there's a particular pleasure in planning a garden while the ground is frozen.
+- **"Tools for Conviviality" by Ivan Illich.** Still one of the sharpest critiques of industrial systems I've read. I keep coming back to his idea of "radical monopoly".
+- **A few essays on degrowth economics.** Mostly about the tension between living simply by choice and changing the whole system. What each of us does matters, but it won't be enough by itself.
+- **Seed catalogues.** I know, hardly literature. But it's a real pleasure to plan a garden while the ground is still frozen.
 
 ## Kitchen Notes
 
-We've been eating well despite the limited fresh produce. Stored root vegetables — carrots, potatoes, beetroot, onions — form the base of most meals. Fermented cabbage and preserved tomatoes fill gaps. The sourdough starter is thriving in the warmth near the stove.
+We've been eating well, even without much fresh produce. Most meals start from the stored root vegetables (carrots, potatoes, beetroot, plus the onions), with fermented cabbage and preserved tomatoes to fill the gaps. The sourdough starter lives near the stove and is very happy there.
 
-One unexpected success: a simple celery root soup with toasted walnuts that has become a weekly staple.
+The surprise of the month was a simple celery root soup with toasted walnuts. We now have it every week.
 
 ## Looking Ahead
 
-February will bring the first hints of longer days. The plan is to start indoor seed trays by mid-month and begin preparing beds once the ground thaws enough to work. There's also a community repair café starting in the village — I've offered to help with small electronics and bicycle maintenance.
+The days should start to feel longer in February. I want to get the indoor seed trays going by mid-month, then start on the beds once the ground has thawed enough to work. There's also a community repair café starting in the village, and I've offered to help with small electronics and bikes.
 
-The year is unfolding gently, which feels right.
+It's been a gentle start to the year, and that suits me fine.

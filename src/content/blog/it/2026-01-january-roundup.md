@@ -1,6 +1,6 @@
 ---
 title: "Gennaio 2026"
-description: "Un inizio d'anno lento — riflessioni sulle routine invernali, il consumo di energia e il lavoro silenzioso di restare con i piedi per terra."
+description: "Un inizio d'anno lento: routine invernali, poca energia da usare bene e tanta zuppa."
 tags: ["monthly", "reflections", "off-grid"]
 published: 2026-01-31
 author: "Outer Reach"
@@ -9,32 +9,32 @@ draft: false
 
 ## Iniziare l'anno con calma
 
-Gennaio è arrivato con il gelo e il silenzio. Dopo il rumore delle festività, le prime settimane dell'anno sono state come un lungo respiro — quella quiete che solo l'inverno sa offrire.
+A gennaio c'è stato il gelo e un gran silenzio. Dopo il rumore delle feste ne avevo bisogno, e per le prime due settimane ho fatto il meno possibile.
 
-Questo mese è stato un ritorno alle basi. Nessun grande piano, nessun proposito ambizioso. Solo il ritmo quotidiano di legna, acqua e luce.
+Quest'anno niente buoni propositi e niente grandi piani. Le giornate sono passate tra la stufa da tenere accesa, l'acqua da sistemare e la luce da sfruttare finché c'era.
 
 ## Energia e luce
 
-Le giornate sono ancora corte qui. Abbiamo funzionato con circa quattro ore di sole utilizzabile, il che significa essere intenzionali su quando usare gli strumenti più energivori. Le batterie hanno tenuto bene, anche se il freddo riduce notevolmente la loro capacità. A metà mese abbiamo adattato le nostre abitudini: ricaricare i dispositivi durante la finestra di picco, spostare i compiti più pesanti ai giorni più luminosi.
+Qui le giornate sono ancora corte. Abbiamo avuto circa quattro ore di sole utilizzabile al giorno, quindi bisogna pensare bene a quando accendere gli strumenti che consumano di più. Le batterie hanno retto bene, anche se si vede che il freddo ne riduce la capacità. Verso metà mese avevamo già cambiato qualche abitudine: i dispositivi si ricaricano nelle ore centrali e i lavori più pesanti aspettano una giornata di sole.
 
-C'è qualcosa di chiarificante nei limiti. Quando l'energia non è invisibile e infinita, inizi a notare cosa conta davvero.
+Avere un limite in un certo senso aiuta. Quando vedi quanta energia ti resta, capisci in fretta a cosa ti serve davvero.
 
 ## Letture e riflessioni
 
-Gennaio è stato un buon mese di lettura. Ho trascorso del tempo con:
+A gennaio ho letto parecchio:
 
-- **"Descolarizzare la società" di Ivan Illich** — ancora una delle critiche più affilate ai sistemi industriali che abbia mai incontrato. Il suo concetto di "monopolio radicale" continua a tornarmi in mente.
-- **Alcuni saggi sull'economia della decrescita** — in particolare la tensione tra semplicità volontaria e cambiamento sistemico. Le scelte individuali contano, ma non sono sufficienti.
-- **Cataloghi di semi** — non propriamente letteratura, ma c'è un piacere particolare nel pianificare un orto mentre il terreno è gelato.
+- **"La convivialità" di Ivan Illich.** Resta una delle critiche più affilate ai sistemi industriali che abbia mai letto. Continuo a tornare sulla sua idea di "monopolio radicale".
+- **Alcuni saggi sull'economia della decrescita.** Parlano soprattutto della tensione tra vivere con poco per scelta e cambiare l'intero sistema. Quello che facciamo noi conta, ma da solo non basta.
+- **Cataloghi di semi.** Lo so, non è proprio letteratura. Ma progettare l'orto mentre il terreno è ancora gelato è un vero piacere.
 
 ## Appunti dalla cucina
 
-Abbiamo mangiato bene nonostante i prodotti freschi limitati. Le verdure conservate — carote, patate, barbabietole, cipolle — sono la base della maggior parte dei pasti. Cavolo fermentato e pomodori conservati riempiono i vuoti. Il lievito madre prospera nel calore vicino alla stufa.
+Abbiamo mangiato bene anche con poca roba fresca. Quasi tutti i pasti partono dalle verdure in dispensa (carote, patate, barbabietole e cipolle), e il cavolo fermentato e i pomodori in conserva riempiono i vuoti. Il lievito madre sta vicino alla stufa e si trova benissimo.
 
-Un successo inaspettato: una semplice zuppa di sedano rapa con noci tostate che è diventata un piatto fisso settimanale.
+La sorpresa del mese è stata una semplice zuppa di sedano rapa con noci tostate. Ormai la facciamo ogni settimana.
 
 ## Guardando avanti
 
-Febbraio porterà i primi segnali di giornate più lunghe. Il piano è iniziare i semenzai interni a metà mese e cominciare a preparare le aiuole una volta che il terreno si sarà scongelato abbastanza. C'è anche un repair café che sta partendo in paese — mi sono offerto di aiutare con piccola elettronica e manutenzione di biciclette.
+A febbraio le giornate dovrebbero cominciare ad allungarsi. Vorrei preparare i semenzai in casa verso metà mese, e poi passare alle aiuole quando il terreno si sarà scongelato abbastanza. In paese sta anche per partire un repair café, e mi sono offerto di dare una mano con la piccola elettronica e le biciclette.
 
-L'anno si sta sviluppando dolcemente, e sembra giusto così.
+L'anno è cominciato piano, e a me va bene così.

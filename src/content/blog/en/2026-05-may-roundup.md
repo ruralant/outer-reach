@@ -1,6 +1,6 @@
 ---
 title: "May 2026"
-description: "The garden reaches full pace, the evenings stretch long, and a week of rain tests the drainage — a month of growth and getting muddy."
+description: "The garden goes mad, we get five days of rain in a row, and the repair café has its busiest session yet."
 tags: ["monthly", "reflections", "community", "gardening"]
 published: 2026-05-14
 author: "Outer Reach"
@@ -9,45 +9,45 @@ draft: false
 
 ## Everything at Once
 
-May arrived without apology. One week everything was tentative seedlings and the next the beds were overcrowded, the courgettes were outpacing everything, and the daily walk around the garden had turned into a negotiation.
+One week I had a few timid seedlings. The next, the beds were overcrowded, the courgettes were outgrowing everything around them, and my daily walk around the garden had turned into a negotiation.
 
-This is the overwhelm that winter planning quietly forgets. You read the seed packets in January with optimism; in May you find yourself thinning plants at dusk, wondering if you overdid the lettuce.
+I forget about this every winter. In January I read the seed packets and feel optimistic. In May I'm out there at dusk thinning plants and wondering if I overdid the lettuce.
 
-The answer, always, is yes. But the thinnings made a fine salad.
+I did, as always. The thinnings made a great salad, though.
 
 ## Rain and Drainage
 
-We had five consecutive days of rain in the second week — not unusual for May but heavier than the forecast suggested. The new swale on the north slope held up well, directing water away from the beds and into the storage tank that feeds the drip irrigation. The investment in that earthworks last autumn paid for itself in a single wet week.
+In the second week it rained for five days in a row. That's not unusual for May, but it was heavier than forecast. The new swale on the north slope did its job, keeping the water away from the beds and sending it to the storage tank that feeds the drip irrigation. We put a lot of work into digging it last autumn, and it paid for itself in one wet week.
 
-One raised bed showed standing water by day three. I've marked it for improvement — the base needs better drainage material before autumn planting.
+One raised bed had standing water by day three. It needs better drainage material at the base, so I've put it on the list to sort out before the autumn planting.
 
 ## The First Outdoor Harvests
 
-The broad beans came in mid-month, earlier than last year. We picked them small and sweet, barely bothering to skin them. Radishes, spring onions, lettuces — the kitchen is no longer dependent on the store cupboard. This transition, from preserved to fresh, is one of the year's small ceremonies.
+The broad beans were ready by mid-month, earlier than last year. We picked them small and sweet and barely bothered to skin them. With radishes, spring onions and lettuces coming in as well, we're finally cooking from the garden instead of the store cupboard. It's a small moment, but it feels like a bit of a ceremony every year.
 
-First strawberries appeared on the 22nd. We ate them standing in the garden, still warm from the sun.
+The first strawberries appeared on the 22nd. We ate them standing in the garden, still warm from the sun.
 
 ## Tools and the Repair Café
 
-The repair café session this month drew the largest crowd yet — nineteen people. A local school brought four students who wanted to learn basic electronics. We fixed a sewing machine that had seized after years in a damp shed, and someone brought in a beloved analogue camera that needed the shutter mechanism cleaned.
+This was the busiest repair café so far, with nineteen people. A local school brought four students who wanted to learn basic electronics. We fixed a sewing machine that had seized up after years in a damp shed, and someone brought in a much-loved analogue camera with a shutter mechanism that needed cleaning.
 
-The camera repair took the whole session and wasn't fully finished, but the owner returned the following week with coffee and a promise to bring prints once they'd run a roll of film through it.
+The camera took the whole session and we didn't quite finish it. The owner still came back the following week with coffee, and promised to bring some prints once they'd run a roll of film through it.
 
-This is the part that doesn't fit neatly into repair statistics: the stories that come with broken things.
+We could count the repairs, but what I remember afterwards is the stories people tell about the things they bring in.
 
 ## Reading
 
-- **"Braiding Sweetgrass" by Robin Wall Kimmerer** — I've been circling this book for a long time and finally committed. Her writing on reciprocity between plants and people is changing how I walk through the garden.
-- **Back issues of a small permaculture journal** — practical notes on water management and soil testing, less lyrical but directly useful this month.
+- **"Braiding Sweetgrass" by Robin Wall Kimmerer.** I've been circling this book for a long time and I've finally started it. She writes about plants and people giving to each other, and it's changing how I walk around the garden.
+- **Back issues of a small permaculture journal.** Practical notes on water management and soil testing. Not exactly lyrical, but just what I needed this month.
 
 ## Energy in May
 
-The solar system is performing well. Daily production is consistently above household demand, and we've started directing surplus into heating water. The batteries reach full charge by noon on most days, which raises a question I'm thinking through: what to do with surplus energy that can't easily be stored or shared.
+The solar system is doing well. Most days we produce more than we use, and we've started putting the surplus into heating water. The batteries are usually full by noon, so now I'm trying to work out what to do with energy we can't easily store or share.
 
-It's a good problem to have. But it is a problem worth thinking about.
+It's a nice problem to have, but I'd still like to solve it.
 
 ## What's Next
 
-June will bring the longest days, the first tomatoes ripening under the polytunnel, and almost certainly a stretch of heat that will test the water management. I also want to finish the longer piece on energy sufficiency — the notes have been accumulating for months.
+June will bring the longest days, the first ripe tomatoes in the polytunnel and, almost certainly, a hot spell that will test how we manage water. I also want to finish that longer piece on energy sufficiency. I've been piling up notes for months.
 
 For now, the garden is making most of the decisions.
